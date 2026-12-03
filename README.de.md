@@ -22,7 +22,7 @@ Ein Verlaufsmanager für die Zwischenablage unter macOS. MultiRam merkt sich die
 | <img src="images/de/images.jpg" alt="Der Filter „Bilder“ zeigt nur Bilder an"> | <img src="images/de/preview.jpg" alt="Die Leertaste öffnet den ganzen Eintrag im Seitenbereich"> |
 | **Filter:** nur Text, nur Bilder oder nur Dateien | **Vorschau:** Leertaste oder ⌘Y zeigt den ganzen Eintrag |
 | <img src="images/de/merge.jpg" alt="Drei Einträge ausgewählt, nummeriert in der Reihenfolge der Auswahl"> | <img src="images/de/settings.jpg" alt="Einstellungen mit Seitenleiste und Suche"> |
-| **Mehrere als einen einsetzen:** Shift+↓ oder ⌘-Klick, dann Return | **Einstellungen:** Seitenleiste mit Suche, Änderungen wirken sofort |
+| **Mehrere als einen einsetzen:** Shift-Klick oder ⌘-Klick, dann Return | **Einstellungen:** Seitenleiste mit Suche, Änderungen wirken sofort |
 
 ## Immer griffbereit
 
@@ -30,16 +30,20 @@ Drücken Sie **Option + V**, und der Verlauf öffnet sich direkt am Cursor. Tipp
 
 ## Funktionen
 
-- **Merkt sich alles, was Sie kopieren:** Text, Code, Links, Bilder und Dateien, bis zu der Anzahl an Einträgen, die Sie festlegen.
+- **Merkt sich alles, was Sie kopieren:** Text, Code, Links, Bilder und Dateien, bis zu der Anzahl an Einträgen, die Sie festlegen. Unter Einstellungen ▸ Speicher legen Sie fest, was davon gespeichert wird.
 - **Setzt für Sie ein.** Wählen Sie einen Eintrag, und er landet in der App, in der Sie gearbeitet haben; die Formatierung lässt sich dabei entfernen.
-- **Suche** im gesamten Text jedes Eintrags, ohne Unterscheidung von Groß- und Kleinschreibung; im Russischen gelten „ё“ und „е“ als ein Buchstabe.
+- **Suche** im gesamten Text jedes Eintrags, ohne Unterscheidung von Groß- und Kleinschreibung; im Russischen gelten „ё“ und „е“ als ein Buchstabe. Vier Suchmodi: exakt, unscharf, reguläre Ausdrücke und gemischt; Treffer werden hervorgehoben.
 - **Filter** über der Liste: Alle, Text, Bilder, Dateien.
 - **Vorschau.** Leertaste oder ⌘Y öffnet den Eintrag im Seitenbereich: den vollständigen Text oder das Bild in Originalgröße.
 - **Bilder in anderen Apps öffnen.** Unter einem Bild im Seitenbereich finden Sie Tasten für die Editoren auf Ihrem Mac: Vorschau, Photoshop, Illustrator und weitere.
-- **Anheften.** Heften Sie an, was Sie oft einsetzen; angeheftete Zeilen bleiben oben und sind dezent in einer Farbe Ihrer Wahl getönt.
-- **Mehrere Einträge als einen einsetzen.** Wählen Sie sie mit Shift+↑/↓ oder ⌘-Klick aus (Nummern zeigen die Reihenfolge) und drücken Sie Return: Ihr Text wird als ein Block eingesetzt, ein Eintrag pro Zeile.
-- **Räumt selbst auf.** Einträge, die älter als einen Tag, eine Woche, einen Monat, drei Monate oder ein Jahr sind, können automatisch entfernt werden; angeheftete bleiben.
-- **Ausnahmen.** Ignorieren Sie bestimmte Apps, Datentypen oder Text, der einem Muster entspricht; pausieren Sie die Aufzeichnung mit einem Klick.
+- **Text aus Bildern kopieren.** Die Text-Taste neben der Stecknadel in der Zeile eines Bildes erkennt den Text darin und kopiert ihn. Die Erkennung läuft auf Ihrem Mac, ohne Internet, und bestimmt die Sprache selbst.
+- **Anheften.** Heften Sie an, was Sie oft einsetzen; angeheftete Zeilen bleiben oben und sind dezent in einer Farbe Ihrer Wahl getönt. Jeder angeheftete Eintrag bekommt einen Buchstaben: ⌘ + dieser Buchstabe im Verlaufsfenster setzt ihn ein. Buchstabe, Titel und Text ändern Sie unter Einstellungen ▸ Angeheftet.
+- **Mehrere Einträge als einen einsetzen.** Wählen Sie sie mit Shift-Klick, ⌘-Klick oder Shift+↑/↓ aus (Nummern zeigen die Reihenfolge) und drücken Sie Return: Ihr Text wird als ein Block eingesetzt, ein Eintrag pro Zeile. Shift-Klick auf einen Eintrag und dann auf einen anderen darüber oder darunter wählt alles dazwischen aus.
+- **Räumt selbst auf.** Einträge, die älter als einen Tag, eine Woche, einen Monat, drei Monate oder ein Jahr sind, können automatisch entfernt werden; angeheftete bleiben. Der Verlauf lässt sich auch beim Beenden von MultiRam leeren.
+- **Ausnahmen.** Ignorieren Sie bestimmte Apps, Datentypen oder Text, der einem Muster entspricht. ⌥-Klick auf das Symbol in der Menüleiste pausiert die Aufzeichnung, ⌥⇧-Klick überspringt nur die nächste Kopie.
+- **Funktioniert in Passwortfeldern.** Dort blockiert macOS Kurzbefehle nur mit Option, deshalb öffnet Control + Option + V den Verlauf. Ein Hinweis unter dem Symbol in der Menüleiste nennt die App, die die sichere Eingabe eingeschaltet hat.
+- **Öffnet sich, wo Sie möchten:** am Zeiger, am Symbol in der Menüleiste, in der Mitte des Fensters oder des Bildschirms oder dort, wo Sie es zuletzt gelassen haben.
+- **Nach Ihren Wünschen.** Sortierung nach letzter oder erster Kopie oder nach Anzahl der Kopien; angeheftete Einträge oben oder unten; die letzte Kopie neben dem Symbol in der Menüleiste; App-Symbole; Tabulatoren, Zeilenumbrüche und Leerzeichen als Symbole; Start bei der Anmeldung.
 - **Updates.** Einmal am Tag fragt MultiRam bei GitHub nach der neuesten Version und bietet deren Downloadseite an. Ihr Verlauf verlässt Ihren Mac nie.
 - **In Ihrer Sprache:** Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch (vereinfacht und traditionell), Russisch und Ukrainisch. MultiRam folgt der Systemsprache oder der Sprache, die Sie unter Einstellungen ▸ Allgemein wählen; fehlt Ihre, verwendet MultiRam Englisch.
 
@@ -84,12 +88,14 @@ macOS merkt sich diese Entscheidung. Updates sind auf dieselbe Weise signiert un
 
 ## Bedienung
 
-- **Öffnen:** Option + V, in Passwortfeldern Control + Option + V, oder das MultiRam-Symbol in der Menüleiste ▸ Verlauf anzeigen. Beide Kurzbefehle lassen sich unter Einstellungen ▸ Tastenkurzbefehle ändern.
+- **Öffnen:** Option + V, in Passwortfeldern Control + Option + V, oder das MultiRam-Symbol in der Menüleiste ▸ Verlauf anzeigen. Beide Kurzbefehle lassen sich unter Einstellungen ▸ Tastenkurzbefehle ändern. Halten Sie Option gedrückt und drücken Sie erneut V, um in der Liste nach unten zu gehen; lassen Sie Option los, um den Eintrag einzusetzen.
 - **Einsetzen:** Klicken Sie auf einen Eintrag oder drücken Sie Return. ⌥ kopiert nur, ohne einzusetzen, ⇧⌘ setzt ohne Formatierung ein.
 - **Finden:** Einfach lostippen. Die Filter über der Liste beschränken sie auf Text, Bilder oder Dateien.
 - **Ansehen:** Leertaste (bei leerem Suchfeld) oder ⌘Y, oder der Pfeil am rechten Rand einer Zeile.
-- **Anheften:** die Stecknadel-Taste in einer Zeile oder ⌥P. Einen Eintrag löschen Sie mit ⌥⌫.
-- **Mehrere auf einmal:** Shift+↑/↓ oder ⌘-Klick, dann Return.
+- **Anheften:** die Stecknadel-Taste in einer Zeile oder ⌥P. Einen Eintrag löschen Sie mit ⌥⌫. ⌘ + Buchstabe eines angehefteten Eintrags setzt ihn ein.
+- **Mehrere auf einmal:** Shift-Klick auf einen Eintrag, dann Shift-Klick auf einen anderen wählt alles dazwischen aus; oder ⌘-Klick, oder Shift+↑/↓. Dann Return.
+- **Text aus einem Bild:** die Text-Taste neben der Stecknadel in der Zeile eines Bildes. Ein Häkchen bedeutet, dass der Text in der Zwischenablage ist.
+- **Aufzeichnung pausieren:** ⌥-Klick auf das Symbol in der Menüleiste; ⌥⇧-Klick überspringt nur die nächste Kopie.
 - **Einstellungen:** ⌘, im Verlaufsfenster oder das Symbol in der Menüleiste ▸ Einstellungen. Die Bereiche links: Allgemein, Tastenkurzbefehle, Verlaufsfenster, Menüleiste, Speicher, Angeheftet, Ignorieren, Datenschutz und Über.
 
 <img src="images/de/about.jpg" alt="Der Bereich „Über“ in den Einstellungen: Entwickler, Kontakt und Unterstützung">

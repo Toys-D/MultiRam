@@ -22,7 +22,7 @@ A clipboard history manager for macOS. MultiRam keeps the texts, images and file
 | <img src="images/en/images.jpg" alt="The Images filter shows only pictures"> | <img src="images/en/preview.jpg" alt="Space opens the whole item in the side panel"> |
 | **Filters:** only text, only images or only files | **Preview:** Space or ⌘Y shows the whole item |
 | <img src="images/en/merge.jpg" alt="Three items selected, numbered in the order of choice"> | <img src="images/en/settings.jpg" alt="Settings with a sidebar and search"> |
-| **Paste several as one:** Shift+↓ or ⌘-click, then Return | **Settings:** a sidebar with search, live changes |
+| **Paste several as one:** Shift-click or ⌘-click, then Return | **Settings:** a sidebar with search, live changes |
 
 ## Always at hand
 
@@ -30,16 +30,20 @@ Press **Option + V** and the history opens right at the cursor. Type to search, 
 
 ## What it does
 
-- **Remembers everything you copy:** text, code, links, images and files, up to the number of items you choose.
+- **Remembers everything you copy:** text, code, links, images and files, up to the number of items you choose. In Settings ▸ Storage you choose which of these to keep.
 - **Pastes for you.** Pick an item and it lands in the app you were working in; formatting can be stripped on the way.
-- **Search** through the whole text of every item, ignoring letter case; «ё» and «е» count as one letter.
+- **Search** through the whole text of every item, ignoring letter case; «ё» and «е» count as one letter. Four search modes: exact, fuzzy, regular expressions and mixed; matches are highlighted.
 - **Filters** above the list: All, Text, Images, Files.
 - **Preview.** Space or ⌘Y opens the item in a side panel: the full text, or the image at its natural size.
 - **Open images in other apps.** Under a picture in the side panel are buttons for the editors found on your Mac: Preview, Photoshop, Illustrator and others.
-- **Pins.** Pin what you paste often; pinned rows stay on top with a light tint in a color of your choice.
-- **Paste several items as one.** Select them with Shift+↑/↓ or ⌘-click (numbers show the order) and press Return: their text is pasted as one block, one item per line.
-- **Tidies itself up.** Items older than a day, a week, a month, three months or a year can be removed automatically; pinned ones stay.
-- **Exclusions.** Ignore chosen apps, data types or text that matches a pattern; pause recording with one click.
+- **Copy text from images.** The text button next to the pin in a picture's row recognizes the text in it and copies it. Recognition runs on your Mac, without the internet, and finds the language by itself.
+- **Pins.** Pin what you paste often; pinned rows stay on top with a light tint in a color of your choice. Each pin gets a letter: ⌘ + that letter in the history window pastes it. The letter, title and text of a pin can be changed in Settings ▸ Pins.
+- **Paste several items as one.** Select them with Shift-click, ⌘-click or Shift+↑/↓ (numbers show the order) and press Return: their text is pasted as one block, one item per line. Shift-click one item, then another above or below, and everything between them is selected.
+- **Tidies itself up.** Items older than a day, a week, a month, three months or a year can be removed automatically; pinned ones stay. History can also be cleared when you quit MultiRam.
+- **Exclusions.** Ignore chosen apps, data types or text that matches a pattern. ⌥-click the menu bar icon to pause recording; ⌥⇧-click skips only the next copy.
+- **Works in password fields.** There macOS blocks shortcuts with only Option, so Control + Option + V opens the history instead. A hint under the menu bar icon names the app that turned on secure input.
+- **Opens where you want:** at the cursor, at the menu bar icon, in the center of the window or the screen, or where you left it.
+- **Set it up your way.** Sort by last copy, first copy or number of copies; pinned items on top or at the bottom; the latest copy next to the menu bar icon; app icons; tabs, line breaks and spaces shown as symbols; launch at login.
 - **Updates.** Once a day MultiRam asks GitHub for the latest release and offers its download page. Your history never leaves your Mac.
 - **In your language:** English, Spanish, French, German, Portuguese, Chinese (Simplified and Traditional), Russian and Ukrainian. MultiRam follows the system language, or the one you pick in Settings ▸ General; if it doesn't have yours, it uses English.
 
@@ -84,12 +88,14 @@ macOS remembers the choice. Updates are signed the same way, so they keep both t
 
 ## How to use
 
-- **Open:** Option + V, or Control + Option + V in password fields, or the MultiRam icon in the menu bar ▸ Show History. Both shortcuts can be changed in Settings ▸ Shortcuts.
+- **Open:** Option + V, or Control + Option + V in password fields, or the MultiRam icon in the menu bar ▸ Show History. Both shortcuts can be changed in Settings ▸ Shortcuts. Hold Option and press V again to move down the list; release Option to paste the item.
 - **Paste:** click an item or press Return. ⌥ copies without pasting, ⇧⌘ pastes without formatting.
 - **Find:** just type. The filters above the list narrow it to text, images or files.
 - **Look:** Space (with an empty search) or ⌘Y, or the arrow at the right edge of a row.
-- **Pin:** the pin button in a row or ⌥P. Delete an item with ⌥⌫.
-- **Several at once:** Shift+↑/↓ or ⌘-click, then Return.
+- **Pin:** the pin button in a row or ⌥P. Delete an item with ⌥⌫. ⌘ + a pin's letter pastes it.
+- **Several at once:** Shift-click one item, then Shift-click another to select everything between them; or ⌘-click, or Shift+↑/↓. Then press Return.
+- **Text from an image:** the text button next to the pin in a picture's row. A checkmark means the text is on the clipboard.
+- **Pause recording:** ⌥-click the menu bar icon; ⌥⇧-click skips only the next copy.
 - **Settings:** ⌘, in the history window or the menu bar icon ▸ Settings. Sections on the left: General, Shortcuts, History Window, Menu Bar, Storage, Pins, Ignore, Privacy and About.
 
 <img src="images/en/about.jpg" alt="The About section in Settings: developer, contacts and support">
@@ -131,7 +137,7 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 | <img src="images/ru/images.jpg" alt="Фильтр «Картинки» показывает только изображения"> | <img src="images/ru/preview.jpg" alt="Пробел открывает запись целиком в боковой панели"> |
 | **Фильтры:** только текст, только картинки или только файлы | **Предпросмотр:** пробел или ⌘Y показывает запись целиком |
 | <img src="images/ru/merge.jpg" alt="Три записи выделены, номера показывают порядок"> | <img src="images/ru/settings.jpg" alt="Настройки с боковой панелью и поиском"> |
-| **Несколько записей одним блоком:** Shift+↓ или ⌘-щелчок, затем Return | **Настройки:** боковая панель с поиском, изменения сразу |
+| **Несколько записей одним блоком:** Shift-щелчок или ⌘-щелчок, затем Return | **Настройки:** боковая панель с поиском, изменения сразу |
 
 ### Всегда под рукой
 
@@ -139,16 +145,20 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 
 ### Возможности
 
-- **Запоминает всё, что вы копируете:** текст, код, ссылки, картинки и файлы — столько записей, сколько вы выберете.
+- **Запоминает всё, что вы копируете:** текст, код, ссылки, картинки и файлы — столько записей, сколько вы выберете. В «Настройки ▸ Хранение» можно выбрать, что из этого хранить.
 - **Вставляет сама.** Выберите запись — и она окажется в программе, где вы работали; форматирование можно убрать по пути.
-- **Поиск** по всему тексту каждой записи, без учёта регистра; «ё» и «е» — одна буква.
+- **Поиск** по всему тексту каждой записи, без учёта регистра; «ё» и «е» — одна буква. Четыре режима: точный, нечёткий, регулярные выражения и смешанный; совпадения подсвечиваются.
 - **Фильтры** над списком: Всё, Текст, Картинки, Файлы.
 - **Предпросмотр.** Пробел или ⌘Y открывает запись в боковой панели: весь текст или картинку в натуральную величину.
 - **Открыть картинку в другой программе.** Под картинкой в боковой панели — кнопки редакторов, найденных на Mac: Просмотр, Photoshop, Illustrator и другие.
-- **Закрепление.** Закрепите то, что вставляете часто; закреплённые строки остаются сверху и слегка подкрашены цветом на ваш выбор.
-- **Несколько записей одним блоком.** Выделите их Shift+↑/↓ или ⌘-щелчком (номера показывают порядок) и нажмите Return: текст вставится одним блоком, каждая запись с новой строки.
-- **Порядок сам собой.** Записи старше дня, недели, месяца, трёх месяцев или года могут удаляться автоматически; закреплённые остаются.
-- **Исключения.** Не записывать выбранные программы, типы данных или текст по шаблону; приостановить запись одним щелчком.
+- **Текст с картинки.** Кнопка рядом с булавкой у картинки распознаёт на ней текст и копирует его. Распознавание идёт на вашем Mac, без интернета, язык определяется сам.
+- **Закрепление.** Закрепите то, что вставляете часто; закреплённые строки остаются сверху и слегка подкрашены цветом на ваш выбор. У каждой закреплённой записи есть буква: ⌘ + эта буква в окне истории вставляет запись. Букву, название и текст можно изменить в «Настройки ▸ Прикреплённые».
+- **Несколько записей одним блоком.** Выделите их Shift-щелчком, ⌘-щелчком или Shift+↑/↓ (номера показывают порядок) и нажмите Return: текст вставится одним блоком, каждая запись с новой строки. Shift-щелчок по одной записи, затем по другой выше или ниже — и выделится всё между ними.
+- **Порядок сам собой.** Записи старше дня, недели, месяца, трёх месяцев или года могут удаляться автоматически; закреплённые остаются. Историю можно очищать и при выходе из MultiRam.
+- **Исключения.** Не записывать выбранные программы, типы данных или текст по шаблону. ⌥-щелчок по значку в строке меню приостанавливает запись, ⌥⇧-щелчок пропускает только следующее копирование.
+- **Работает в полях паролей.** Там macOS блокирует сочетания только с Option, поэтому историю открывает Control + Option + V. Подсказка под значком в строке меню называет программу, включившую защищённый ввод.
+- **Открывается, где удобно:** у курсора, у значка в строке меню, в центре окна или экрана или там, где вы её оставили.
+- **Настраивается под вас.** Сортировка по последнему или первому копированию или по числу копирований; закреплённые сверху или снизу; последняя запись рядом со значком в строке меню; значки программ; табуляции, переносы строк и пробелы символами; запуск при входе в систему.
 - **Обновления.** Раз в сутки MultiRam спрашивает у GitHub номер последнего релиза и предлагает страницу загрузки. История никогда не покидает Mac.
 - **На вашем языке:** английский, испанский, французский, немецкий, португальский, китайский (упрощённый и традиционный), русский и украинский. MultiRam выбирает язык по системе или тот, что вы укажете в «Настройки ▸ Основные»; если вашего языка нет, программа будет на английском.
 
@@ -193,12 +203,14 @@ macOS запомнит выбор. Обновления подписаны та�
 
 ### Как пользоваться
 
-- **Открыть:** Option + V, в полях паролей — Control + Option + V, или значок MultiRam в строке меню ▸ «Показать историю». Оба сочетания меняются в «Настройки ▸ Клавиши».
+- **Открыть:** Option + V, в полях паролей — Control + Option + V, или значок MultiRam в строке меню ▸ «Показать историю». Оба сочетания меняются в «Настройки ▸ Клавиши». Удерживайте Option и снова нажимайте V, чтобы идти вниз по списку; отпустите Option — запись вставится.
 - **Вставить:** щёлкните запись или нажмите Return. С ⌥ — только скопировать, с ⇧⌘ — вставить без форматирования.
 - **Найти:** просто набирайте. Фильтры над списком оставят только текст, картинки или файлы.
 - **Посмотреть:** пробел (когда поле поиска пустое) или ⌘Y, или стрелка у правого края строки.
-- **Закрепить:** кнопка-булавка в строке или ⌥P. Удалить запись — ⌥⌫.
-- **Несколько сразу:** Shift+↑/↓ или ⌘-щелчок, затем Return.
+- **Закрепить:** кнопка-булавка в строке или ⌥P. Удалить запись — ⌥⌫. ⌘ + буква закреплённой записи вставляет её.
+- **Несколько сразу:** Shift-щелчок по одной записи, затем Shift-щелчок по другой выделит всё между ними; или ⌘-щелчок, или Shift+↑/↓. Затем Return.
+- **Текст с картинки:** кнопка рядом с булавкой у картинки. Галочка значит, что текст уже в буфере обмена.
+- **Пауза записи:** ⌥-щелчок по значку в строке меню; ⌥⇧-щелчок пропускает только следующее копирование.
 - **Настройки:** ⌘, в окне истории или значок в строке меню ▸ «Настройки». Разделы слева: «Основные», «Клавиши», «Окно истории», «Строка меню», «Хранение», «Прикреплённые», «Исключения», «Конфиденциальность» и «О программе».
 
 <img src="images/ru/about.jpg" alt="Раздел «О программе» в настройках: разработчик, контакты и поддержка">

@@ -22,7 +22,7 @@ Un gestionnaire d’historique du presse-papiers pour macOS. MultiRam garde les 
 | <img src="images/fr/images.jpg" alt="Le filtre Images n’affiche que les images"> | <img src="images/fr/preview.jpg" alt="Espace ouvre l’élément en entier dans le panneau latéral"> |
 | **Filtres :** seulement le texte, les images ou les fichiers | **Aperçu :** Espace ou ⌘Y affiche l’élément en entier |
 | <img src="images/fr/merge.jpg" alt="Trois éléments sélectionnés, numérotés dans l’ordre du choix"> | <img src="images/fr/settings.jpg" alt="Les réglages, avec une barre latérale et une recherche"> |
-| **Coller plusieurs éléments en un :** Maj+↓ ou ⌘-clic, puis Retour | **Réglages :** une barre latérale avec recherche, changements immédiats |
+| **Coller plusieurs éléments en un :** Maj-clic ou ⌘-clic, puis Retour | **Réglages :** une barre latérale avec recherche, changements immédiats |
 
 ## Toujours sous la main
 
@@ -30,16 +30,20 @@ Appuyez sur **Option + V** et l’historique s’ouvre juste à côté du curseu
 
 ## Ce qu’il fait
 
-- **Retient tout ce que vous copiez :** texte, code, liens, images et fichiers, jusqu’au nombre d’éléments que vous choisissez.
+- **Retient tout ce que vous copiez :** texte, code, liens, images et fichiers, jusqu’au nombre d’éléments que vous choisissez. Dans Réglages ▸ Stockage, vous choisissez lesquels conserver.
 - **Colle à votre place.** Choisissez un élément et il arrive dans l’app où vous travailliez ; la mise en forme peut être retirée au passage.
-- **Recherche** dans le texte entier de chaque élément, sans tenir compte de la casse ; en russe, « ё » et « е » comptent comme une seule lettre.
+- **Recherche** dans le texte entier de chaque élément, sans tenir compte de la casse ; en russe, « ё » et « е » comptent comme une seule lettre. Quatre modes de recherche : exacte, approximative, expressions régulières et mixte ; les correspondances sont mises en évidence.
 - **Filtres** au-dessus de la liste : Tout, Texte, Images, Fichiers.
 - **Aperçu.** Espace ou ⌘Y ouvre l’élément dans un panneau latéral : le texte entier, ou l’image à sa taille réelle.
 - **Ouvrir les images dans d’autres apps.** Sous une image, dans le panneau latéral, des boutons ouvrent les éditeurs présents sur votre Mac : Aperçu, Photoshop, Illustrator et d’autres.
-- **Épingles.** Épinglez ce que vous collez souvent ; les lignes épinglées restent en haut, légèrement teintées de la couleur de votre choix.
-- **Coller plusieurs éléments en un.** Sélectionnez-les avec Maj+↑/↓ ou ⌘-clic (des numéros indiquent l’ordre) et appuyez sur Retour : leur texte est collé en un seul bloc, un élément par ligne.
-- **Fait le ménage tout seul.** Les éléments de plus d’un jour, d’une semaine, d’un mois, de trois mois ou d’un an peuvent être supprimés automatiquement ; les éléments épinglés restent.
-- **Exclusions.** Ignorez les apps, les types de données ou le texte correspondant à un motif de votre choix ; mettez l’enregistrement en pause d’un clic.
+- **Copier le texte des images.** Le bouton de texte à côté de l’épingle, sur la ligne d’une image, reconnaît le texte qu’elle contient et le copie. La reconnaissance se fait sur votre Mac, sans Internet, et détecte la langue toute seule.
+- **Épingles.** Épinglez ce que vous collez souvent ; les lignes épinglées restent en haut, légèrement teintées de la couleur de votre choix. Chaque élément épinglé reçoit une lettre : ⌘ + cette lettre dans la fenêtre d’historique le colle. La lettre, le titre et le texte se modifient dans Réglages ▸ Épingles.
+- **Coller plusieurs éléments en un.** Sélectionnez-les avec Maj-clic, ⌘-clic ou Maj+↑/↓ (des numéros indiquent l’ordre) et appuyez sur Retour : leur texte est collé en un seul bloc, un élément par ligne. Maj-clic sur un élément, puis sur un autre plus haut ou plus bas, sélectionne tout ce qui se trouve entre les deux.
+- **Fait le ménage tout seul.** Les éléments de plus d’un jour, d’une semaine, d’un mois, de trois mois ou d’un an peuvent être supprimés automatiquement ; les éléments épinglés restent. L’historique peut aussi être effacé quand vous quittez MultiRam.
+- **Exclusions.** Ignorez les apps, les types de données ou le texte correspondant à un motif de votre choix. ⌥-clic sur l’icône de la barre des menus met l’enregistrement en pause ; ⌥⇧-clic ignore seulement la copie suivante.
+- **Fonctionne dans les champs de mot de passe.** macOS y bloque les raccourcis avec Option seule, alors Contrôle + Option + V ouvre l’historique. Une indication sous l’icône de la barre des menus nomme l’app qui a activé la saisie sécurisée.
+- **S’ouvre où vous voulez :** au pointeur, à l’icône de la barre des menus, au centre de la fenêtre ou de l’écran, ou là où vous l’avez laissé.
+- **À votre façon.** Tri par dernière copie, première copie ou nombre de copies ; éléments épinglés en haut ou en bas ; la dernière copie à côté de l’icône de la barre des menus ; icônes des apps ; tabulations, retours à la ligne et espaces affichés par des symboles ; ouverture à la connexion.
 - **Mises à jour.** Une fois par jour, MultiRam demande à GitHub la dernière version publiée et vous propose sa page de téléchargement. Votre historique ne quitte jamais votre Mac.
 - **Dans votre langue :** anglais, espagnol, français, allemand, portugais, chinois (simplifié et traditionnel), russe et ukrainien. MultiRam suit la langue du système, ou celle que vous choisissez dans Réglages ▸ Général ; s’il ne dispose pas de la vôtre, il utilise l’anglais.
 
@@ -84,12 +88,14 @@ macOS retient ce choix. Les mises à jour sont signées de la même façon : ell
 
 ## Utilisation
 
-- **Ouvrir :** Option + V, ou Contrôle + Option + V dans les champs de mot de passe, ou l’icône MultiRam dans la barre des menus ▸ Afficher l’historique. Les deux raccourcis se modifient dans Réglages ▸ Raccourcis.
+- **Ouvrir :** Option + V, ou Contrôle + Option + V dans les champs de mot de passe, ou l’icône MultiRam dans la barre des menus ▸ Afficher l’historique. Les deux raccourcis se modifient dans Réglages ▸ Raccourcis. Gardez Option enfoncée et appuyez de nouveau sur V pour descendre dans la liste ; relâchez Option pour coller l’élément.
 - **Coller :** cliquez sur un élément ou appuyez sur Retour. ⌥ copie sans coller, ⇧⌘ colle sans mise en forme.
 - **Chercher :** tapez, tout simplement. Les filtres au-dessus de la liste la limitent au texte, aux images ou aux fichiers.
 - **Voir :** Espace (avec une recherche vide) ou ⌘Y, ou la flèche au bord droit d’une ligne.
-- **Épingler :** le bouton d’épingle d’une ligne ou ⌥P. Supprimez un élément avec ⌥⌫.
-- **Plusieurs à la fois :** Maj+↑/↓ ou ⌘-clic, puis Retour.
+- **Épingler :** le bouton d’épingle d’une ligne ou ⌥P. Supprimez un élément avec ⌥⌫. ⌘ + la lettre d’un élément épinglé le colle.
+- **Plusieurs à la fois :** Maj-clic sur un élément, puis Maj-clic sur un autre sélectionne tout ce qui se trouve entre les deux ; ou ⌘-clic, ou Maj+↑/↓. Puis Retour.
+- **Texte d’une image :** le bouton de texte à côté de l’épingle, sur la ligne de l’image. Une coche indique que le texte est dans le presse-papiers.
+- **Mettre l’enregistrement en pause :** ⌥-clic sur l’icône de la barre des menus ; ⌥⇧-clic ignore seulement la copie suivante.
 - **Réglages :** ⌘, dans la fenêtre d’historique, ou l’icône de la barre des menus ▸ Réglages. Sections à gauche : Général, Raccourcis, Fenêtre d’historique, Barre des menus, Stockage, Épingles, Ignorer, Confidentialité et À propos.
 
 <img src="images/fr/about.jpg" alt="La section À propos des réglages : développeur, contacts et soutien">

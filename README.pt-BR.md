@@ -22,7 +22,7 @@ Um gerenciador de histórico da área de transferência para macOS. O MultiRam g
 | <img src="images/pt-BR/images.jpg" alt="O filtro Imagens mostra só as imagens"> | <img src="images/pt-BR/preview.jpg" alt="Espaço abre o item inteiro no painel lateral"> |
 | **Filtros:** só texto, só imagens ou só arquivos | **Pré-visualização:** Espaço ou ⌘Y mostra o item inteiro |
 | <img src="images/pt-BR/merge.jpg" alt="Três itens selecionados, numerados na ordem em que foram escolhidos"> | <img src="images/pt-BR/settings.jpg" alt="Ajustes com barra lateral e busca"> |
-| **Colar vários como um só:** Shift+↓ ou ⌘-clique e depois Return | **Ajustes:** barra lateral com busca, mudanças na hora |
+| **Colar vários como um só:** Shift-clique ou ⌘-clique e depois Return | **Ajustes:** barra lateral com busca, mudanças na hora |
 
 ## Sempre à mão
 
@@ -30,16 +30,20 @@ Pressione **Option + V** e o histórico abre bem ao lado do cursor. Digite para 
 
 ## O que ele faz
 
-- **Lembra de tudo o que você copia:** texto, código, links, imagens e arquivos, até o número de itens que você escolher.
+- **Lembra de tudo o que você copia:** texto, código, links, imagens e arquivos, até o número de itens que você escolher. Em Ajustes ▸ Armazenamento você escolhe quais deles guardar.
 - **Cola por você.** Escolha um item e ele vai parar no app em que você estava trabalhando; a formatação pode ser removida no caminho.
-- **Busca** no texto inteiro de cada item, sem diferenciar maiúsculas e minúsculas; em russo, «ё» e «е» contam como a mesma letra.
+- **Busca** no texto inteiro de cada item, sem diferenciar maiúsculas e minúsculas; em russo, «ё» e «е» contam como a mesma letra. Quatro modos de busca: exata, aproximada, expressões regulares e mista; as correspondências ficam destacadas.
 - **Filtros** acima da lista: Tudo, Texto, Imagens, Arquivos.
 - **Pré-visualização.** Espaço ou ⌘Y abre o item em um painel lateral: o texto inteiro ou a imagem no tamanho original.
 - **Abra imagens em outros apps.** Abaixo da imagem, no painel lateral, há botões para os editores encontrados no seu Mac: Pré-Visualização, Photoshop, Illustrator e outros.
-- **Itens fixados.** Fixe o que você cola com frequência; as linhas fixadas ficam no topo, com um leve tom da cor que você escolher.
-- **Cole vários itens como um só.** Selecione-os com Shift+↑/↓ ou ⌘-clique (os números mostram a ordem) e pressione Return: o texto deles é colado em um único bloco, um item por linha.
-- **Faz a própria limpeza.** Itens com mais de um dia, uma semana, um mês, três meses ou um ano podem ser removidos automaticamente; os fixados ficam.
-- **Exceções.** Ignore apps, tipos de dados ou textos que correspondam a um padrão; pause a gravação com um clique.
+- **Copie o texto de imagens.** O botão de texto ao lado do de fixar, na linha de uma imagem, reconhece o texto nela e o copia. O reconhecimento acontece no seu Mac, sem internet, e identifica o idioma sozinho.
+- **Itens fixados.** Fixe o que você cola com frequência; as linhas fixadas ficam no topo, com um leve tom da cor que você escolher. Cada item fixado ganha uma letra: ⌘ + essa letra na janela do histórico cola o item. A letra, o título e o texto podem ser alterados em Ajustes ▸ Fixar.
+- **Cole vários itens como um só.** Selecione-os com Shift-clique, ⌘-clique ou Shift+↑/↓ (os números mostram a ordem) e pressione Return: o texto deles é colado em um único bloco, um item por linha. Dê Shift-clique em um item e depois em outro acima ou abaixo, e tudo o que estiver entre eles é selecionado.
+- **Faz a própria limpeza.** Itens com mais de um dia, uma semana, um mês, três meses ou um ano podem ser removidos automaticamente; os fixados ficam. O histórico também pode ser apagado quando você sai do MultiRam.
+- **Exceções.** Ignore apps, tipos de dados ou textos que correspondam a um padrão. ⌥-clique no ícone da barra de menus pausa a gravação; ⌥⇧-clique ignora só a próxima cópia.
+- **Funciona em campos de senha.** Neles o macOS bloqueia atalhos só com Option, então o histórico abre com Control + Option + V. Um aviso abaixo do ícone da barra de menus diz qual app ativou a entrada segura.
+- **Abre onde você quiser:** junto ao cursor, junto ao ícone da barra de menus, no centro da janela ou da tela, ou onde você o deixou.
+- **Do seu jeito.** Ordem por última cópia, primeira cópia ou número de cópias; itens fixados no topo ou embaixo; a última cópia ao lado do ícone da barra de menus; ícones dos apps; tabulações, quebras de linha e espaços como símbolos; abrir ao iniciar sessão.
 - **Atualizações.** Uma vez por dia, o MultiRam consulta o GitHub para saber qual é a versão mais recente e oferece a página de download. Seu histórico nunca sai do seu Mac.
 - **No seu idioma:** inglês, espanhol, francês, alemão, português, chinês (simplificado e tradicional), russo e ucraniano. O MultiRam segue o idioma do sistema ou o que você escolher em Ajustes ▸ Geral; se o seu idioma não estiver entre eles, ele usa o inglês.
 
@@ -84,12 +88,14 @@ O macOS lembra da escolha. As atualizações são assinadas da mesma forma, ent�
 
 ## Como usar
 
-- **Abrir:** Option + V, ou Control + Option + V em campos de senha, ou o ícone do MultiRam na barra de menus ▸ Mostrar Histórico. Os dois atalhos podem ser alterados em Ajustes ▸ Atalhos.
+- **Abrir:** Option + V, ou Control + Option + V em campos de senha, ou o ícone do MultiRam na barra de menus ▸ Mostrar Histórico. Os dois atalhos podem ser alterados em Ajustes ▸ Atalhos. Mantenha Option pressionada e aperte V de novo para descer pela lista; solte Option para colar o item.
 - **Colar:** clique em um item ou pressione Return. ⌥ copia sem colar; ⇧⌘ cola sem formatação.
 - **Encontrar:** é só digitar. Os filtros acima da lista a restringem a texto, imagens ou arquivos.
 - **Ver:** Espaço (com a busca vazia) ou ⌘Y, ou a seta na borda direita de uma linha.
-- **Fixar:** o botão de fixar na linha ou ⌥P. Para apagar um item, ⌥⌫.
-- **Vários de uma vez:** Shift+↑/↓ ou ⌘-clique e depois Return.
+- **Fixar:** o botão de fixar na linha ou ⌥P. Para apagar um item, ⌥⌫. ⌘ + a letra de um item fixado cola o item.
+- **Vários de uma vez:** Shift-clique em um item e depois Shift-clique em outro seleciona tudo o que estiver entre eles; ou ⌘-clique, ou Shift+↑/↓. Depois, Return.
+- **Texto de uma imagem:** o botão de texto ao lado do de fixar, na linha da imagem. Uma marca de seleção indica que o texto já está na área de transferência.
+- **Pausar a gravação:** ⌥-clique no ícone da barra de menus; ⌥⇧-clique ignora só a próxima cópia.
 - **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Fixar, Ignorar, Privacidade e Sobre.
 
 <img src="images/pt-BR/about.jpg" alt="A seção Sobre nos Ajustes: desenvolvedor, contato e apoio">

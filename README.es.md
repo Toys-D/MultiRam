@@ -22,7 +22,7 @@ Un gestor del historial del portapapeles para macOS. MultiRam guarda los textos,
 | <img src="images/es/images.jpg" alt="El filtro Imágenes muestra solo imágenes"> | <img src="images/es/preview.jpg" alt="Espacio abre el elemento completo en el panel lateral"> |
 | **Filtros:** solo texto, solo imágenes o solo archivos | **Vista previa:** Espacio o ⌘Y muestra el elemento completo |
 | <img src="images/es/merge.jpg" alt="Tres elementos seleccionados, numerados en el orden de selección"> | <img src="images/es/settings.jpg" alt="Ajustes con barra lateral y búsqueda"> |
-| **Pegar varios como uno:** Mayúsculas+↓ o ⌘-clic y luego Retorno | **Ajustes:** barra lateral con búsqueda, cambios al instante |
+| **Pegar varios como uno:** Mayúsculas-clic o ⌘-clic y luego Retorno | **Ajustes:** barra lateral con búsqueda, cambios al instante |
 
 ## Siempre a mano
 
@@ -30,16 +30,20 @@ Pulsa **Opción + V** y el historial se abre justo junto al cursor. Escribe para
 
 ## Qué hace
 
-- **Recuerda todo lo que copias:** texto, código, enlaces, imágenes y archivos, hasta el número de elementos que elijas.
+- **Recuerda todo lo que copias:** texto, código, enlaces, imágenes y archivos, hasta el número de elementos que elijas. En Ajustes ▸ Almacenamiento eliges cuáles de ellos guardar.
 - **Pega por ti.** Elige un elemento y aparece en la app en la que estabas trabajando; si quieres, sin formato.
-- **Búsqueda** en el texto completo de cada elemento, sin distinguir mayúsculas de minúsculas; en ruso, «ё» y «е» cuentan como una sola letra.
+- **Búsqueda** en el texto completo de cada elemento, sin distinguir mayúsculas de minúsculas; en ruso, «ё» y «е» cuentan como una sola letra. Cuatro modos de búsqueda: exacta, aproximada, expresiones regulares y mixta; las coincidencias se resaltan.
 - **Filtros** encima de la lista: Todo, Texto, Imágenes, Archivos.
 - **Vista previa.** Espacio o ⌘Y abre el elemento en un panel lateral: el texto completo o la imagen a su tamaño real.
 - **Abre imágenes en otras apps.** Debajo de la imagen, en el panel lateral, hay botones para los editores que haya en tu Mac: Vista Previa, Photoshop, Illustrator y otros.
-- **Fijados.** Fija lo que pegas a menudo: las filas fijadas se quedan arriba, con un ligero tono del color que elijas.
-- **Pega varios elementos como uno.** Selecciónalos con Mayúsculas+↑/↓ o ⌘-clic (los números indican el orden) y pulsa Retorno: su texto se pega como un solo bloque, un elemento por línea.
-- **Se ordena solo.** Los elementos de más de un día, una semana, un mes, tres meses o un año pueden eliminarse automáticamente; los fijados se quedan.
-- **Exclusiones.** Ignora las apps, los tipos de datos o el texto que coincida con un patrón que elijas; pausa el registro con un clic.
+- **Copia el texto de las imágenes.** El botón de texto junto al de fijar, en la fila de una imagen, reconoce el texto que contiene y lo copia. El reconocimiento se hace en tu Mac, sin internet, y detecta el idioma solo.
+- **Fijados.** Fija lo que pegas a menudo: las filas fijadas se quedan arriba, con un ligero tono del color que elijas. Cada elemento fijado tiene una letra: ⌘ + esa letra en la ventana del historial lo pega. La letra, el título y el texto se cambian en Ajustes ▸ Anclas.
+- **Pega varios elementos como uno.** Selecciónalos con Mayúsculas-clic, ⌘-clic o Mayúsculas+↑/↓ (los números indican el orden) y pulsa Retorno: su texto se pega como un solo bloque, un elemento por línea. Haz Mayúsculas-clic en un elemento y luego en otro más arriba o más abajo, y se selecciona todo lo que hay entre ellos.
+- **Se ordena solo.** Los elementos de más de un día, una semana, un mes, tres meses o un año pueden eliminarse automáticamente; los fijados se quedan. El historial también puede borrarse al salir de MultiRam.
+- **Exclusiones.** Ignora las apps, los tipos de datos o el texto que coincida con un patrón que elijas. ⌥-clic en el icono de la barra de menús pausa el registro; ⌥⇧-clic omite solo la siguiente copia.
+- **Funciona en los campos de contraseña.** Allí macOS bloquea los atajos que solo usan Opción, así que el historial se abre con Control + Opción + V. Un aviso bajo el icono de la barra de menús indica qué app activó la entrada segura.
+- **Se abre donde quieras:** junto al cursor, junto al icono de la barra de menús, en el centro de la ventana o de la pantalla, o donde lo dejaste.
+- **A tu manera.** Orden por última copia, primera copia o número de copias; elementos fijados arriba o abajo; la última copia junto al icono de la barra de menús; iconos de las apps; tabulaciones, saltos de línea y espacios como símbolos; abrir al iniciar sesión.
 - **Actualizaciones.** Una vez al día, MultiRam consulta en GitHub cuál es la última versión y te ofrece su página de descarga. Tu historial nunca sale de tu Mac.
 - **En tu idioma:** inglés, español, francés, alemán, portugués, chino (simplificado y tradicional), ruso y ucraniano. MultiRam usa el idioma del sistema o el que elijas en Ajustes ▸ General; si no tiene el tuyo, usa el inglés.
 
@@ -84,12 +88,14 @@ macOS recuerda la elección. Las actualizaciones se firman de la misma manera, a
 
 ## Cómo se usa
 
-- **Abrir:** Opción + V, o Control + Opción + V en los campos de contraseña, o el icono de MultiRam en la barra de menús ▸ Mostrar historial. Puedes cambiar ambos atajos en Ajustes ▸ Atajos.
+- **Abrir:** Opción + V, o Control + Opción + V en los campos de contraseña, o el icono de MultiRam en la barra de menús ▸ Mostrar historial. Puedes cambiar ambos atajos en Ajustes ▸ Atajos. Mantén pulsada Opción y vuelve a pulsar V para bajar por la lista; suelta Opción para pegar el elemento.
 - **Pegar:** haz clic en un elemento o pulsa Retorno. ⌥ copia sin pegar; ⇧⌘ pega sin formato.
 - **Buscar:** basta con escribir. Los filtros encima de la lista la reducen a texto, imágenes o archivos.
 - **Ver:** Espacio (con la búsqueda vacía) o ⌘Y, o la flecha del borde derecho de una fila.
-- **Fijar:** el botón de fijar de una fila o ⌥P. Para eliminar un elemento, ⌥⌫.
-- **Varios a la vez:** Mayúsculas+↑/↓ o ⌘-clic y luego Retorno.
+- **Fijar:** el botón de fijar de una fila o ⌥P. Para eliminar un elemento, ⌥⌫. ⌘ + la letra de un elemento fijado lo pega.
+- **Varios a la vez:** Mayúsculas-clic en un elemento y luego Mayúsculas-clic en otro selecciona todo lo que hay entre ellos; o ⌘-clic, o Mayúsculas+↑/↓. Luego Retorno.
+- **Texto de una imagen:** el botón de texto junto al de fijar, en la fila de la imagen. Una marca de verificación indica que el texto ya está en el portapapeles.
+- **Pausar el registro:** ⌥-clic en el icono de la barra de menús; ⌥⇧-clic omite solo la siguiente copia.
 - **Ajustes:** ⌘, en la ventana del historial, o el icono de la barra de menús ▸ Ajustes. Secciones a la izquierda: General, Atajos, Ventana del historial, Barra de menús, Almacenamiento, Anclas, Exclusiones, Privacidad y Acerca de.
 
 <img src="images/es/about.jpg" alt="La sección Acerca de en Ajustes: desarrollador, contacto y apoyo">
