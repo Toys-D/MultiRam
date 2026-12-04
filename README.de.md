@@ -45,6 +45,7 @@ Drücken Sie **Option + V**, und der Verlauf öffnet sich direkt am Cursor. Tipp
 - **Öffnet sich, wo Sie möchten:** am Zeiger, am Symbol in der Menüleiste, in der Mitte des Fensters oder des Bildschirms oder dort, wo Sie es zuletzt gelassen haben.
 - **Nach Ihren Wünschen.** Sortierung nach letzter oder erster Kopie oder nach Anzahl der Kopien; angeheftete Einträge oben oder unten; die letzte Kopie neben dem Symbol in der Menüleiste; App-Symbole; Tabulatoren, Zeilenumbrüche und Leerzeichen als Symbole; Start bei der Anmeldung.
 - **Updates.** Einmal am Tag fragt MultiRam bei GitHub nach der neuesten Version und bietet deren Downloadseite an. Ihr Verlauf verlässt Ihren Mac nie.
+- **Hilfe in der App.** Einstellungen ▸ Hilfe erklärt in acht kurzen Themen, wie Sie den Verlauf öffnen, Einträge einsetzen, suchen und ansehen, Text aus einem Bild übernehmen, Einträge anheften, mehrere Einträge auf einmal einsetzen und die Aufzeichnung pausieren. Das Symbol in der Menüleiste ▸ Hilfe (⌘?) öffnet sie ebenfalls.
 - **In Ihrer Sprache:** Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch (vereinfacht und traditionell), Russisch und Ukrainisch. MultiRam folgt der Systemsprache oder der Sprache, die Sie unter Einstellungen ▸ Allgemein wählen; fehlt Ihre, verwendet MultiRam Englisch.
 
 ## Unterstützte Sprachen
@@ -96,7 +97,8 @@ macOS merkt sich diese Entscheidung. Updates sind auf dieselbe Weise signiert un
 - **Mehrere auf einmal:** Shift-Klick auf einen Eintrag, dann Shift-Klick auf einen anderen wählt alles dazwischen aus; oder ⌘-Klick, oder Shift+↑/↓. Dann Return.
 - **Text aus einem Bild:** die Text-Taste neben der Stecknadel in der Zeile eines Bildes. Ein Häkchen bedeutet, dass der Text in der Zwischenablage ist.
 - **Aufzeichnung pausieren:** ⌥-Klick auf das Symbol in der Menüleiste; ⌥⇧-Klick überspringt nur die nächste Kopie.
-- **Einstellungen:** ⌘, im Verlaufsfenster oder das Symbol in der Menüleiste ▸ Einstellungen. Die Bereiche links: Allgemein, Tastenkurzbefehle, Verlaufsfenster, Menüleiste, Speicher, Angeheftet, Ignorieren, Datenschutz und Über.
+- **Hilfe:** das Symbol in der Menüleiste ▸ Hilfe (⌘?) oder Einstellungen ▸ Hilfe.
+- **Einstellungen:** ⌘, im Verlaufsfenster oder das Symbol in der Menüleiste ▸ Einstellungen. Die Bereiche links: Allgemein, Tastenkurzbefehle, Verlaufsfenster, Menüleiste, Speicher, Angeheftet, Ignorieren, Datenschutz, Hilfe und Über.
 
 <img src="images/de/about.jpg" alt="Der Bereich „Über“ in den Einstellungen: Entwickler, Kontakt und Unterstützung">
 

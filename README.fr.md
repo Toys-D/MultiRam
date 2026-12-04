@@ -45,6 +45,7 @@ Appuyez sur **Option + V** et l’historique s’ouvre juste à côté du curseu
 - **S’ouvre où vous voulez :** au pointeur, à l’icône de la barre des menus, au centre de la fenêtre ou de l’écran, ou là où vous l’avez laissé.
 - **À votre façon.** Tri par dernière copie, première copie ou nombre de copies ; éléments épinglés en haut ou en bas ; la dernière copie à côté de l’icône de la barre des menus ; icônes des apps ; tabulations, retours à la ligne et espaces affichés par des symboles ; ouverture à la connexion.
 - **Mises à jour.** Une fois par jour, MultiRam demande à GitHub la dernière version publiée et vous propose sa page de téléchargement. Votre historique ne quitte jamais votre Mac.
+- **Aide dans l’app.** Réglages ▸ Aide explique, en huit thèmes courts, comment ouvrir l’historique, coller, chercher et voir les éléments, récupérer le texte d’une image, épingler, coller plusieurs éléments à la fois et mettre l’enregistrement en pause. L’icône de la barre des menus ▸ Aide (⌘?) l’ouvre aussi.
 - **Dans votre langue :** anglais, espagnol, français, allemand, portugais, chinois (simplifié et traditionnel), russe et ukrainien. MultiRam suit la langue du système, ou celle que vous choisissez dans Réglages ▸ Général ; s’il ne dispose pas de la vôtre, il utilise l’anglais.
 
 ## Langues disponibles
@@ -96,7 +97,8 @@ macOS retient ce choix. Les mises à jour sont signées de la même façon : ell
 - **Plusieurs à la fois :** Maj-clic sur un élément, puis Maj-clic sur un autre sélectionne tout ce qui se trouve entre les deux ; ou ⌘-clic, ou Maj+↑/↓. Puis Retour.
 - **Texte d’une image :** le bouton de texte à côté de l’épingle, sur la ligne de l’image. Une coche indique que le texte est dans le presse-papiers.
 - **Mettre l’enregistrement en pause :** ⌥-clic sur l’icône de la barre des menus ; ⌥⇧-clic ignore seulement la copie suivante.
-- **Réglages :** ⌘, dans la fenêtre d’historique, ou l’icône de la barre des menus ▸ Réglages. Sections à gauche : Général, Raccourcis, Fenêtre d’historique, Barre des menus, Stockage, Épingles, Ignorer, Confidentialité et À propos.
+- **Aide :** l’icône de la barre des menus ▸ Aide (⌘?), ou Réglages ▸ Aide.
+- **Réglages :** ⌘, dans la fenêtre d’historique, ou l’icône de la barre des menus ▸ Réglages. Sections à gauche : Général, Raccourcis, Fenêtre d’historique, Barre des menus, Stockage, Épingles, Ignorer, Confidentialité, Aide et À propos.
 
 <img src="images/fr/about.jpg" alt="La section À propos des réglages : développeur, contacts et soutien">
 

@@ -45,6 +45,7 @@ Pulsa **Opción + V** y el historial se abre justo junto al cursor. Escribe para
 - **Se abre donde quieras:** junto al cursor, junto al icono de la barra de menús, en el centro de la ventana o de la pantalla, o donde lo dejaste.
 - **A tu manera.** Orden por última copia, primera copia o número de copias; elementos fijados arriba o abajo; la última copia junto al icono de la barra de menús; iconos de las apps; tabulaciones, saltos de línea y espacios como símbolos; abrir al iniciar sesión.
 - **Actualizaciones.** Una vez al día, MultiRam consulta en GitHub cuál es la última versión y te ofrece su página de descarga. Tu historial nunca sale de tu Mac.
+- **Ayuda dentro de la app.** Ajustes ▸ Ayuda explica, en ocho temas breves, cómo abrir el historial, pegar, buscar y ver elementos, sacar el texto de una imagen, fijar elementos, pegar varios a la vez y pausar el registro. También se abre desde el icono de la barra de menús ▸ Ayuda (⌘?).
 - **En tu idioma:** inglés, español, francés, alemán, portugués, chino (simplificado y tradicional), ruso y ucraniano. MultiRam usa el idioma del sistema o el que elijas en Ajustes ▸ General; si no tiene el tuyo, usa el inglés.
 
 ## Idiomas disponibles
@@ -96,7 +97,8 @@ macOS recuerda la elección. Las actualizaciones se firman de la misma manera, a
 - **Varios a la vez:** Mayúsculas-clic en un elemento y luego Mayúsculas-clic en otro selecciona todo lo que hay entre ellos; o ⌘-clic, o Mayúsculas+↑/↓. Luego Retorno.
 - **Texto de una imagen:** el botón de texto junto al de fijar, en la fila de la imagen. Una marca de verificación indica que el texto ya está en el portapapeles.
 - **Pausar el registro:** ⌥-clic en el icono de la barra de menús; ⌥⇧-clic omite solo la siguiente copia.
-- **Ajustes:** ⌘, en la ventana del historial, o el icono de la barra de menús ▸ Ajustes. Secciones a la izquierda: General, Atajos, Ventana del historial, Barra de menús, Almacenamiento, Anclas, Exclusiones, Privacidad y Acerca de.
+- **Ayuda:** el icono de la barra de menús ▸ Ayuda (⌘?), o Ajustes ▸ Ayuda.
+- **Ajustes:** ⌘, en la ventana del historial, o el icono de la barra de menús ▸ Ajustes. Secciones a la izquierda: General, Atajos, Ventana del historial, Barra de menús, Almacenamiento, Anclas, Exclusiones, Privacidad, Ayuda y Acerca de.
 
 <img src="images/es/about.jpg" alt="La sección Acerca de en Ajustes: desarrollador, contacto y apoyo">
 

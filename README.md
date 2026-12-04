@@ -45,6 +45,7 @@ Press **Option + V** and the history opens right at the cursor. Type to search, 
 - **Opens where you want:** at the cursor, at the menu bar icon, in the center of the window or the screen, or where you left it.
 - **Set it up your way.** Sort by last copy, first copy or number of copies; pinned items on top or at the bottom; the latest copy next to the menu bar icon; app icons; tabs, line breaks and spaces shown as symbols; launch at login.
 - **Updates.** Once a day MultiRam asks GitHub for the latest release and offers its download page. Your history never leaves your Mac.
+- **Help inside the app.** Settings ▸ Help explains, in eight short topics, how to open the history, paste, find and look at items, take text from an image, use pins, paste several items at once and pause recording. The menu bar icon ▸ Help (⌘?) opens it.
 - **In your language:** English, Spanish, French, German, Portuguese, Chinese (Simplified and Traditional), Russian and Ukrainian. MultiRam follows the system language, or the one you pick in Settings ▸ General; if it doesn't have yours, it uses English.
 
 ## Supported languages
@@ -96,7 +97,8 @@ macOS remembers the choice. Updates are signed the same way, so they keep both t
 - **Several at once:** Shift-click one item, then Shift-click another to select everything between them; or ⌘-click, or Shift+↑/↓. Then press Return.
 - **Text from an image:** the text button next to the pin in a picture's row. A checkmark means the text is on the clipboard.
 - **Pause recording:** ⌥-click the menu bar icon; ⌥⇧-click skips only the next copy.
-- **Settings:** ⌘, in the history window or the menu bar icon ▸ Settings. Sections on the left: General, Shortcuts, History Window, Menu Bar, Storage, Pins, Ignore, Privacy and About.
+- **Help:** the menu bar icon ▸ Help (⌘?), or Settings ▸ Help.
+- **Settings:** ⌘, in the history window or the menu bar icon ▸ Settings. Sections on the left: General, Shortcuts, History Window, Menu Bar, Storage, Pins, Ignore, Privacy, Help and About.
 
 <img src="images/en/about.jpg" alt="The About section in Settings: developer, contacts and support">
 
@@ -160,6 +162,7 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 - **Открывается, где удобно:** у курсора, у значка в строке меню, в центре окна или экрана или там, где вы её оставили.
 - **Настраивается под вас.** Сортировка по последнему или первому копированию или по числу копирований; закреплённые сверху или снизу; последняя запись рядом со значком в строке меню; значки программ; табуляции, переносы строк и пробелы символами; запуск при входе в систему.
 - **Обновления.** Раз в сутки MultiRam спрашивает у GitHub номер последнего релиза и предлагает страницу загрузки. История никогда не покидает Mac.
+- **Справка внутри программы.** «Настройки ▸ Справка» в восьми коротких темах объясняет, как открыть историю, вставлять, искать и просматривать записи, брать текст с картинки, закреплять записи, вставлять несколько записей сразу и ставить запись на паузу. Открывается и из меню значка ▸ «Справка» (⌘?).
 - **На вашем языке:** английский, испанский, французский, немецкий, португальский, китайский (упрощённый и традиционный), русский и украинский. MultiRam выбирает язык по системе или тот, что вы укажете в «Настройки ▸ Основные»; если вашего языка нет, программа будет на английском.
 
 ### Поддерживаемые языки
@@ -211,7 +214,8 @@ macOS запомнит выбор. Обновления подписаны та�
 - **Несколько сразу:** Shift-щелчок по одной записи, затем Shift-щелчок по другой выделит всё между ними; или ⌘-щелчок, или Shift+↑/↓. Затем Return.
 - **Текст с картинки:** кнопка рядом с булавкой у картинки. Галочка значит, что текст уже в буфере обмена.
 - **Пауза записи:** ⌥-щелчок по значку в строке меню; ⌥⇧-щелчок пропускает только следующее копирование.
-- **Настройки:** ⌘, в окне истории или значок в строке меню ▸ «Настройки». Разделы слева: «Основные», «Клавиши», «Окно истории», «Строка меню», «Хранение», «Прикреплённые», «Исключения», «Конфиденциальность» и «О программе».
+- **Справка:** значок в строке меню ▸ «Справка» (⌘?) или «Настройки ▸ Справка».
+- **Настройки:** ⌘, в окне истории или значок в строке меню ▸ «Настройки». Разделы слева: «Основные», «Клавиши», «Окно истории», «Строка меню», «Хранение», «Прикреплённые», «Исключения», «Конфиденциальность», «Справка» и «О программе».
 
 <img src="images/ru/about.jpg" alt="Раздел «О программе» в настройках: разработчик, контакты и поддержка">
 

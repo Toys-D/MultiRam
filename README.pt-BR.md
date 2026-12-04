@@ -45,6 +45,7 @@ Pressione **Option + V** e o histórico abre bem ao lado do cursor. Digite para 
 - **Abre onde você quiser:** junto ao cursor, junto ao ícone da barra de menus, no centro da janela ou da tela, ou onde você o deixou.
 - **Do seu jeito.** Ordem por última cópia, primeira cópia ou número de cópias; itens fixados no topo ou embaixo; a última cópia ao lado do ícone da barra de menus; ícones dos apps; tabulações, quebras de linha e espaços como símbolos; abrir ao iniciar sessão.
 - **Atualizações.** Uma vez por dia, o MultiRam consulta o GitHub para saber qual é a versão mais recente e oferece a página de download. Seu histórico nunca sai do seu Mac.
+- **Ajuda dentro do app.** Ajustes ▸ Ajuda explica, em oito temas curtos, como abrir o histórico, colar, buscar e ver itens, tirar o texto de uma imagem, fixar itens, colar vários de uma vez e pausar a gravação. Também abre pelo ícone da barra de menus ▸ Ajuda (⌘?).
 - **No seu idioma:** inglês, espanhol, francês, alemão, português, chinês (simplificado e tradicional), russo e ucraniano. O MultiRam segue o idioma do sistema ou o que você escolher em Ajustes ▸ Geral; se o seu idioma não estiver entre eles, ele usa o inglês.
 
 ## Idiomas disponíveis
@@ -96,7 +97,8 @@ O macOS lembra da escolha. As atualizações são assinadas da mesma forma, ent�
 - **Vários de uma vez:** Shift-clique em um item e depois Shift-clique em outro seleciona tudo o que estiver entre eles; ou ⌘-clique, ou Shift+↑/↓. Depois, Return.
 - **Texto de uma imagem:** o botão de texto ao lado do de fixar, na linha da imagem. Uma marca de seleção indica que o texto já está na área de transferência.
 - **Pausar a gravação:** ⌥-clique no ícone da barra de menus; ⌥⇧-clique ignora só a próxima cópia.
-- **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Fixar, Ignorar, Privacidade e Sobre.
+- **Ajuda:** o ícone da barra de menus ▸ Ajuda (⌘?), ou Ajustes ▸ Ajuda.
+- **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Fixar, Ignorar, Privacidade, Ajuda e Sobre.
 
 <img src="images/pt-BR/about.jpg" alt="A seção Sobre nos Ajustes: desenvolvedor, contato e apoio">
 
