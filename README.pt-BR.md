@@ -100,6 +100,8 @@ O macOS lembra da escolha. As atualizações são assinadas da mesma forma, ent�
 - **Ajuda:** o ícone da barra de menus ▸ Ajuda (⌘?), ou Ajustes ▸ Ajuda.
 - **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Fixar, Ignorar, Privacidade, Ajuda e Sobre.
 
+<img src="images/pt-BR/help.jpg" alt="A seção Ajuda nos Ajustes: temas curtos sobre como usar o MultiRam">
+
 <img src="images/pt-BR/about.jpg" alt="A seção Sobre nos Ajustes: desenvolvedor, contato e apoio">
 
 ## Apoie o projeto

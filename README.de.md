@@ -100,6 +100,8 @@ macOS merkt sich diese Entscheidung. Updates sind auf dieselbe Weise signiert un
 - **Hilfe:** das Symbol in der Menüleiste ▸ Hilfe (⌘?) oder Einstellungen ▸ Hilfe.
 - **Einstellungen:** ⌘, im Verlaufsfenster oder das Symbol in der Menüleiste ▸ Einstellungen. Die Bereiche links: Allgemein, Tastenkurzbefehle, Verlaufsfenster, Menüleiste, Speicher, Angeheftet, Ignorieren, Datenschutz, Hilfe und Über.
 
+<img src="images/de/help.jpg" alt="Der Bereich „Hilfe“ in den Einstellungen: kurze Themen zur Bedienung von MultiRam">
+
 <img src="images/de/about.jpg" alt="Der Bereich „Über“ in den Einstellungen: Entwickler, Kontakt und Unterstützung">
 
 ## Projekt unterstützen

@@ -100,6 +100,8 @@ macOS remembers the choice. Updates are signed the same way, so they keep both t
 - **Help:** the menu bar icon ▸ Help (⌘?), or Settings ▸ Help.
 - **Settings:** ⌘, in the history window or the menu bar icon ▸ Settings. Sections on the left: General, Shortcuts, History Window, Menu Bar, Storage, Pins, Ignore, Privacy, Help and About.
 
+<img src="images/en/help.jpg" alt="The Help section in Settings: short topics on how to use MultiRam">
+
 <img src="images/en/about.jpg" alt="The About section in Settings: developer, contacts and support">
 
 ## Support the project
@@ -216,6 +218,8 @@ macOS запомнит выбор. Обновления подписаны та�
 - **Пауза записи:** ⌥-щелчок по значку в строке меню; ⌥⇧-щелчок пропускает только следующее копирование.
 - **Справка:** значок в строке меню ▸ «Справка» (⌘?) или «Настройки ▸ Справка».
 - **Настройки:** ⌘, в окне истории или значок в строке меню ▸ «Настройки». Разделы слева: «Основные», «Клавиши», «Окно истории», «Строка меню», «Хранение», «Прикреплённые», «Исключения», «Конфиденциальность», «Справка» и «О программе».
+
+<img src="images/ru/help.jpg" alt="Раздел «Справка» в настройках: короткие темы о том, как пользоваться MultiRam">
 
 <img src="images/ru/about.jpg" alt="Раздел «О программе» в настройках: разработчик, контакты и поддержка">
 

@@ -100,6 +100,8 @@ macOS retient ce choix. Les mises à jour sont signées de la même façon : ell
 - **Aide :** l’icône de la barre des menus ▸ Aide (⌘?), ou Réglages ▸ Aide.
 - **Réglages :** ⌘, dans la fenêtre d’historique, ou l’icône de la barre des menus ▸ Réglages. Sections à gauche : Général, Raccourcis, Fenêtre d’historique, Barre des menus, Stockage, Épingles, Ignorer, Confidentialité, Aide et À propos.
 
+<img src="images/fr/help.jpg" alt="La section Aide des réglages : de courts thèmes sur l’utilisation de MultiRam">
+
 <img src="images/fr/about.jpg" alt="La section À propos des réglages : développeur, contacts et soutien">
 
 ## Soutenir le projet
