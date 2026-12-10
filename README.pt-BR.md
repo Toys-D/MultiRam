@@ -7,62 +7,88 @@
 [![License: freeware](https://img.shields.io/badge/license-freeware-green)](LICENSE)
 [![Languages: 9](https://img.shields.io/badge/languages-9-informational)](#idiomas-disponíveis)
 
-[English](README.md) · [Русский](README.md#по-русски) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Português** · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
+[English](README.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Português** · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
 
 Um gerenciador de histórico da área de transferência para macOS. O MultiRam guarda os textos, as imagens e os arquivos que você copia, encontra qualquer um deles em um segundo e cola de volta onde você está trabalhando.
 
-**[Baixar MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg)** · macOS 14 ou posterior · Intel e Apple Silicon · 9 idiomas · gratuito
+**[Baixar MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg)** · macOS 14 ou posterior · Intel e Apple Silicon · 9 idiomas · gratuito · **[Guia do usuário](docs/pt-BR/HELP.md)**
 
-<img src="images/pt-BR/banner.jpg" alt="MultiRam History: Seu histórico da área de transferência, sempre à mão">
+<img src="images/pt-BR/banner.jpg" alt="MultiRam History: seu histórico da área de transferência, sempre à mão">
 
-<img src="images/pt-BR/popup.jpg" alt="A janela do histórico: itens fixados no topo; abaixo, texto, código e imagens">
+<img src="images/en/popup.jpg" alt="A janela do histórico: itens fixados no topo; abaixo, texto, links, arquivos e imagens">
 
 | | |
 |:---:|:---:|
-| <img src="images/pt-BR/images.jpg" alt="O filtro Imagens mostra só as imagens"> | <img src="images/pt-BR/preview.jpg" alt="Espaço abre o item inteiro no painel lateral"> |
+| <img src="images/en/images.jpg" alt="O filtro Imagens mostra só as imagens"> | <img src="images/en/preview.jpg" alt="O painel lateral mostra a imagem inteira, com botões para abri-la em outros apps"> |
 | **Filtros:** só texto, só imagens ou só arquivos | **Pré-visualização:** Espaço ou ⌘Y mostra o item inteiro |
-| <img src="images/pt-BR/merge.jpg" alt="Três itens selecionados, numerados na ordem em que foram escolhidos"> | <img src="images/pt-BR/settings.jpg" alt="Ajustes com barra lateral e busca"> |
-| **Colar vários como um só:** Shift-clique ou ⌘-clique e depois Return | **Ajustes:** barra lateral com busca, mudanças na hora |
+| <img src="images/en/note.jpg" alt="Uma nota digitada abaixo de uma lista de tarefas no painel lateral"> | <img src="images/en/note-popover.jpg" alt="O ⓘ em uma linha mostra a nota em um pequeno balão"> |
+| **Notas:** escreva algumas palavras sobre qualquer item | **ⓘ** mostra a nota sem abrir o painel |
+| <img src="images/en/ocr.jpg" alt="O texto reconhecido em uma imagem é copiado e aparece como um novo item"> | <img src="images/en/merge.jpg" alt="Três itens selecionados, numerados na ordem em que serão colados"> |
+| **Texto de uma imagem:** um clique, sem internet | **Colar vários como um só:** Shift-clique, ⌘-clique ou Shift+↑/↓ |
 
 ## Sempre à mão
 
 Pressione **Option + V** e o histórico abre bem ao lado do cursor. Digite para buscar, pressione **Return** para colar o item no app em que você estava trabalhando ou pressione **Espaço** para vê-lo por inteiro. Em um campo de senha, onde o macOS bloqueia os atalhos só com Option, **Control + Option + V** abre o histórico do mesmo jeito.
 
+Primeira vez por aqui? O **[guia do usuário](docs/pt-BR/HELP.md)** explica tudo passo a passo, com imagens.
+
+## Novidades da versão 1.9.6
+
+- **A seta ▸ em todas as linhas.** Agora todo item do histórico tem a seta que abre o painel lateral, então até um item curto, de uma linha só, pode ganhar uma nota com um clique.
+
+A versão 1.9.5 trouxe as notas:
+
+- **Notas nos itens.** Na parte de baixo do painel lateral, todo item tem um campo **Nota…**. Escreva por que você o guardou, de onde ele veio ou o que fazer com ele. A nota se salva sozinha; **Return** ou **Esc** a encerram, **⇧Return** começa uma nova linha.
+- **ⓘ na linha.** Um item com nota mostra **ⓘ** ao lado do botão de fixar. Clique nele ou deixe o ponteiro sobre ele, e a nota aparece em um pequeno balão; o painel lateral continua fechado.
+- **A busca também encontra as notas** (em todos os modos, menos no aproximado). A nota nunca é colada com o item, continua lá quando você copia o mesmo texto de novo e é apagada junto com o item.
+- **Uma pré-visualização mais estável.** Quando o painel lateral acompanha as setas do teclado, a janela mantém a largura, então o cabeçalho e os filtros ficam no lugar.
+
+Antes, na 1.9.x:
+
+- **A pré-visualização acompanha a seleção.** Com o painel lateral aberto, ↑/↓, Home/End e Shift+setas mostram cada item à medida que você chega nele; uma busca leva o painel ao primeiro resultado. Passar o mouse sobre outras linhas não muda o que ele mostra, então você chega ao painel sem problemas.
+- **A janela não pula mais.** Um filtro não encolhe nem estica mais a janela enquanto ela está aberta. Um filtro sem nada dentro avisa: *Ainda não há arquivos no histórico* (e o mesmo vale para texto e imagens).
+- **Uma ampulheta na primeira vez.** Por até um minuto depois de o app abrir, o macOS ainda está carregando os modelos de reconhecimento de texto. Nesse período, o botão de texto mostra uma ampulheta com uma dica e passa ao reconhecimento sozinho quando os modelos ficam prontos.
+- **Texto de imagens estreitas.** Uma única linha copiada como imagem (de um terminal, por exemplo, com 1200 × 62 pixels) é ampliada antes do reconhecimento, para que letras pequenas, inclusive em cirílico, saiam certas.
+- **Ajuda dentro do app:** Ajustes ▸ Ajuda ou o ícone da barra de menus ▸ Ajuda (⌘?).
+
+Todas as versões e mudanças: [Releases](https://github.com/Toys-D/MultiRam/releases).
+
 ## O que ele faz
 
-- **Lembra de tudo o que você copia:** texto, código, links, imagens e arquivos, até o número de itens que você escolher. Em Ajustes ▸ Armazenamento você escolhe quais deles guardar.
+- **Lembra de tudo o que você copia:** texto, código, links, imagens e arquivos, até o número de itens que você escolher. Em Ajustes ▸ Armazenamento você escolhe quais deles guardar e por quanto tempo.
 - **Cola por você.** Escolha um item e ele vai parar no app em que você estava trabalhando; a formatação pode ser removida no caminho.
-- **Busca** no texto inteiro de cada item, sem diferenciar maiúsculas e minúsculas; em russo, «ё» e «е» contam como a mesma letra. Quatro modos de busca: exata, aproximada, expressões regulares e mista; as correspondências ficam destacadas.
-- **Filtros** acima da lista: Tudo, Texto, Imagens, Arquivos.
-- **Pré-visualização.** Espaço ou ⌘Y abre o item em um painel lateral: o texto inteiro ou a imagem no tamanho original.
-- **Abra imagens em outros apps.** Abaixo da imagem, no painel lateral, há botões para os editores encontrados no seu Mac: Pré-Visualização, Photoshop, Illustrator e outros.
+- **Busca** no texto inteiro de cada item e na nota dele, sem diferenciar maiúsculas e minúsculas; em russo, «ё» e «е» contam como a mesma letra. Quatro modos de busca: exata, aproximada, expressões regulares e mista; as correspondências ficam destacadas.
+- **Filtros** acima da lista: Tudo, Texto, Imagens, Arquivos. Eles valem também para os itens fixados e voltam para Tudo quando a janela fecha.
+- **Pré-visualização.** Espaço ou ⌘Y abre o item em um painel lateral: o texto inteiro ou a imagem no tamanho original. O painel acompanha as setas do teclado.
+- **Notas.** Um campo abaixo da pré-visualização guarda a sua nota sobre o item; o **ⓘ** na linha a mostra em um balão.
+- **Abra imagens em outros apps.** Abaixo da imagem, no painel lateral, há botões para os editores encontrados no seu Mac: Pré-Visualização, Photoshop, Illustrator e outros, além de **Mais**, com todos os apps adequados e Mostrar no Finder.
 - **Copie o texto de imagens.** O botão de texto ao lado do de fixar, na linha de uma imagem, reconhece o texto nela e o copia. O reconhecimento acontece no seu Mac, sem internet, e identifica o idioma sozinho.
-- **Itens fixados.** Fixe o que você cola com frequência; as linhas fixadas ficam no topo, com um leve tom da cor que você escolher. Cada item fixado ganha uma letra: ⌘ + essa letra na janela do histórico cola o item. A letra, o título e o texto podem ser alterados em Ajustes ▸ Fixar.
-- **Cole vários itens como um só.** Selecione-os com Shift-clique, ⌘-clique ou Shift+↑/↓ (os números mostram a ordem) e pressione Return: o texto deles é colado em um único bloco, um item por linha. Dê Shift-clique em um item e depois em outro acima ou abaixo, e tudo o que estiver entre eles é selecionado.
+- **Itens fixados.** Fixe o que você cola com frequência; as linhas fixadas ficam no topo, com um leve tom da cor que você escolher. Cada item fixado ganha uma letra: ⌘ + essa letra na janela do histórico cola o item. A letra, o título e o texto de um item fixado podem ser alterados em Ajustes ▸ Fixar.
+- **Cole vários itens como um só.** Selecione-os com Shift-clique, ⌘-clique ou Shift+↑/↓ (os números mostram a ordem) e pressione Return: o texto deles é colado em um único bloco, um item por linha.
 - **Faz a própria limpeza.** Itens com mais de um dia, uma semana, um mês, três meses ou um ano podem ser removidos automaticamente; os fixados ficam. O histórico também pode ser apagado quando você sai do MultiRam.
 - **Exceções.** Ignore apps, tipos de dados ou textos que correspondam a um padrão. ⌥-clique no ícone da barra de menus pausa a gravação; ⌥⇧-clique ignora só a próxima cópia.
 - **Funciona em campos de senha.** Neles o macOS bloqueia atalhos só com Option, então o histórico abre com Control + Option + V. Um aviso abaixo do ícone da barra de menus diz qual app ativou a entrada segura.
-- **Abre onde você quiser:** junto ao cursor, junto ao ícone da barra de menus, no centro da janela ou da tela, ou onde você o deixou.
+- **Abre onde você quiser:** junto ao cursor, junto ao ícone da barra de menus, no centro da janela ou da tela, ou onde você o deixou. A janela nunca sai da tela.
 - **Do seu jeito.** Ordem por última cópia, primeira cópia ou número de cópias; itens fixados no topo ou embaixo; a última cópia ao lado do ícone da barra de menus; ícones dos apps; tabulações, quebras de linha e espaços como símbolos; abrir ao iniciar sessão.
 - **Atualizações.** Uma vez por dia, o MultiRam consulta o GitHub para saber qual é a versão mais recente e oferece a página de download. Seu histórico nunca sai do seu Mac.
-- **Ajuda dentro do app.** Ajustes ▸ Ajuda explica, em oito temas curtos, como abrir o histórico, colar, buscar e ver itens, tirar o texto de uma imagem, fixar itens, colar vários de uma vez e pausar a gravação. Também abre pelo ícone da barra de menus ▸ Ajuda (⌘?).
-- **No seu idioma:** inglês, espanhol, francês, alemão, português, chinês (simplificado e tradicional), russo e ucraniano. O MultiRam segue o idioma do sistema ou o que você escolher em Ajustes ▸ Geral; se o seu idioma não estiver entre eles, ele usa o inglês.
+- **Ajuda dentro do app.** Ajustes ▸ Ajuda explica, em oito temas curtos, como abrir o histórico, colar, buscar e ver itens, tirar o texto de uma imagem, fixar itens, colar vários de uma vez e pausar a gravação.
+- **No seu idioma:** inglês, espanhol, francês, alemão, português, chinês (simplificado e tradicional), russo e ucraniano.
 
 ## Idiomas disponíveis
 
-O MultiRam está totalmente traduzido para nove idiomas:
+O MultiRam e esta página estão totalmente traduzidos para nove idiomas:
 
-| Idioma | Em português |
-|---|---|
-| English | Inglês |
-| Español | Espanhol |
-| Français | Francês |
-| Deutsch | Alemão |
-| Português (Brasil) | Português (Brasil) |
-| 简体中文 | Chinês (simplificado) |
-| 繁體中文 | Chinês (tradicional) |
-| Русский | Russo |
-| Українська | Ucraniano |
+| Idioma | Em português | Guia do usuário |
+|---|---|---|
+| [English](README.md) | Inglês | [Guide](docs/en/HELP.md) |
+| [Español](README.es.md) | Espanhol | [Guía](docs/es/HELP.md) |
+| [Français](README.fr.md) | Francês | [Guide](docs/fr/HELP.md) |
+| [Deutsch](README.de.md) | Alemão | [Anleitung](docs/de/HELP.md) |
+| Português (Brasil) | Português (Brasil) | [Guia](docs/pt-BR/HELP.md) |
+| [简体中文](README.zh-Hans.md) | Chinês (simplificado) | [使用指南](docs/zh-Hans/HELP.md) |
+| [繁體中文](README.zh-Hant.md) | Chinês (tradicional) | [使用指南](docs/zh-Hant/HELP.md) |
+| [Русский](README.ru.md) | Russo | [Справка](docs/ru/HELP.md) |
+| [Українська](README.uk.md) | Ucraniano | [Довідка](docs/uk/HELP.md) |
 
 Ele segue o idioma do macOS ou o que você escolher em **Ajustes ▸ Geral ▸ Idioma**. Se o seu Mac usa um idioma que não está nesta lista, o MultiRam fica em inglês.
 
@@ -89,20 +115,26 @@ O macOS lembra da escolha. As atualizações são assinadas da mesma forma, ent�
 
 ## Como usar
 
-- **Abrir:** Option + V, ou Control + Option + V em campos de senha, ou o ícone do MultiRam na barra de menus ▸ Mostrar Histórico. Os dois atalhos podem ser alterados em Ajustes ▸ Atalhos. Mantenha Option pressionada e aperte V de novo para descer pela lista; solte Option para colar o item.
+Abaixo está a versão curta; o **[guia do usuário](docs/pt-BR/HELP.md)** traz cada passo com imagens, todos os ajustes e respostas para as dúvidas mais comuns.
+
+- **Abrir:** Option + V, ou Control + Option + V em campos de senha, ou o ícone do MultiRam na barra de menus ▸ Mostrar Histórico. Mantenha Option pressionada e aperte V de novo para descer pela lista; solte Option para colar o item.
 - **Colar:** clique em um item ou pressione Return. ⌥ copia sem colar; ⇧⌘ cola sem formatação.
 - **Encontrar:** é só digitar. Os filtros acima da lista a restringem a texto, imagens ou arquivos.
-- **Ver:** Espaço (com a busca vazia) ou ⌘Y, ou a seta na borda direita de uma linha.
+- **Ver:** Espaço (com a busca vazia) ou ⌘Y, ou a seta na borda direita de uma linha. ↑/↓ levam a pré-visualização pela lista.
+- **Anotar:** abra a pré-visualização e digite no campo **Nota…**, na parte de baixo. Return ou Esc encerram a nota.
 - **Fixar:** o botão de fixar na linha ou ⌥P. Para apagar um item, ⌥⌫. ⌘ + a letra de um item fixado cola o item.
 - **Vários de uma vez:** Shift-clique em um item e depois Shift-clique em outro seleciona tudo o que estiver entre eles; ou ⌘-clique, ou Shift+↑/↓. Depois, Return.
-- **Texto de uma imagem:** o botão de texto ao lado do de fixar, na linha da imagem. Uma marca de seleção indica que o texto já está na área de transferência.
+- **Texto de uma imagem:** o botão de texto ao lado do de fixar, na linha da imagem. Uma marca de seleção indica que o texto já está na área de transferência; uma ampulheta, que os modelos de reconhecimento ainda estão carregando.
 - **Pausar a gravação:** ⌥-clique no ícone da barra de menus; ⌥⇧-clique ignora só a próxima cópia.
 - **Ajuda:** o ícone da barra de menus ▸ Ajuda (⌘?), ou Ajustes ▸ Ajuda.
 - **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Fixar, Ignorar, Privacidade, Ajuda e Sobre.
 
-<img src="images/pt-BR/help.jpg" alt="A seção Ajuda nos Ajustes: temas curtos sobre como usar o MultiRam">
+| | |
+|:---:|:---:|
+| <img src="images/en/settings.jpg" alt="Ajustes com barra lateral e busca: a seção Janela do Histórico"> | <img src="images/en/help.jpg" alt="A seção Ajuda nos Ajustes: temas curtos sobre como usar o MultiRam"> |
+| **Ajustes:** barra lateral com busca, mudanças na hora | **Ajuda** dentro do app, em oito temas |
 
-<img src="images/pt-BR/about.jpg" alt="A seção Sobre nos Ajustes: desenvolvedor, contato e apoio">
+<img src="images/en/about.jpg" alt="A seção Sobre nos Ajustes: desenvolvedor, contato e apoio">
 
 ## Apoie o projeto
 
