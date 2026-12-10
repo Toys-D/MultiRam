@@ -7,9 +7,9 @@
 [![License: freeware](https://img.shields.io/badge/license-freeware-green)](LICENSE)
 [![Languages: 9](https://img.shields.io/badge/languages-9-informational)](#idiomas-disponíveis)
 
-[English](README.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Português** · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
+[English](README.md) · [Русский](README.md#по-русски) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Português** · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
 
-Um gerenciador de histórico da área de transferência para macOS. O MultiRam guarda os textos, as imagens e os arquivos que você copia, encontra qualquer um deles em um segundo e cola de volta onde você está trabalhando.
+Um gerenciador de histórico da Área de Transferência para macOS. O MultiRam guarda os textos, as imagens e os arquivos que você copia, encontra qualquer um deles em um segundo e cola de volta onde você está trabalhando.
 
 **[Baixar MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg)** · macOS 14 ou posterior · Intel e Apple Silicon · 9 idiomas · gratuito · **[Guia do usuário](docs/pt-BR/HELP.md)**
 
@@ -32,7 +32,11 @@ Pressione **Option + V** e o histórico abre bem ao lado do cursor. Digite para 
 
 Primeira vez por aqui? O **[guia do usuário](docs/pt-BR/HELP.md)** explica tudo passo a passo, com imagens.
 
-## Novidades da versão 1.9.6
+## Novidades da versão 1.9.7
+
+- **Traduções revisadas.** As oito traduções foram revisadas com base no texto em inglês: erros de digitação, sentidos errados e termos misturados foram corrigidos, e os nomes seguem os do macOS em cada idioma.
+
+Na versão 1.9.6:
 
 - **A seta ▸ em todas as linhas.** Agora todo item do histórico tem a seta que abre o painel lateral, então até um item curto, de uma linha só, pode ganhar uma nota com um clique.
 
@@ -63,9 +67,9 @@ Todas as versões e mudanças: [Releases](https://github.com/Toys-D/MultiRam/rel
 - **Notas.** Um campo abaixo da pré-visualização guarda a sua nota sobre o item; o **ⓘ** na linha a mostra em um balão.
 - **Abra imagens em outros apps.** Abaixo da imagem, no painel lateral, há botões para os editores encontrados no seu Mac: Pré-Visualização, Photoshop, Illustrator e outros, além de **Mais**, com todos os apps adequados e Mostrar no Finder.
 - **Copie o texto de imagens.** O botão de texto ao lado do de fixar, na linha de uma imagem, reconhece o texto nela e o copia. O reconhecimento acontece no seu Mac, sem internet, e identifica o idioma sozinho.
-- **Itens fixados.** Fixe o que você cola com frequência; as linhas fixadas ficam no topo, com um leve tom da cor que você escolher. Cada item fixado ganha uma letra: ⌘ + essa letra na janela do histórico cola o item. A letra, o título e o texto de um item fixado podem ser alterados em Ajustes ▸ Fixar.
+- **Itens fixados.** Fixe o que você cola com frequência; as linhas fixadas ficam no topo, com um leve tom da cor que você escolher. Cada item fixado ganha uma letra: ⌘ + essa letra na janela do histórico cola o item. A letra, o título e o texto de um item fixado podem ser alterados em Ajustes ▸ Itens fixados.
 - **Cole vários itens como um só.** Selecione-os com Shift-clique, ⌘-clique ou Shift+↑/↓ (os números mostram a ordem) e pressione Return: o texto deles é colado em um único bloco, um item por linha.
-- **Faz a própria limpeza.** Itens com mais de um dia, uma semana, um mês, três meses ou um ano podem ser removidos automaticamente; os fixados ficam. O histórico também pode ser apagado quando você sai do MultiRam.
+- **Faz a própria limpeza.** Itens com mais de um dia, uma semana, um mês, três meses ou um ano podem ser removidos automaticamente; os fixados ficam. O histórico também pode ser apagado quando você encerra o MultiRam.
 - **Exceções.** Ignore apps, tipos de dados ou textos que correspondam a um padrão. ⌥-clique no ícone da barra de menus pausa a gravação; ⌥⇧-clique ignora só a próxima cópia.
 - **Funciona em campos de senha.** Neles o macOS bloqueia atalhos só com Option, então o histórico abre com Control + Option + V. Um aviso abaixo do ícone da barra de menus diz qual app ativou a entrada segura.
 - **Abre onde você quiser:** junto ao cursor, junto ao ícone da barra de menus, no centro da janela ou da tela, ou onde você o deixou. A janela nunca sai da tela.
@@ -87,7 +91,7 @@ O MultiRam e esta página estão totalmente traduzidos para nove idiomas:
 | Português (Brasil) | Português (Brasil) | [Guia](docs/pt-BR/HELP.md) |
 | [简体中文](README.zh-Hans.md) | Chinês (simplificado) | [使用指南](docs/zh-Hans/HELP.md) |
 | [繁體中文](README.zh-Hant.md) | Chinês (tradicional) | [使用指南](docs/zh-Hant/HELP.md) |
-| [Русский](README.ru.md) | Russo | [Справка](docs/ru/HELP.md) |
+| [Русский](README.md#по-русски) | Russo | [Справка](docs/ru/HELP.md) |
 | [Українська](README.uk.md) | Ucraniano | [Довідка](docs/uk/HELP.md) |
 
 Ele segue o idioma do macOS ou o que você escolher em **Ajustes ▸ Geral ▸ Idioma**. Se o seu Mac usa um idioma que não está nesta lista, o MultiRam fica em inglês.
@@ -124,10 +128,10 @@ Abaixo está a versão curta; o **[guia do usuário](docs/pt-BR/HELP.md)** traz 
 - **Anotar:** abra a pré-visualização e digite no campo **Nota…**, na parte de baixo. Return ou Esc encerram a nota.
 - **Fixar:** o botão de fixar na linha ou ⌥P. Para apagar um item, ⌥⌫. ⌘ + a letra de um item fixado cola o item.
 - **Vários de uma vez:** Shift-clique em um item e depois Shift-clique em outro seleciona tudo o que estiver entre eles; ou ⌘-clique, ou Shift+↑/↓. Depois, Return.
-- **Texto de uma imagem:** o botão de texto ao lado do de fixar, na linha da imagem. Uma marca de seleção indica que o texto já está na área de transferência; uma ampulheta, que os modelos de reconhecimento ainda estão carregando.
+- **Texto de uma imagem:** o botão de texto ao lado do de fixar, na linha da imagem. Uma marca de seleção indica que o texto já está na Área de Transferência; uma ampulheta, que os modelos de reconhecimento ainda estão carregando.
 - **Pausar a gravação:** ⌥-clique no ícone da barra de menus; ⌥⇧-clique ignora só a próxima cópia.
 - **Ajuda:** o ícone da barra de menus ▸ Ajuda (⌘?), ou Ajustes ▸ Ajuda.
-- **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Fixar, Ignorar, Privacidade, Ajuda e Sobre.
+- **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Itens fixados, Ignorar, Privacidade, Ajuda e Sobre.
 
 | | |
 |:---:|:---:|

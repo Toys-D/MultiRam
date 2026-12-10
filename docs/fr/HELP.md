@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · **Français** · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History retient ce que vous copiez sur votre Mac : texte, liens, code, images et fichiers. Ensuite, vous ouvrez l’historique avec un seul raccourci, trouvez ce qu’il vous faut et le collez là où vous travaillez. Ce guide porte sur la version 1.9.6. ← [Retour à la page principale](../../README.fr.md)
+MultiRam History retient ce que vous copiez sur votre Mac : texte, liens, code, images et fichiers. Ensuite, vous ouvrez l’historique avec un seul raccourci, trouvez ce qu’il vous faut et le collez là où vous travaillez. Ce guide porte sur la version 1.9.7. ← [Retour à la page principale](../../README.fr.md)
 
 ## Sommaire
 
@@ -91,7 +91,7 @@ Avec les touches de modification :
 - **⇧⌘ + clic ou ⇧⌘Retour** le colle **sans mise en forme** (texte brut, sans polices ni couleurs).
 - **⌘ + la lettre d’une épingle** colle tout de suite cet élément épinglé (voir [Épingles](#10-épingles)).
 
-Vous pouvez inverser ces rôles dans Réglages ▸ Général ▸ Comportement : désactivez **Coller automatiquement** pour qu’un clic ne fasse que copier, ou activez **Coller sans formatage** pour toujours coller du texte brut.
+Vous pouvez inverser ces rôles dans Réglages ▸ Général ▸ Comportement : désactivez **Coller automatiquement** pour qu’un clic ne fasse que copier, ou activez **Coller sans mise en forme** pour toujours coller du texte brut.
 
 Si rien n’est collé, voir [Autoriser MultiRam à coller](#2-autoriser-multiram-à-coller).
 
@@ -215,7 +215,7 @@ Bon à savoir :
 - **Coller tout de suite un élément épinglé :** chaque épingle reçoit une lettre ; dans la fenêtre d’historique, appuyez sur **⌘ + cette lettre**.
 - **Changer son titre, sa lettre ou son texte :** Réglages ▸ Épingles. Double-cliquez sur une cellule, tapez la nouvelle valeur et appuyez sur Retour. Seul le texte brut peut être modifié ; pour les images et les fichiers, le contenu reste tel quel.
 
-<img src="../../images/en/settings-pins.jpg" alt="Réglages ▸ Épingles : la clé, le titre et le contenu de chaque élément épinglé" width="800">
+<img src="../../images/en/settings-pins.jpg" alt="Réglages ▸ Épingles : la touche, le titre et le contenu de chaque élément épinglé" width="800">
 
 L’emplacement des épingles et leur couleur se règlent dans Réglages ▸ Fenêtre d’historique.
 
@@ -255,10 +255,10 @@ La suppression est irréversible.
 **Exclusions** (Réglages ▸ Ignorer), pour ce qui ne doit jamais être enregistré :
 
 - **Applications :** les copies faites dans les apps de la liste sont ignorées. Ou activez **Ignorer toutes les applications sauf celles listées**.
-- **Types :** certaines apps, dont les gestionnaires de mots de passe, marquent leurs copies avec des types spéciaux. Quelques-uns sont listés par défaut ; vous pouvez ajouter les vôtres ou cliquer sur **Remise à zéro**.
+- **Types :** certaines apps, dont les gestionnaires de mots de passe, marquent leurs copies avec des types spéciaux. Quelques-uns sont listés par défaut ; vous pouvez ajouter les vôtres ou cliquer sur **Réinitialiser**.
 - **Expressions régulières :** le texte qui correspond à un motif n’est pas enregistré, par exemple des numéros de carte bancaire.
 
-**Choisissez ce qui est conservé** dans Réglages ▸ Stockage ▸ **Sauver** : Fichiers, Images, Textes.
+**Choisissez ce qui est conservé** dans Réglages ▸ Stockage ▸ **Enregistrer** : Fichiers, Images, Textes.
 
 Votre historique est stocké uniquement sur votre Mac et n’est jamais envoyé nulle part.
 
@@ -285,9 +285,9 @@ Ouvrez les réglages avec **⌘,** dans la fenêtre d’historique, ou par l’i
 
 - **Coller dans les applications :** si MultiRam peut coller, avec un bouton pour l’autoriser ([détails](#2-autoriser-multiram-à-coller)).
 - **Lancer au démarrage.**
-- **Langue :** Comme macOS, ou l’une des neuf langues. La nouvelle langue s’applique après un redémarrage ; cliquez sur **Redémarrer**.
+- **Langue :** Comme macOS, ou l’une des neuf langues. La nouvelle langue s’applique après un redémarrage ; cliquez sur **Relancer maintenant**.
 - **Vérifier les mises à jour automatiquement** et **Vérifier maintenant** ([Mises à jour](#16-mises-à-jour)).
-- **Comportement :** **Coller automatiquement** et **Coller sans formatage**. La note en dessous indique quelle touche de modification copie, colle ou colle sans mise en forme.
+- **Comportement :** **Coller automatiquement** et **Coller sans mise en forme**. La note en dessous indique quelle touche de modification copie, colle ou colle sans mise en forme.
 - **Recherche :** Exacte, Approximative, Expressions régulières ou Mixte ([Rechercher](#5-rechercher)).
 - **Notifications et sons :** ouvre les réglages macOS des notifications de MultiRam.
 
@@ -305,11 +305,11 @@ Cliquez sur un champ et appuyez sur la nouvelle combinaison. Un raccourci avec �
 
 <img src="../../images/en/settings.jpg" alt="Réglages ▸ Fenêtre d’historique" width="800">
 
-- **Popup sur :** Curseur, Icône du menu, Centre de la fenêtre, Centre de l’écran ou Dernière position (avec **Réinitialiser la position**), ainsi que l’écran.
+- **Emplacement :** Curseur, Icône du menu, Centre de la fenêtre, Centre de l’écran ou Dernière position (avec **Réinitialiser la position**), ainsi que l’écran.
 - **Épingler à :** Haut ou Bas.
 - **Hauteur de l’image :** la hauteur des vignettes d’images dans la liste.
-- **Format des termes trouvés :** Gras, Couleur, Italique ou Souligner.
-- **Afficher le champ de recherche :** Toujours ou seulement Pendant la recherche. **Afficher le titre avant la barre de recherche.**
+- **Format des termes trouvés :** Gras, Couleur, Italique ou Souligné.
+- **Afficher le champ de recherche :** Toujours ou seulement Pendant la recherche. **Afficher le titre avant le champ de recherche.**
 - **Afficher les icônes des applications :** l’icône de l’app d’où chaque élément a été copié.
 - **Afficher les symboles spéciaux :** les retours à la ligne, les tabulations et les espaces de début et de fin s’affichent sous la forme ⏎, ⇥ et ·.
 - **Mettre en évidence les éléments épinglés :** la teinte des lignes épinglées ; le bouton flèche rétablit la couleur du logo.
@@ -325,14 +325,14 @@ Cliquez sur un champ et appuyez sur la nouvelle combinaison. Un raccourci avec �
 
 <img src="../../images/en/settings-storage.jpg" alt="Réglages ▸ Stockage" width="800">
 
-- **Sauver :** Fichiers, Images, Textes : les types de copies à conserver.
+- **Enregistrer :** Fichiers, Images, Textes : les types de copies à conserver.
 - **Taille :** le nombre d’éléments à conserver, et la place qu’occupe actuellement l’historique.
 - **Trier par :** Date de dernière copie, Date de première copie ou Nombre de copies.
 - **Conserver les éléments :** Toujours, ou de 1 jour à 1 an ; les éléments non épinglés plus anciens sont supprimés automatiquement.
 
 ### Épingles
 
-Un tableau des éléments épinglés : **Clé** (la lettre pour ⌘ + lettre), **Titre** et **Contenu**. Double-cliquez sur une cellule pour la modifier ([Épingles](#10-épingles)).
+Un tableau des éléments épinglés : **Touche** (la lettre pour ⌘ + lettre), **Titre** et **Contenu**. Double-cliquez sur une cellule pour la modifier ([Épingles](#10-épingles)).
 
 ### Ignorer
 
@@ -424,7 +424,7 @@ Si possible, prenez une image plus grande ou plus nette. Les combinaisons de let
 Non. Une note est pour vous seul ; l’élément est collé exactement tel qu’il a été copié.
 
 **Comment changer de langue ?**
-Réglages ▸ Général ▸ Langue, puis **Redémarrer**.
+Réglages ▸ Général ▸ Langue, puis **Relancer maintenant**.
 
 **Comment supprimer MultiRam ?**
 Quittez-le (icône de la barre des menus ▸ Quitter) et placez MultiRam, depuis Applications, dans la corbeille. Pour supprimer aussi l’historique, supprimez le dossier `~/Library/Containers/local.multiram.MultiRam`.

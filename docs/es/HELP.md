@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · **Español** · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History recuerda lo que copias en tu Mac: texto, enlaces, código, imágenes y archivos. Después abres el historial con un atajo, encuentras lo que necesitas y lo pegas donde estás trabajando. Esta guía corresponde a la versión 1.9.6. ← [Volver a la página principal](../../README.es.md)
+MultiRam History recuerda lo que copias en tu Mac: texto, enlaces, código, imágenes y archivos. Después abres el historial con un atajo, encuentras lo que necesitas y lo pegas donde estás trabajando. Esta guía corresponde a la versión 1.9.7. ← [Volver a la página principal](../../README.es.md)
 
 ## Contenido
 
@@ -15,7 +15,7 @@ MultiRam History recuerda lo que copias en tu Mac: texto, enlaces, código, imá
 7. [Ver un elemento en el panel lateral](#7-ver-un-elemento-en-el-panel-lateral)
 8. [Notas](#8-notas)
 9. [Texto de una imagen](#9-texto-de-una-imagen)
-10. [Fijados](#10-fijados)
+10. [Anclas](#10-anclas)
 11. [Varios elementos a la vez](#11-varios-elementos-a-la-vez)
 12. [Eliminar elementos y borrar el historial](#12-eliminar-elementos-y-borrar-el-historial)
 13. [Pausar el registro y dejar cosas fuera del historial](#13-pausar-el-registro-y-dejar-cosas-fuera-del-historial)
@@ -66,16 +66,16 @@ MultiRam pega pulsando ⌘V por ti en la app en la que estabas trabajando. macOS
 
 Ambos atajos se cambian en Ajustes ▸ Atajos. Dónde se abre la ventana (junto al cursor, junto al icono de la barra de menús, en el centro de la ventana o de la pantalla, o donde la dejaste) se elige en Ajustes ▸ Ventana del historial. La ventana siempre se queda dentro de la pantalla.
 
-<img src="../../images/en/popup.jpg" alt="La ventana del historial: el campo de búsqueda y los filtros arriba, los elementos fijados y después las copias más recientes" width="700">
+<img src="../../images/en/popup.jpg" alt="La ventana del historial: el campo de búsqueda y los filtros arriba, los elementos anclados y después las copias más recientes" width="700">
 
 Lo que ves, de arriba abajo:
 
 - el **campo de búsqueda** y el botón de la **papelera**, que borra el historial;
 - los **filtros**: Todo, Texto, Imágenes, Archivos;
-- los elementos **fijados**, con un ligero tono de color;
+- los elementos **anclados**, con un ligero tono de color;
 - todo lo demás, con la copia más reciente arriba. El texto muestra hasta cuatro líneas; las imágenes, una miniatura; los archivos, su ruta.
 
-A la derecha de cada fila están sus botones: **texto de la imagen** (solo en imágenes), el de **fijar** y la **flecha ▸**, que abre el panel lateral. Un elemento con nota también tiene **ⓘ**.
+A la derecha de cada fila están sus botones: **texto de la imagen** (solo en imágenes), el de **anclar** y la **flecha ▸**, que abre el panel lateral. Un elemento con nota también tiene **ⓘ**.
 
 Para cerrar la ventana, pulsa **Esc** o haz clic en cualquier sitio fuera de ella.
 
@@ -89,7 +89,7 @@ Con teclas modificadoras:
 
 - **⌥ + clic o ⌥Retorno** solo copia el elemento; lo pegas tú con ⌘V.
 - **⇧⌘ + clic o ⇧⌘Retorno** lo pega **sin formato** (texto simple, sin tipos de letra ni colores).
-- **⌘ + la letra de un elemento fijado** lo pega al momento (consulta [Fijados](#10-fijados)).
+- **⌘ + la letra de un elemento anclado** lo pega al momento (consulta [Anclas](#10-anclas)).
 
 Puedes intercambiar estos papeles en Ajustes ▸ General ▸ Comportamiento: desactiva **Pegar automáticamente** para que un clic solo copie, o activa **Pegar sin formato** para pegar siempre texto simple.
 
@@ -114,7 +114,7 @@ Empieza a escribir en cuanto se abra la ventana: el texto va al campo de búsque
 | **Exacta** | el texto tal como lo escribes, en cualquier parte del elemento. Es el modo predeterminado. |
 | **Aproximada** | coincidencias parecidas, aunque haya una errata o falten letras. En este modo no se busca en las notas. |
 | **Expresiones regulares** | un patrón, por ejemplo `^https?://` para enlaces o `\d{4}` para cuatro cifras seguidas. |
-| **Mezclada** | primero la exacta, luego las expresiones regulares y después la aproximada, hasta que encuentra algo. |
+| **Mixta** | primero la exacta, luego las expresiones regulares y después la aproximada, hasta que encuentra algo. |
 
 Cómo se resaltan las coincidencias (negrita, color, cursiva o subrayado) se elige en Ajustes ▸ Ventana del historial.
 
@@ -129,7 +129,7 @@ Los botones encima de la lista muestran solo un tipo de elemento:
 
 <img src="../../images/en/images.jpg" alt="El filtro Imágenes: en la lista solo hay imágenes" width="700">
 
-Los filtros también se aplican a los elementos fijados y funcionan junto con la búsqueda. Al cerrar la ventana, el filtro vuelve a Todo.
+Los filtros también se aplican a los elementos anclados y funcionan junto con la búsqueda. Al cerrar la ventana, el filtro vuelve a Todo.
 
 Si todavía no hay nada de ese tipo, el filtro lo indica, por ejemplo **Aún no hay archivos en el historial**. La ventana conserva su tamaño mientras cambias de filtro, así que la cabecera y los botones se quedan bajo el ratón.
 
@@ -183,7 +183,7 @@ Un elemento con nota muestra **ⓘ** en su fila. Haz clic en ella o deja el punt
 MultiRam puede leer el texto de una imagen: una captura de un error, la foto de un documento, una línea de un terminal.
 
 1. Busca la imagen en el historial (el filtro **Imágenes** ayuda).
-2. Haz clic en el **botón de texto**, a la izquierda del de fijar, en su fila.
+2. Haz clic en el **botón de texto**, a la izquierda del de anclar, en su fila.
 3. Cuando aparezca una **marca de verificación**, el texto estará en el portapapeles y en el historial como un elemento nuevo. Pégalo donde quieras con ⌘V.
 
 <img src="../../images/en/ocr.jpg" alt="El texto reconocido se copia y aparece arriba como un elemento nuevo" width="700">
@@ -207,17 +207,17 @@ Conviene saber:
 - Las imágenes pequeñas y **estrechas**, como una sola línea copiada de un terminal, se amplían antes del reconocimiento para leer mejor las letras pequeñas.
 - Las combinaciones de letras sin sentido en un tipo de letra monoespaciado aún pueden leerse con errores: revisa una contraseña antes de usarla.
 
-## 10. Fijados
+## 10. Anclas
 
-Fija lo que pegas a menudo: una dirección, una firma, una respuesta tipo. Los elementos fijados se quedan arriba (o abajo, si lo eliges), nunca se eliminan automáticamente y tienen un ligero tono de color.
+Ancla lo que pegas a menudo: una dirección, una firma, una respuesta tipo. Los elementos anclados se quedan arriba (o abajo, si lo eliges), nunca se eliminan automáticamente y tienen un ligero tono de color.
 
-- **Fijar o dejar de fijar:** haz clic en el botón de **fijar** de la fila, o selecciona el elemento y pulsa **⌥P**.
-- **Pegar al momento un elemento fijado:** cada elemento fijado tiene una letra; en la ventana del historial, pulsa **⌘ + esa letra**.
+- **Anclar o desanclar:** haz clic en el botón de **anclar** de la fila, o selecciona el elemento y pulsa **⌥P**.
+- **Pegar al momento un elemento anclado:** cada elemento anclado tiene una letra; en la ventana del historial, pulsa **⌘ + esa letra**.
 - **Cambiarle el nombre, la letra o el texto:** Ajustes ▸ Anclas. Haz doble clic en una celda, escribe el nuevo valor y pulsa Retorno. Solo se puede editar texto simple; en imágenes y archivos el contenido se queda como está.
 
-<img src="../../images/en/settings-pins.jpg" alt="Ajustes ▸ Anclas: la clave, el título y el contenido de cada elemento fijado" width="800">
+<img src="../../images/en/settings-pins.jpg" alt="Ajustes ▸ Anclas: la tecla, el título y el contenido de cada elemento anclado" width="800">
 
-Dónde se colocan los elementos fijados y su color se configuran en Ajustes ▸ Ventana del historial.
+Dónde se colocan los elementos anclados y su color se configuran en Ajustes ▸ Ventana del historial.
 
 ## 11. Varios elementos a la vez
 
@@ -242,9 +242,9 @@ Mayúsculas-clic no pega nada ni cierra la ventana. Al pegar, se omiten las imá
 ## 12. Eliminar elementos y borrar el historial
 
 - **Eliminar un elemento:** selecciónalo y pulsa **⌥⌫** (Opción + Borrar).
-- **Borrar el historial:** haz clic en el botón de la **papelera** junto al campo de búsqueda y confirma. Los elementos fijados se quedan. Mantén pulsada **⇧** al hacer clic para borrarlo todo, también los fijados.
-- **Borrar automáticamente:** Ajustes ▸ Almacenamiento ▸ **Conservar elementos**: siempre, 1 día, 1 semana, 1 mes, 3 meses o 1 año. Los elementos no fijados más antiguos se eliminan al abrir la app, cada hora y cuando cambias este ajuste.
-- **Borrar al salir:** Ajustes ▸ Privacidad ▸ **Borrar el historial al salir**. **Limpia también el portapapeles del sistema** vacía además el portapapeles actual al borrar el historial.
+- **Borrar el historial:** haz clic en el botón de la **papelera** junto al campo de búsqueda y confirma. Los elementos anclados se quedan. Mantén pulsada **⇧** al hacer clic para borrarlo todo, también los anclados.
+- **Borrar automáticamente:** Ajustes ▸ Almacenamiento ▸ **Conservar elementos**: siempre, 1 día, 1 semana, 1 mes, 3 meses o 1 año. Los elementos no anclados más antiguos se eliminan al abrir la app, cada hora y cuando cambias este ajuste.
+- **Borrar al salir:** Ajustes ▸ Privacidad ▸ **Borrar el historial al salir**. **Limpiar también el portapapeles del sistema** vacía además el portapapeles actual al borrar el historial.
 
 Lo eliminado no se puede recuperar.
 
@@ -288,7 +288,7 @@ Abre los Ajustes con **⌘,** en la ventana del historial, o desde el icono de l
 - **Idioma:** Igual que macOS, o uno de los nueve idiomas. El nuevo idioma se aplica tras reiniciar; pulsa **Reiniciar ahora**.
 - **Buscar actualizaciones automáticamente** y **Comprobar ahora** ([Actualizaciones](#16-actualizaciones)).
 - **Comportamiento:** **Pegar automáticamente** y **Pegar sin formato**. La nota de debajo indica qué tecla modificadora copia, pega o pega sin formato.
-- **Buscar:** Exacta, Aproximada, Expresiones regulares o Mezclada ([Búsqueda](#5-búsqueda)).
+- **Buscar:** Exacta, Aproximada, Expresiones regulares o Mixta ([Búsqueda](#5-búsqueda)).
 - **Notificaciones y sonidos:** abre los ajustes de macOS para las notificaciones de MultiRam.
 
 ### Atajos
@@ -305,21 +305,21 @@ Haz clic en un campo y pulsa la nueva combinación. Un atajo que solo usa ⌥ mu
 
 <img src="../../images/en/settings.jpg" alt="Ajustes ▸ Ventana del historial" width="800">
 
-- **Ventana emergente en:** Cursor, Icono del menú, Centro de la ventana, Centro de la pantalla o Última posición (con **Restablecer la posición**), y en qué pantalla.
+- **Ventana emergente en:** Cursor, Icono de la barra de menús, Centro de la ventana, Centro de la pantalla o Última posición (con **Restablecer la posición**), y en qué pantalla.
 - **Anclar a:** Arriba o Abajo.
 - **Altura de imagen:** la altura de las miniaturas de las imágenes en la lista.
-- **Partidos destacados:** Negrita, Color, Cursiva o Subrayar.
-- **Mostrar campo de búsqueda:** Siempre o solo Durante la búsqueda. **Mostrar título antes del buscador.**
+- **Resaltar coincidencias:** Negrita, Color, Cursiva o Subrayado.
+- **Mostrar campo de búsqueda:** Siempre o solo Durante la búsqueda. **Mostrar título antes del campo de búsqueda.**
 - **Mostrar iconos de aplicaciones:** el icono de la app de la que se copió cada elemento.
 - **Mostrar símbolos especiales:** los saltos de línea, las tabulaciones y los espacios al principio y al final se muestran como ⏎, ⇥ y ·.
-- **Resaltar elementos fijados:** el tono de las filas fijadas; el botón de la flecha recupera el color del logotipo.
+- **Resaltar elementos anclados:** el tono de las filas ancladas; el botón de la flecha recupera el color del logotipo.
 
 ### Barra de menús
 
 <img src="../../images/en/settings-menu-bar.jpg" alt="Ajustes ▸ Barra de menús" width="800">
 
 - **Mostrar icono en la barra de menús:** el aspecto del icono, o ningún icono. Con el icono oculto, abre el historial con el atajo y los Ajustes con ⌘, dentro de él.
-- **Mostrar copia reciente junto al icono de menús.**
+- **Mostrar copia reciente junto al icono de la barra de menús.**
 
 ### Almacenamiento
 
@@ -328,11 +328,11 @@ Haz clic en un campo y pulsa la nueva combinación. Un atajo que solo usa ⌥ mu
 - **Almacenar:** Archivos, Imágenes, Texto: qué tipos de copias guardar.
 - **Tamaño máximo:** cuántos elementos guardar y cuánto espacio ocupa ahora el historial.
 - **Ordenar por:** Más nuevos, primero (última copia); Más antiguos, primero (primera copia) o Número de copias.
-- **Conservar elementos:** Siempre o de 1 día … a 1 año; los elementos no fijados más antiguos se eliminan automáticamente.
+- **Conservar elementos:** Siempre o de 1 día … a 1 año; los elementos no anclados más antiguos se eliminan automáticamente.
 
 ### Anclas
 
-Una tabla de los elementos fijados: **Clave** (la letra para ⌘ + letra), **Título** y **Contenido**. Haz doble clic en una celda para editarla ([Fijados](#10-fijados)).
+Una tabla de los elementos anclados: **Tecla** (la letra para ⌘ + letra), **Título** y **Contenido**. Haz doble clic en una celda para editarla ([Anclas](#10-anclas)).
 
 ### Exclusiones
 
@@ -345,7 +345,7 @@ Tres pestañas: **Aplicaciones**, **Tipos**, **Expresiones regulares** ([detalle
 <img src="../../images/en/settings-privacy.jpg" alt="Ajustes ▸ Privacidad" width="800">
 
 - **Desactivar:** pausa el registro. Los comandos de debajo hacen lo mismo desde un script: `defaults write local.multiram.MultiRam ignoreEvents true` pausa, `false` reanuda; `ignoreOnlyNextEvent true` omite una copia.
-- **Borrar el historial al salir** y **Limpia también el portapapeles del sistema.**
+- **Borrar el historial al salir** y **Limpiar también el portapapeles del sistema.**
 
 ### Ayuda
 
@@ -387,11 +387,11 @@ Para instalar una actualización, descarga el nuevo DMG y arrastra MultiRam a Ap
 | Retorno o clic | pegar |
 | ⌥Retorno o ⌥-clic | solo copiar |
 | ⇧⌘Retorno o ⇧⌘-clic | pegar sin formato |
-| ⌘ + letra | pegar el elemento fijado con esa letra |
+| ⌘ + letra | pegar el elemento anclado con esa letra |
 | Espacio (búsqueda vacía) o ⌘Y | abrir o cerrar el panel lateral |
 | Mayúsculas + ↑ / ↓ | seleccionar varios elementos |
 | Mayúsculas-clic, ⌘-clic | seleccionar un rango, añadir o quitar un elemento |
-| ⌥P | fijar o dejar de fijar |
+| ⌥P | anclar o desanclar |
 | ⌥⌫ | eliminar el elemento |
 | ⌘, | Ajustes |
 | Esc | cerrar la ventana |

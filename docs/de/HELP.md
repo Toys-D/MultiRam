@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · **Deutsch** · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, Bilder und Dateien. Später öffnen Sie den Verlauf mit einem Kurzbefehl, finden, was Sie brauchen, und setzen es dort ein, wo Sie gerade arbeiten. Diese Anleitung beschreibt Version 1.9.6. ← [Zurück zur Hauptseite](../../README.de.md)
+MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, Bilder und Dateien. Später öffnen Sie den Verlauf mit einem Kurzbefehl, finden, was Sie brauchen, und setzen es dort ein, wo Sie gerade arbeiten. Diese Anleitung beschreibt Version 1.9.7. ← [Zurück zur Hauptseite](../../README.de.md)
 
 ## Inhalt
 
@@ -22,7 +22,7 @@ MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, 
 14. [Das Symbol in der Menüleiste](#14-das-symbol-in-der-menüleiste)
 15. [Die Einstellungen, Bereich für Bereich](#15-die-einstellungen-bereich-für-bereich)
 16. [Updates](#16-updates)
-17. [Tastenkurzbefehle](#17-tastenkurzbefehle)
+17. [Tastaturkurzbefehle](#17-tastaturkurzbefehle)
 18. [Fragen und Antworten](#18-fragen-und-antworten)
 
 ## 1. Installation und erster Start
@@ -59,12 +59,12 @@ MultiRam setzt ein, indem es für Sie ⌘V in der App drückt, in der Sie gearbe
 
 ## 3. Den Verlauf öffnen
 
-- Drücken Sie **Option + V** (⌥V). Das Verlaufsfenster öffnet sich am Cursor.
-- In einem **Passwortfeld** blockiert macOS Kurzbefehle nur mit Option. Drücken Sie dort **Control + Option + V** (⌃⌥V). Solange ⌥V blockiert ist, erscheint ein kleines Schloss auf dem Symbol in der Menüleiste, und ein paar Sekunden lang nennt ein Hinweis darunter die App, die die sichere Eingabe eingeschaltet hat.
+- Drücken Sie **Wahltaste + V** (⌥V). Das Verlaufsfenster öffnet sich am Cursor.
+- In einem **Passwortfeld** blockiert macOS Kurzbefehle nur mit der Wahltaste. Drücken Sie dort **Control + Wahltaste + V** (⌃⌥V). Solange ⌥V blockiert ist, erscheint ein kleines Schloss auf dem Symbol in der Menüleiste, und ein paar Sekunden lang nennt ein Hinweis darunter die App, die die sichere Eingabe eingeschaltet hat.
 - Oder klicken Sie auf das **MultiRam-Symbol** in der Menüleiste und wählen Sie **Verlauf anzeigen**.
-- **Schnellauswahl:** Halten Sie Option gedrückt und drücken Sie immer wieder V, um in der Liste nach unten zu gehen; lassen Sie Option los, um den ausgewählten Eintrag einzusetzen.
+- **Schnellauswahl:** Halten Sie die Wahltaste gedrückt und drücken Sie immer wieder V, um in der Liste nach unten zu gehen; lassen Sie die Wahltaste los, um den ausgewählten Eintrag einzusetzen.
 
-Beide Kurzbefehle lassen sich unter Einstellungen ▸ Tastenkurzbefehle ändern. Wo sich das Fenster öffnet (am Cursor, am Symbol in der Menüleiste, in der Mitte des Fensters oder des Bildschirms oder dort, wo Sie es zuletzt gelassen haben), legen Sie unter Einstellungen ▸ Verlaufsfenster fest. Das Fenster bleibt immer auf dem Bildschirm.
+Beide Kurzbefehle lassen sich unter Einstellungen ▸ Tastaturkurzbefehle ändern. Wo sich das Fenster öffnet (am Cursor, am Symbol in der Menüleiste, in der Mitte des Fensters oder des Bildschirms oder dort, wo Sie es zuletzt gelassen haben), legen Sie unter Einstellungen ▸ Verlaufsfenster fest. Das Fenster bleibt immer auf dem Bildschirm.
 
 <img src="../../images/en/popup.jpg" alt="Das Verlaufsfenster: oben Suchfeld und Filter, dann angeheftete Einträge, dann die neuesten Kopien" width="700">
 
@@ -82,16 +82,16 @@ Zum Schließen des Fensters drücken Sie **Esc** oder klicken irgendwo daneben.
 ## 4. Einen Eintrag einsetzen
 
 1. Öffnen Sie den Verlauf.
-2. Klicken Sie auf den Eintrag, oder wählen Sie ihn mit ↑/↓ aus und drücken Sie **Return**.
+2. Klicken Sie auf den Eintrag, oder wählen Sie ihn mit ↑/↓ aus und drücken Sie den **Zeilenschalter**.
 3. Das Fenster schließt sich, und der Eintrag wird in die App eingesetzt, in der Sie gearbeitet haben.
 
 Mit Sondertasten:
 
-- **⌥ + Klick oder ⌥Return** kopiert den Eintrag nur; setzen Sie ihn selbst mit ⌘V ein.
-- **⇧⌘ + Klick oder ⇧⌘Return** setzt ihn **ohne Formatierung** ein (reiner Text, ohne Schriften und Farben).
+- **⌥ + Klick oder ⌥-Zeilenschalter** kopiert den Eintrag nur; setzen Sie ihn selbst mit ⌘V ein.
+- **⇧⌘ + Klick oder ⇧⌘-Zeilenschalter** setzt ihn **ohne Formatierung** ein (reiner Text, ohne Schriften und Farben).
 - **⌘ + Buchstabe eines angehefteten Eintrags** setzt diesen Eintrag sofort ein (siehe [Angeheftete Einträge](#10-angeheftete-einträge)).
 
-Diese Rollen lassen sich unter Einstellungen ▸ Allgemein ▸ Verhalten tauschen: Schalten Sie **Automatisch einfügen** aus, damit ein Klick nur kopiert, oder schalten Sie **Einfügen ohne Formatierung** ein, um immer reinen Text einzusetzen.
+Diese Rollen lassen sich unter Einstellungen ▸ Allgemein ▸ Verhalten tauschen: Schalten Sie **Automatisch einsetzen** aus, damit ein Klick nur kopiert, oder schalten Sie **Ohne Formatierung einsetzen** ein, um immer reinen Text einzusetzen.
 
 Wenn nichts eingesetzt wird, lesen Sie [MultiRam das Einsetzen erlauben](#2-multiram-das-einsetzen-erlauben).
 
@@ -116,7 +116,7 @@ Tippen Sie einfach los, sobald sich das Fenster öffnet: Der Text landet im Such
 | **Reguläre Ausdrücke** | ein Muster, zum Beispiel `^https?://` für Links oder `\d{4}` für vier Ziffern hintereinander. |
 | **Gemischt** | erst exakt, dann reguläre Ausdrücke, dann unscharf, bis etwas gefunden wird. |
 
-Wie Treffer hervorgehoben werden (Fett, Farbe, Kursiv oder Unterstreichen), legen Sie unter Einstellungen ▸ Verlaufsfenster fest.
+Wie Treffer hervorgehoben werden (Fett, Farbe, Kursiv oder Unterstrichen), legen Sie unter Einstellungen ▸ Verlaufsfenster fest.
 
 ## 6. Filter
 
@@ -146,11 +146,11 @@ Neben der Liste öffnet sich der Seitenbereich mit dem ganzen Text oder dem Bild
 
 <img src="../../images/en/preview.jpg" alt="Der Seitenbereich mit einem Bild und Tasten der Apps, die es öffnen können" width="900">
 
-- **Der Seitenbereich folgt der Auswahl.** Bewegen Sie sich mit ↑/↓, Home/End oder Shift+Pfeiltasten, und er zeigt jeden Eintrag, den Sie erreichen. Wenn Sie eine Suche tippen, springt er zum ersten Treffer.
+- **Der Seitenbereich folgt der Auswahl.** Bewegen Sie sich mit ↑/↓, Home/End oder Umschalt+Pfeiltasten, und er zeigt jeden Eintrag, den Sie erreichen. Wenn Sie eine Suche tippen, springt er zum ersten Treffer.
 - **Die Maus wechselt ihn nicht.** Fährt der Zeiger über andere Zeilen, bleibt der Seitenbereich, wie er ist, sodass Sie ihn ungehindert erreichen.
 - **Das Fenster bleibt ruhig.** Der Seitenbereich behält die Breite, mit der er sich geöffnet hat; jeder Eintrag wird darin eingepasst.
 
-**Ein Bild in einer anderen App öffnen.** Unter einem Bild finden Sie Tasten für die Editoren und Betrachter auf Ihrem Mac: zuerst Ihre Standard-App, dann die zuletzt verwendeten (Vorschau, Photoshop, Illustrator und weitere). Das Menü **Mehr** listet die übrigen Editoren, **Alle Programme**, **Anderes Programm …** zur Wahl einer beliebigen App und **Im Finder zeigen**. Die App erhält eine schreibgeschützte Kopie des Bildes mit den Originaldaten; die Kopie wird nach einem Tag und beim Leeren des Verlaufs gelöscht.
+**Ein Bild in einer anderen App öffnen.** Unter einem Bild finden Sie Tasten für die Editoren und Betrachter auf Ihrem Mac: zuerst Ihre Standard-App, dann die zuletzt verwendeten (Vorschau, Photoshop, Illustrator und weitere). Das Menü **Mehr** listet die übrigen Editoren, **Alle Anwendungen**, **Andere Anwendung …** zur Wahl einer beliebigen App und **Im Finder zeigen**. Die App erhält eine schreibgeschützte Kopie des Bildes mit den Originaldaten; die Kopie wird nach einem Tag und beim Leeren des Verlaufs gelöscht.
 
 ## 8. Notizen
 
@@ -159,11 +159,11 @@ Eine Notiz ist Ihr eigener Text zu einem Eintrag: warum Sie ihn aufbewahren, woh
 **Eine Notiz schreiben**
 
 1. Öffnen Sie den Eintrag im Seitenbereich (Leertaste, ⌘Y oder der Pfeil ▸). Jeder Eintrag hat den Pfeil, auch ein kurzer einzeiliger.
-2. Klicken Sie unten im Seitenbereich in das Feld **Notiz…**.
+2. Klicken Sie unten im Seitenbereich in das Feld **Notiz …**.
 3. Tippen Sie. Die Notiz speichert sich beim Tippen von selbst.
-4. Drücken Sie **Return** oder **Esc**, um sie zu beenden. Das Fenster bleibt offen, und nichts wird eingesetzt. Für eine neue Zeile in der Notiz drücken Sie **⇧Return**.
+4. Drücken Sie den **Zeilenschalter** oder **Esc**, um sie zu beenden. Das Fenster bleibt offen, und nichts wird eingesetzt. Für eine neue Zeile in der Notiz drücken Sie **Umschalt-Zeilenschalter**.
 
-<img src="../../images/en/note.jpg" alt="Eine Notiz im Feld „Notiz…“ unter einer Checkliste" width="900">
+<img src="../../images/en/note.jpg" alt="Eine Notiz im Feld „Notiz …“ unter einer Checkliste" width="900">
 
 **Eine Notiz lesen**
 
@@ -213,9 +213,9 @@ Heften Sie an, was Sie oft einsetzen: eine Adresse, eine Signatur, eine Antwortv
 
 - **Anheften oder lösen:** Klicken Sie auf die **Stecknadel** in der Zeile, oder wählen Sie den Eintrag aus und drücken Sie **⌥P**.
 - **Einen angehefteten Eintrag sofort einsetzen:** Jeder angeheftete Eintrag bekommt einen Buchstaben; drücken Sie im Verlaufsfenster **⌘ + diesen Buchstaben**.
-- **Umbenennen, Buchstaben oder Text ändern:** Einstellungen ▸ Angeheftet. Doppelklicken Sie auf eine Zelle, tippen Sie den neuen Wert und drücken Sie Return. Nur einfacher Text lässt sich bearbeiten; bei Bildern und Dateien bleibt der Inhalt, wie er ist.
+- **Umbenennen, Buchstaben oder Text ändern:** Einstellungen ▸ Angeheftet. Doppelklicken Sie auf eine Zelle, tippen Sie den neuen Wert und drücken Sie den Zeilenschalter. Nur einfacher Text lässt sich bearbeiten; bei Bildern und Dateien bleibt der Inhalt, wie er ist.
 
-<img src="../../images/en/settings-pins.jpg" alt="Einstellungen ▸ Angeheftet: Hotkey, Titel und Inhalt jedes angehefteten Eintrags" width="800">
+<img src="../../images/en/settings-pins.jpg" alt="Einstellungen ▸ Angeheftet: Taste, Titel und Inhalt jedes angehefteten Eintrags" width="800">
 
 Wo angeheftete Einträge stehen und in welcher Farbe sie getönt sind, legen Sie unter Einstellungen ▸ Verlaufsfenster fest.
 
@@ -223,39 +223,39 @@ Wo angeheftete Einträge stehen und in welcher Farbe sie getönt sind, legen Sie
 
 Mehrere Texteinträge lassen sich als ein Block einsetzen, ein Eintrag pro Zeile: zum Beispiel ein Name, eine Telefonnummer und eine Adresse, die Sie einzeln kopiert haben.
 
-**Einen Bereich mit Shift-Klick auswählen**
+**Einen Bereich mit Umschalt-Klick auswählen**
 
-1. **Shift-Klick** auf den ersten Eintrag. Nur dieser Eintrag ist ausgewählt; er wird zum Anfang.
-2. **Shift-Klick** auf einen anderen Eintrag darüber oder darunter. Alles dazwischen wird ausgewählt und von oben nach unten nummeriert.
-3. Drücken Sie **Return**: Ihr Text wird als ein Block eingesetzt.
+1. **Umschalt-Klick** auf den ersten Eintrag. Nur dieser Eintrag ist ausgewählt; er wird zum Anfang.
+2. **Umschalt-Klick** auf einen anderen Eintrag darüber oder darunter. Alles dazwischen wird ausgewählt und von oben nach unten nummeriert.
+3. Drücken Sie den **Zeilenschalter**: Ihr Text wird als ein Block eingesetzt.
 
-<img src="../../images/en/merge.jpg" alt="Drei Einträge mit Shift-Klick ausgewählt, nummeriert mit 1, 2 und 3" width="700">
+<img src="../../images/en/merge.jpg" alt="Drei Einträge mit Umschalt-Klick ausgewählt, nummeriert mit 1, 2 und 3" width="700">
 
 **Andere Wege**
 
 - **⌘-Klick** fügt einzelne Einträge in beliebiger Reihenfolge hinzu oder entfernt sie; die Nummern zeigen die Reihenfolge beim Einsetzen.
-- **Shift + ↑/↓** erweitert die Auswahl vom aktuellen Eintrag aus.
-- Ein Bereich, der mit ⌘-Klick oder Shift+Pfeiltasten begonnen wurde, lässt sich mit Shift-Klick fortsetzen.
+- **Umschalt + ↑/↓** erweitert die Auswahl vom aktuellen Eintrag aus.
+- Ein Bereich, der mit ⌘-Klick oder Umschalt+Pfeiltasten begonnen wurde, lässt sich mit Umschalt-Klick fortsetzen.
 
-Shift-Klick setzt nichts ein und schließt das Fenster nicht. Bilder und Dateien in der Auswahl werden beim Einsetzen übersprungen.
+Umschalt-Klick setzt nichts ein und schließt das Fenster nicht. Bilder und Dateien in der Auswahl werden beim Einsetzen übersprungen.
 
 ## 12. Einträge löschen und den Verlauf leeren
 
-- **Einen Eintrag löschen:** Wählen Sie ihn aus und drücken Sie **⌥⌫** (Option + Rückschritttaste).
+- **Einen Eintrag löschen:** Wählen Sie ihn aus und drücken Sie **⌥⌫** (Wahltaste + Rückschritttaste).
 - **Den Verlauf leeren:** Klicken Sie auf die **Papierkorb**-Taste neben dem Suchfeld und bestätigen Sie. Angeheftete Einträge bleiben. Halten Sie beim Klicken **⇧** gedrückt, um alles zu leeren, angeheftete Einträge eingeschlossen.
 - **Automatisch leeren:** Einstellungen ▸ Speicher ▸ **Einträge behalten**: für immer, 1 Tag, 1 Woche, 1 Monat, 3 Monate oder 1 Jahr. Ältere, nicht angeheftete Einträge werden beim Start, jede Stunde und beim Ändern dieser Einstellung gelöscht.
-- **Beim Beenden leeren:** Einstellungen ▸ Datenschutz ▸ **Verlauf beim Beenden löschen**. **Löschen Sie auch die Zwischenablage des Systems** leert beim Löschen des Verlaufs zusätzlich die aktuelle Zwischenablage.
+- **Beim Beenden leeren:** Einstellungen ▸ Datenschutz ▸ **Verlauf beim Beenden leeren**. Ist **Auch die Systemzwischenablage leeren** eingeschaltet, wird beim Leeren des Verlaufs zusätzlich die aktuelle Zwischenablage geleert.
 
 Löschen lässt sich nicht rückgängig machen.
 
 ## 13. Aufzeichnung pausieren und Dinge aus dem Verlauf heraushalten
 
-**Pausieren.** **⌥-Klick** (Option-Klick) auf das MultiRam-Symbol in der Menüleiste: Die Aufzeichnung stoppt, bis Sie erneut mit ⌥ darauf klicken. **⌥⇧-Klick** überspringt nur die nächste Kopie, praktisch, bevor Sie ein Passwort kopieren.
+**Pausieren.** **⌥-Klick** (Klick mit gedrückter Wahltaste) auf das MultiRam-Symbol in der Menüleiste: Die Aufzeichnung stoppt, bis Sie erneut mit ⌥ darauf klicken. **⌥⇧-Klick** überspringt nur die nächste Kopie, praktisch, bevor Sie ein Passwort kopieren.
 
 **Ausnahmen** (Einstellungen ▸ Ignorieren), für alles, was nie aufgezeichnet werden soll:
 
-- **Anwendungen:** Kopien aus den aufgeführten Apps werden ignoriert. Oder aktivieren Sie **Ignorieren Sie alle Anwendungen außer den aufgelisteten**.
-- **Pasteboard Typen:** Manche Apps, darunter Passwortmanager, kennzeichnen ihre Kopien mit besonderen Typen. Einige sind schon voreingestellt; Sie können eigene hinzufügen oder auf **Zurücksetzen** klicken.
+- **Anwendungen:** Kopien aus den aufgeführten Apps werden ignoriert. Oder aktivieren Sie **Alle Anwendungen außer den aufgelisteten ignorieren**.
+- **Pasteboard-Typen:** Manche Apps, darunter Passwortmanager, kennzeichnen ihre Kopien mit besonderen Typen. Einige sind schon voreingestellt; Sie können eigene hinzufügen oder auf **Zurücksetzen** klicken.
 - **Reguläre Ausdrücke:** Text, der einem Muster entspricht, wird nicht aufgezeichnet, zum Beispiel Kartennummern.
 
 **Was gespeichert wird**, wählen Sie unter Einstellungen ▸ Speicher ▸ **Sichern**: Dateien, Bilder, Text.
@@ -267,7 +267,7 @@ Ihr Verlauf wird nur auf Ihrem Mac gespeichert und nie irgendwohin gesendet.
 Klicken Sie auf das MultiRam-Symbol in der Menüleiste, um sein Menü zu öffnen:
 
 - **Verlauf anzeigen**: öffnet das Verlaufsfenster;
-- **Einstellungen…** (⌘,);
+- **Einstellungen …** (⌘,);
 - **Hilfe** (⌘?): öffnet Einstellungen ▸ Hilfe;
 - **Über**, **Beenden**.
 
@@ -277,7 +277,7 @@ Klicken Sie auf das MultiRam-Symbol in der Menüleiste, um sein Menü zu öffnen
 
 ## 15. Die Einstellungen, Bereich für Bereich
 
-Öffnen Sie die Einstellungen mit **⌘,** im Verlaufsfenster oder über das Symbol in der Menüleiste ▸ **Einstellungen…**. Die Bereiche stehen links; das **Suchfeld** darüber findet einen Bereich über den Namen jeder Einstellung darin. Änderungen wirken sofort.
+Öffnen Sie die Einstellungen mit **⌘,** im Verlaufsfenster oder über das Symbol in der Menüleiste ▸ **Einstellungen …**. Die Bereiche stehen links; das **Suchfeld** darüber findet einen Bereich über den Namen jeder Einstellung darin. Änderungen wirken sofort.
 
 ### Allgemein
 
@@ -287,13 +287,13 @@ Klicken Sie auf das MultiRam-Symbol in der Menüleiste, um sein Menü zu öffnen
 - **Beim Anmelden starten.**
 - **Sprache:** Wie macOS oder eine von neun Sprachen. Die neue Sprache gilt nach einem Neustart; klicken Sie auf **Jetzt neu starten**.
 - **Automatisch nach Updates suchen** und **Jetzt prüfen** ([Updates](#16-updates)).
-- **Verhalten:** **Automatisch einfügen** und **Einfügen ohne Formatierung**. Der Hinweis darunter zeigt, welche Sondertaste kopiert, einsetzt oder ohne Formatierung einsetzt.
+- **Verhalten:** **Automatisch einsetzen** und **Ohne Formatierung einsetzen**. Der Hinweis darunter zeigt, welche Sondertaste kopiert, einsetzt oder ohne Formatierung einsetzt.
 - **Suche:** Exakt, Unscharf, Reguläre Ausdrücke oder Gemischt ([Suchen](#5-suchen)).
-- **Benachrichtigungen und Töne:** öffnet die macOS-Einstellungen für die Mitteilungen von MultiRam.
+- **Mitteilungen und Töne:** öffnet die macOS-Einstellungen für die Mitteilungen von MultiRam.
 
-### Tastenkurzbefehle
+### Tastaturkurzbefehle
 
-<img src="../../images/en/settings-shortcuts.jpg" alt="Einstellungen ▸ Tastenkurzbefehle" width="800">
+<img src="../../images/en/settings-shortcuts.jpg" alt="Einstellungen ▸ Tastaturkurzbefehle" width="800">
 
 - **Öffnen:** öffnet den Verlauf; standardmäßig ⌥V.
 - **Ersatz:** ein zweiter Kurzbefehl, der auch in Passwortfeldern funktioniert; standardmäßig ⌃⌥V.
@@ -308,7 +308,7 @@ Klicken Sie in ein Feld und drücken Sie die neue Kombination. Bei einem Kurzbef
 - **Position des Popup-Fensters:** Mauszeiger, Menüleistensymbol, Fenstermitte, Bildschirmmitte oder Letzte Position (mit **Position zurücksetzen**) sowie der Bildschirm.
 - **Angeheftete Einträge:** Oben oder Unten.
 - **Bildhöhe:** die Höhe der Bildminiaturen in der Liste.
-- **Übereinstimmungen hervorheben:** Fett, Farbe, Kursiv oder Unterstreichen.
+- **Übereinstimmungen hervorheben:** Fett, Farbe, Kursiv oder Unterstrichen.
 - **Suchfeld anzeigen:** Immer oder nur Während der Suche. **Titel neben dem Suchfeld anzeigen.**
 - **Anwendungssymbole anzeigen:** das Symbol der App, aus der ein Eintrag kopiert wurde.
 - **Sondersymbole anzeigen:** Zeilenumbrüche, Tabulatoren sowie Leerzeichen am Anfang und Ende werden als ⏎, ⇥ und · angezeigt.
@@ -319,7 +319,7 @@ Klicken Sie in ein Feld und drücken Sie die neue Kombination. Bei einem Kurzbef
 <img src="../../images/en/settings-menu-bar.jpg" alt="Einstellungen ▸ Menüleiste" width="800">
 
 - **In Menüleiste anzeigen:** das Aussehen des Symbols oder gar kein Symbol. Ist das Symbol ausgeblendet, öffnen Sie den Verlauf mit dem Kurzbefehl und darin die Einstellungen mit ⌘,.
-- **Letzer Eintrag neben Menüleistensymbol anzeigen.**
+- **Letzten Eintrag neben Menüleistensymbol anzeigen.**
 
 ### Speicher
 
@@ -327,25 +327,25 @@ Klicken Sie in ein Feld und drücken Sie die neue Kombination. Bei einem Kurzbef
 
 - **Sichern:** Dateien, Bilder, Text: welche Arten von Kopien gespeichert werden.
 - **Verlauf:** wie viele Einträge behalten werden und wie viel Platz der Verlauf gerade belegt.
-- **Sortieren:** Zeitpunkt des letzten Eintrags, Zeitpunkt des ersten Eintrags oder Häufigkeit der Einträge.
+- **Sortieren:** Zeitpunkt der letzten Kopie, Zeitpunkt der ersten Kopie oder Anzahl der Kopien.
 - **Einträge behalten:** für immer oder 1 Tag … 1 Jahr; ältere, nicht angeheftete Einträge werden automatisch gelöscht.
 
 ### Angeheftet
 
-Eine Tabelle der angehefteten Einträge: **Hotkey** (der Buchstabe für ⌘ + Buchstabe), **Titel** und **Inhalt**. Doppelklicken Sie auf eine Zelle, um sie zu bearbeiten ([Angeheftete Einträge](#10-angeheftete-einträge)).
+Eine Tabelle der angehefteten Einträge: **Taste** (der Buchstabe für ⌘ + Buchstabe), **Titel** und **Inhalt**. Doppelklicken Sie auf eine Zelle, um sie zu bearbeiten ([Angeheftete Einträge](#10-angeheftete-einträge)).
 
 ### Ignorieren
 
 <img src="../../images/en/settings-ignore.jpg" alt="Einstellungen ▸ Ignorieren" width="800">
 
-Drei Tabs: **Anwendungen**, **Pasteboard Typen**, **Reguläre Ausdrücke** ([Details](#13-aufzeichnung-pausieren-und-dinge-aus-dem-verlauf-heraushalten)).
+Drei Tabs: **Anwendungen**, **Pasteboard-Typen**, **Reguläre Ausdrücke** ([Details](#13-aufzeichnung-pausieren-und-dinge-aus-dem-verlauf-heraushalten)).
 
 ### Datenschutz
 
 <img src="../../images/en/settings-privacy.jpg" alt="Einstellungen ▸ Datenschutz" width="800">
 
 - **Deaktivieren:** pausiert die Aufzeichnung. Die Befehle darunter tun dasselbe aus einem Skript: `defaults write local.multiram.MultiRam ignoreEvents true` pausiert, `false` setzt fort; `ignoreOnlyNextEvent true` überspringt eine Kopie.
-- **Verlauf beim Beenden löschen** und **Löschen Sie auch die Zwischenablage des Systems.**
+- **Verlauf beim Beenden leeren** und **Auch die Systemzwischenablage leeren.**
 
 ### Hilfe
 
@@ -367,7 +367,7 @@ Um sofort zu prüfen: Einstellungen ▸ Allgemein ▸ **Jetzt prüfen**. Um die 
 
 Um ein Update zu installieren, laden Sie das neue DMG herunter und ziehen Sie MultiRam in den Ordner „Programme“, wobei Sie die alte Version ersetzen. Verlauf, Einstellungen und die Berechtigung zum Einsetzen bleiben erhalten.
 
-## 17. Tastenkurzbefehle
+## 17. Tastaturkurzbefehle
 
 **Überall auf dem Mac**
 
@@ -384,26 +384,26 @@ Um ein Update zu installieren, laden Sie das neue DMG herunter und ziehen Sie Mu
 | Tippen | suchen |
 | ↑ / ↓ | vorheriger / nächster Eintrag |
 | ⌘↑ / ⌘↓, Home / End | erster / letzter Eintrag |
-| Return oder Klick | einsetzen |
-| ⌥Return oder ⌥-Klick | nur kopieren |
-| ⇧⌘Return oder ⇧⌘-Klick | ohne Formatierung einsetzen |
+| Zeilenschalter oder Klick | einsetzen |
+| ⌥-Zeilenschalter oder ⌥-Klick | nur kopieren |
+| ⇧⌘-Zeilenschalter oder ⇧⌘-Klick | ohne Formatierung einsetzen |
 | ⌘ + Buchstabe | den angehefteten Eintrag mit diesem Buchstaben einsetzen |
 | Leertaste (leeres Suchfeld) oder ⌘Y | Seitenbereich öffnen oder schließen |
-| Shift + ↑ / ↓ | mehrere Einträge auswählen |
-| Shift-Klick, ⌘-Klick | Bereich auswählen, einzelnen Eintrag hinzufügen oder entfernen |
+| Umschalt + ↑ / ↓ | mehrere Einträge auswählen |
+| Umschalt-Klick, ⌘-Klick | Bereich auswählen, einzelnen Eintrag hinzufügen oder entfernen |
 | ⌥P | anheften oder lösen |
 | ⌥⌫ | Eintrag löschen |
 | ⌘, | Einstellungen |
 | Esc | Fenster schließen |
 
-**In einer Notiz:** Return oder Esc beendet sie, ⇧Return beginnt eine neue Zeile.
+**In einer Notiz:** Zeilenschalter oder Esc beendet sie, Umschalt-Zeilenschalter beginnt eine neue Zeile.
 
 **Das Symbol in der Menüleiste:** Klick öffnet das Menü, ⌥-Klick pausiert die Aufzeichnung oder setzt sie fort, ⌥⇧-Klick überspringt die nächste Kopie.
 
 ## 18. Fragen und Antworten
 
-**Option + V öffnet den Verlauf nicht.**
-Steht der Cursor in einem Passwortfeld, blockiert macOS Kurzbefehle nur mit Option: Verwenden Sie ⌃⌥V oder klicken Sie auf das Symbol. Andernfalls prüfen Sie, ob eine andere App ⌥V verwendet und ob der Kurzbefehl unter Einstellungen ▸ Tastenkurzbefehle festgelegt ist.
+**Wahltaste + V öffnet den Verlauf nicht.**
+Steht der Cursor in einem Passwortfeld, blockiert macOS Kurzbefehle nur mit der Wahltaste: Verwenden Sie ⌃⌥V oder klicken Sie auf das Symbol. Andernfalls prüfen Sie, ob eine andere App ⌥V verwendet und ob der Kurzbefehl unter Einstellungen ▸ Tastaturkurzbefehle festgelegt ist.
 
 **Der Eintrag ist ausgewählt, aber nichts wird eingesetzt.**
 MultiRam braucht die Berechtigung zum Einsetzen ([Abschnitt 2](#2-multiram-das-einsetzen-erlauben)). Bis dahin wird der Eintrag kopiert, und ⌘V setzt ihn ein.
@@ -412,7 +412,7 @@ MultiRam braucht die Berechtigung zum Einsetzen ([Abschnitt 2](#2-multiram-das-e
 Nur auf Ihrem Mac, im eigenen Container von MultiRam. Die einzige Netzwerkanfrage ist die tägliche Abfrage der neuesten Versionsnummer bei GitHub, und die können Sie abschalten.
 
 **Wie halte ich Passwörter aus dem Verlauf heraus?**
-Die meisten Passwortmanager kennzeichnen ihre Kopien, und MultiRam überspringt sie (Einstellungen ▸ Ignorieren ▸ Pasteboard Typen). Sie können die App auch unter Einstellungen ▸ Ignorieren ▸ Anwendungen hinzufügen oder vor dem Kopieren mit ⌥⇧ auf das Symbol klicken, um eine Kopie zu überspringen.
+Die meisten Passwortmanager kennzeichnen ihre Kopien, und MultiRam überspringt sie (Einstellungen ▸ Ignorieren ▸ Pasteboard-Typen). Sie können die App auch unter Einstellungen ▸ Ignorieren ▸ Anwendungen hinzufügen oder vor dem Kopieren mit ⌥⇧ auf das Symbol klicken, um eine Kopie zu überspringen.
 
 **Die Text-Taste zeigt eine Sanduhr.**
 macOS lädt die Erkennungsmodelle; das passiert einmal nach dem Start von MultiRam und dauert bis zu einer Minute. Die Erkennung läuft danach von selbst weiter.

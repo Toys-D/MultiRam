@@ -7,7 +7,7 @@
 [![License: freeware](https://img.shields.io/badge/license-freeware-green)](LICENSE)
 [![Languages: 9](https://img.shields.io/badge/languages-9-informational)](#idiomas-disponibles)
 
-[English](README.md) · [Русский](README.ru.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
+[English](README.md) · [Русский](README.md#по-русски) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
 
 Un gestor del historial del portapapeles para macOS. MultiRam guarda los textos, las imágenes y los archivos que copias, encuentra cualquiera de ellos en un segundo y lo vuelve a pegar donde estás trabajando.
 
@@ -15,7 +15,7 @@ Un gestor del historial del portapapeles para macOS. MultiRam guarda los textos,
 
 <img src="images/es/banner.jpg" alt="MultiRam History: tu historial del portapapeles, siempre a mano">
 
-<img src="images/en/popup.jpg" alt="La ventana del historial: los elementos fijados arriba; debajo, texto, enlaces, archivos e imágenes">
+<img src="images/en/popup.jpg" alt="La ventana del historial: los elementos anclados arriba; debajo, texto, enlaces, archivos e imágenes">
 
 | | |
 |:---:|:---:|
@@ -32,14 +32,18 @@ Pulsa **Opción + V** y el historial se abre justo junto al cursor. Escribe para
 
 ¿Es la primera vez? La **[guía del usuario](docs/es/HELP.md)** lo explica todo paso a paso, con imágenes.
 
-## Novedades de la 1.9.6
+## Novedades de la 1.9.7
+
+- **Traducciones revisadas.** Las ocho traducciones se revisaron frente al texto en inglés: se corrigieron erratas, significados erróneos y términos mezclados, y los nombres siguen los de macOS en cada idioma.
+
+En la 1.9.6:
 
 - **La flecha ▸ en todas las filas.** Ahora todos los elementos del historial tienen la flecha que abre el panel lateral, así que incluso a un elemento corto de una sola línea se le puede añadir una nota con un clic.
 
 La versión 1.9.5 trajo las notas:
 
 - **Notas en los elementos.** En la parte inferior del panel lateral, cada elemento tiene un campo **Nota…**. Escribe por qué lo guardaste, de dónde salió o qué hacer con él. La nota se guarda sola; **Retorno** o **Esc** la terminan y **⇧Retorno** empieza una línea nueva.
-- **ⓘ en la fila.** Un elemento con nota muestra **ⓘ** junto al botón de fijar. Haz clic en ella o deja el puntero encima y la nota aparece en una pequeña ventana emergente; el panel lateral sigue cerrado.
+- **ⓘ en la fila.** Un elemento con nota muestra **ⓘ** junto al botón de anclar. Haz clic en ella o deja el puntero encima y la nota aparece en una pequeña ventana emergente; el panel lateral sigue cerrado.
 - **La búsqueda también encuentra las notas** (en todos los modos menos el aproximado). La nota nunca se pega con el elemento, se mantiene si vuelves a copiar el mismo texto y desaparece con el elemento.
 - **Una vista previa más estable.** Cuando el panel lateral sigue a las flechas, la ventana conserva su anchura, así que la cabecera y los filtros no se mueven.
 
@@ -57,21 +61,21 @@ Todas las versiones y los cambios: [Releases](https://github.com/Toys-D/MultiRam
 
 - **Recuerda todo lo que copias:** texto, código, enlaces, imágenes y archivos, hasta el número de elementos que elijas. En Ajustes ▸ Almacenamiento eliges cuáles de ellos guardar y durante cuánto tiempo.
 - **Pega por ti.** Elige un elemento y aparece en la app en la que estabas trabajando; si quieres, sin formato.
-- **Búsqueda** en el texto completo de cada elemento y en su nota, sin distinguir mayúsculas de minúsculas; en ruso, «ё» y «е» cuentan como una sola letra. Cuatro modos de búsqueda: exacta, aproximada, con expresiones regulares y mezclada; las coincidencias se resaltan.
-- **Filtros** encima de la lista: Todo, Texto, Imágenes, Archivos. También se aplican a los elementos fijados y vuelven a Todo al cerrar la ventana.
+- **Búsqueda** en el texto completo de cada elemento y en su nota, sin distinguir mayúsculas de minúsculas; en ruso, «ё» y «е» cuentan como una sola letra. Cuatro modos de búsqueda: exacta, aproximada, con expresiones regulares y mixta; las coincidencias se resaltan.
+- **Filtros** encima de la lista: Todo, Texto, Imágenes, Archivos. También se aplican a los elementos anclados y vuelven a Todo al cerrar la ventana.
 - **Vista previa.** Espacio o ⌘Y abre el elemento en un panel lateral: el texto completo o la imagen a su tamaño real. El panel sigue a las flechas.
 - **Notas.** Un campo debajo de la vista previa guarda tu nota sobre el elemento; **ⓘ** en la fila la muestra en una ventana emergente.
 - **Abre imágenes en otras apps.** Debajo de la imagen, en el panel lateral, hay botones para los editores que haya en tu Mac: Vista Previa, Photoshop, Illustrator y otros, además de **Más**, con todas las apps adecuadas y Mostrar en el Finder.
-- **Copia el texto de las imágenes.** El botón de texto junto al de fijar, en la fila de una imagen, reconoce el texto que contiene y lo copia. El reconocimiento se hace en tu Mac, sin internet, y detecta el idioma solo.
-- **Fijados.** Fija lo que pegas a menudo: las filas fijadas se quedan arriba, con un ligero tono del color que elijas. Cada elemento fijado tiene una letra: ⌘ + esa letra en la ventana del historial lo pega. La letra, el título y el texto se cambian en Ajustes ▸ Anclas.
+- **Copia el texto de las imágenes.** El botón de texto junto al de anclar, en la fila de una imagen, reconoce el texto que contiene y lo copia. El reconocimiento se hace en tu Mac, sin internet, y detecta el idioma solo.
+- **Anclas.** Ancla lo que pegas a menudo: las filas ancladas se quedan arriba, con un ligero tono del color que elijas. Cada elemento anclado tiene una letra: ⌘ + esa letra en la ventana del historial lo pega. La letra, el título y el texto se cambian en Ajustes ▸ Anclas.
 - **Pega varios elementos como uno.** Selecciónalos con Mayúsculas-clic, ⌘-clic o Mayúsculas+↑/↓ (los números indican el orden) y pulsa Retorno: su texto se pega como un solo bloque, un elemento por línea.
-- **Se ordena solo.** Los elementos de más de un día, una semana, un mes, tres meses o un año pueden eliminarse automáticamente; los fijados se quedan. El historial también puede borrarse al salir de MultiRam.
+- **Se ordena solo.** Los elementos de más de un día, una semana, un mes, tres meses o un año pueden eliminarse automáticamente; los anclados se quedan. El historial también puede borrarse al salir de MultiRam.
 - **Exclusiones.** Ignora las apps, los tipos de datos o el texto que coincida con un patrón que elijas. ⌥-clic en el icono de la barra de menús pausa el registro; ⌥⇧-clic omite solo la siguiente copia.
 - **Funciona en los campos de contraseña.** Allí macOS bloquea los atajos que solo usan Opción, así que el historial se abre con Control + Opción + V. Un aviso bajo el icono de la barra de menús indica qué app activó la entrada segura.
 - **Se abre donde quieras:** junto al cursor, junto al icono de la barra de menús, en el centro de la ventana o de la pantalla, o donde lo dejaste. La ventana siempre se queda dentro de la pantalla.
-- **A tu manera.** Orden por última copia, primera copia o número de copias; elementos fijados arriba o abajo; la última copia junto al icono de la barra de menús; iconos de las apps; tabulaciones, saltos de línea y espacios como símbolos; abrir al iniciar sesión.
+- **A tu manera.** Orden por última copia, primera copia o número de copias; elementos anclados arriba o abajo; la última copia junto al icono de la barra de menús; iconos de las apps; tabulaciones, saltos de línea y espacios como símbolos; abrir al iniciar sesión.
 - **Actualizaciones.** Una vez al día, MultiRam consulta en GitHub cuál es la última versión y te ofrece su página de descarga. Tu historial nunca sale de tu Mac.
-- **Ayuda dentro de la app.** Ajustes ▸ Ayuda explica, en ocho temas breves, cómo abrir el historial, pegar, buscar y ver elementos, sacar el texto de una imagen, fijar elementos, pegar varios a la vez y pausar el registro.
+- **Ayuda dentro de la app.** Ajustes ▸ Ayuda explica, en ocho temas breves, cómo abrir el historial, pegar, buscar y ver elementos, sacar el texto de una imagen, anclar elementos, pegar varios a la vez y pausar el registro.
 - **En tu idioma:** inglés, español, francés, alemán, portugués, chino (simplificado y tradicional), ruso y ucraniano.
 
 ## Idiomas disponibles
@@ -87,7 +91,7 @@ MultiRam y esta página están traducidos por completo a nueve idiomas:
 | [Português (Brasil)](README.pt-BR.md) | Portugués (Brasil) | [Guia](docs/pt-BR/HELP.md) |
 | [简体中文](README.zh-Hans.md) | Chino (simplificado) | [使用指南](docs/zh-Hans/HELP.md) |
 | [繁體中文](README.zh-Hant.md) | Chino (tradicional) | [使用指南](docs/zh-Hant/HELP.md) |
-| [Русский](README.ru.md) | Ruso | [Справка](docs/ru/HELP.md) |
+| [Русский](README.md#по-русски) | Ruso | [Справка](docs/ru/HELP.md) |
 | [Українська](README.uk.md) | Ucraniano | [Довідка](docs/uk/HELP.md) |
 
 Usa el idioma de macOS o el que elijas en **Ajustes ▸ General ▸ Idioma**. Si tu Mac usa un idioma que no está en la lista, MultiRam aparece en inglés.
@@ -122,9 +126,9 @@ Aquí va la versión corta; la **[guía del usuario](docs/es/HELP.md)** tiene ca
 - **Buscar:** basta con escribir. Los filtros encima de la lista la reducen a texto, imágenes o archivos.
 - **Ver:** Espacio (con la búsqueda vacía) o ⌘Y, o la flecha del borde derecho de una fila. ↑/↓ mueven la vista previa por la lista.
 - **Nota:** abre la vista previa y escribe en el campo **Nota…** de la parte inferior. Retorno o Esc la terminan.
-- **Fijar:** el botón de fijar de una fila o ⌥P. Para eliminar un elemento, ⌥⌫. ⌘ + la letra de un elemento fijado lo pega.
+- **Anclar:** el botón de anclar de una fila o ⌥P. Para eliminar un elemento, ⌥⌫. ⌘ + la letra de un elemento anclado lo pega.
 - **Varios a la vez:** Mayúsculas-clic en un elemento y luego Mayúsculas-clic en otro selecciona todo lo que hay entre ellos; o ⌘-clic, o Mayúsculas+↑/↓. Luego Retorno.
-- **Texto de una imagen:** el botón de texto junto al de fijar, en la fila de la imagen. Una marca de verificación indica que el texto ya está en el portapapeles; un reloj de arena, que los modelos de reconocimiento aún se están cargando.
+- **Texto de una imagen:** el botón de texto junto al de anclar, en la fila de la imagen. Una marca de verificación indica que el texto ya está en el portapapeles; un reloj de arena, que los modelos de reconocimiento aún se están cargando.
 - **Pausar el registro:** ⌥-clic en el icono de la barra de menús; ⌥⇧-clic omite solo la siguiente copia.
 - **Ayuda:** el icono de la barra de menús ▸ Ayuda (⌘?), o Ajustes ▸ Ayuda.
 - **Ajustes:** ⌘, en la ventana del historial, o el icono de la barra de menús ▸ Ajustes. Secciones a la izquierda: General, Atajos, Ventana del historial, Barra de menús, Almacenamiento, Anclas, Exclusiones, Privacidad, Ayuda y Acerca de.

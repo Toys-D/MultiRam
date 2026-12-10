@@ -7,7 +7,7 @@
 [![License: freeware](https://img.shields.io/badge/license-freeware-green)](LICENSE)
 [![Languages: 9](https://img.shields.io/badge/languages-9-informational)](#unterstützte-sprachen)
 
-[English](README.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Português](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
+[English](README.md) · [Русский](README.md#по-русски) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Português](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
 
 Ein Verlaufsmanager für die Zwischenablage unter macOS. MultiRam merkt sich die Texte, Bilder und Dateien, die Sie kopieren, findet jeden Eintrag in Sekunden und setzt ihn dort ein, wo Sie gerade arbeiten.
 
@@ -24,28 +24,32 @@ Ein Verlaufsmanager für die Zwischenablage unter macOS. MultiRam merkt sich die
 | <img src="images/en/note.jpg" alt="Eine Notiz unter einer Checkliste im Seitenbereich"> | <img src="images/en/note-popover.jpg" alt="Das ⓘ in einer Zeile zeigt die Notiz in einem kleinen Fenster"> |
 | **Notizen:** ein paar Worte zu jedem Eintrag | **ⓘ** zeigt die Notiz, ohne den Seitenbereich zu öffnen |
 | <img src="images/en/ocr.jpg" alt="Der in einem Bild erkannte Text wird kopiert und erscheint als neuer Eintrag"> | <img src="images/en/merge.jpg" alt="Drei Einträge ausgewählt, nummeriert in der Reihenfolge, in der sie eingesetzt werden"> |
-| **Text aus einem Bild:** ein Klick, ohne Internet | **Mehrere als einen einsetzen:** Shift-Klick, ⌘-Klick oder Shift+↑/↓ |
+| **Text aus einem Bild:** ein Klick, ohne Internet | **Mehrere als einen einsetzen:** Umschalt-Klick, ⌘-Klick oder Umschalt+↑/↓ |
 
 ## Immer griffbereit
 
-Drücken Sie **Option + V**, und der Verlauf öffnet sich direkt am Cursor. Tippen Sie, um zu suchen, drücken Sie **Return**, um den Eintrag in die App einzusetzen, in der Sie gerade gearbeitet haben, oder die **Leertaste**, um ihn vollständig zu sehen. In einem Passwortfeld, in dem macOS Kurzbefehle nur mit Option blockiert, öffnet **Control + Option + V** den Verlauf trotzdem.
+Drücken Sie **Wahltaste + V**, und der Verlauf öffnet sich direkt am Cursor. Tippen Sie, um zu suchen, drücken Sie den **Zeilenschalter**, um den Eintrag in die App einzusetzen, in der Sie gerade gearbeitet haben, oder die **Leertaste**, um ihn vollständig zu sehen. In einem Passwortfeld, in dem macOS Kurzbefehle nur mit der Wahltaste blockiert, öffnet **Control + Wahltaste + V** den Verlauf trotzdem.
 
 Neu hier? Die **[Anleitung](docs/de/HELP.md)** erklärt alles Schritt für Schritt, mit Bildern.
 
-## Neu in 1.9.6
+## Neu in 1.9.7
+
+- **Übersetzungen überarbeitet.** Alle acht Übersetzungen wurden mit dem englischen Text abgeglichen: Tippfehler, falsche Bedeutungen und uneinheitliche Begriffe sind korrigiert, und die Namen folgen macOS in jeder Sprache.
+
+In 1.9.6:
 
 - **Der Pfeil ▸ in jeder Zeile.** Jeder Eintrag im Verlauf hat jetzt den Pfeil, der den Seitenbereich öffnet. So bekommt auch ein kurzer einzeiliger Eintrag mit einem Klick eine Notiz.
 
 Version 1.9.5 brachte Notizen:
 
-- **Notizen zu Einträgen.** Unten im Seitenbereich hat jeder Eintrag ein Feld **Notiz…**. Schreiben Sie hinein, warum Sie ihn aufbewahren, woher er stammt oder was damit zu tun ist. Die Notiz speichert sich von selbst; **Return** oder **Esc** beendet sie, **⇧Return** beginnt eine neue Zeile.
+- **Notizen zu Einträgen.** Unten im Seitenbereich hat jeder Eintrag ein Feld **Notiz …**. Schreiben Sie hinein, warum Sie ihn aufbewahren, woher er stammt oder was damit zu tun ist. Die Notiz speichert sich von selbst; **Zeilenschalter** oder **Esc** beendet sie, **Umschalt-Zeilenschalter** beginnt eine neue Zeile.
 - **ⓘ in der Zeile.** Ein Eintrag mit Notiz zeigt **ⓘ** neben der Stecknadel. Klicken Sie darauf oder halten Sie den Zeiger darüber, und die Notiz erscheint in einem kleinen Fenster; der Seitenbereich bleibt geschlossen.
 - **Die Suche findet auch Notizen** (in jedem Modus außer „Unscharf“). Eine Notiz wird nie zusammen mit dem Eintrag eingesetzt, bleibt erhalten, wenn Sie denselben Text erneut kopieren, und verschwindet mit dem Eintrag.
 - **Eine ruhigere Vorschau.** Wenn der Seitenbereich den Pfeiltasten folgt, behält das Fenster seine Breite, sodass Kopfzeile und Filter an ihrem Platz bleiben.
 
 Bereits in früheren 1.9.x-Versionen:
 
-- **Die Vorschau folgt der Auswahl.** Bei geöffnetem Seitenbereich zeigen ↑/↓, Home/End und Shift+Pfeiltasten jeden Eintrag, sobald Sie ihn erreichen; eine Suche springt zum ersten Treffer. Fährt die Maus über andere Zeilen, wechselt die Vorschau nicht, sodass Sie den Seitenbereich ungehindert erreichen.
+- **Die Vorschau folgt der Auswahl.** Bei geöffnetem Seitenbereich zeigen ↑/↓, Home/End und Umschalt+Pfeiltasten jeden Eintrag, sobald Sie ihn erreichen; eine Suche springt zum ersten Treffer. Fährt die Maus über andere Zeilen, wechselt die Vorschau nicht, sodass Sie den Seitenbereich ungehindert erreichen.
 - **Kein springendes Fenster mehr.** Ein Filter lässt das geöffnete Fenster nicht mehr schrumpfen oder wachsen. Ein Filter ohne Inhalt sagt das auch: *Noch keine Dateien im Verlauf* (ebenso für Text und Bilder).
 - **Eine Sanduhr beim ersten Mal.** Bis zu einer Minute nach dem Start lädt macOS noch die Modelle für die Texterkennung. Die Text-Taste zeigt dann eine Sanduhr mit einem Hinweis und beginnt die Erkennung von selbst, sobald die Modelle bereit sind.
 - **Text aus schmalen Bildern.** Eine einzelne Zeile, die als Bild kopiert wurde (etwa aus dem Terminal, 1200 × 62 Pixel), wird vor der Erkennung vergrößert, sodass auch kleine Buchstaben, Kyrillisch eingeschlossen, richtig gelesen werden.
@@ -64,10 +68,10 @@ Alle Versionen und Änderungen: [Releases](https://github.com/Toys-D/MultiRam/re
 - **Bilder in anderen Apps öffnen.** Unter einem Bild im Seitenbereich finden Sie Tasten für die Editoren auf Ihrem Mac: Vorschau, Photoshop, Illustrator und weitere, dazu **Mehr** mit allen passenden Apps und „Im Finder zeigen“.
 - **Text aus Bildern kopieren.** Die Text-Taste neben der Stecknadel in der Zeile eines Bildes erkennt den Text darin und kopiert ihn. Die Erkennung läuft auf Ihrem Mac, ohne Internet, und bestimmt die Sprache selbst.
 - **Anheften.** Heften Sie an, was Sie oft einsetzen; angeheftete Zeilen bleiben oben und sind dezent in einer Farbe Ihrer Wahl getönt. Jeder angeheftete Eintrag bekommt einen Buchstaben: ⌘ + dieser Buchstabe im Verlaufsfenster setzt ihn ein. Buchstabe, Titel und Text ändern Sie unter Einstellungen ▸ Angeheftet.
-- **Mehrere Einträge als einen einsetzen.** Wählen Sie sie mit Shift-Klick, ⌘-Klick oder Shift+↑/↓ aus (Nummern zeigen die Reihenfolge) und drücken Sie Return: Ihr Text wird als ein Block eingesetzt, ein Eintrag pro Zeile.
+- **Mehrere Einträge als einen einsetzen.** Wählen Sie sie mit Umschalt-Klick, ⌘-Klick oder Umschalt+↑/↓ aus (Nummern zeigen die Reihenfolge) und drücken Sie den Zeilenschalter: Ihr Text wird als ein Block eingesetzt, ein Eintrag pro Zeile.
 - **Räumt selbst auf.** Einträge, die älter als einen Tag, eine Woche, einen Monat, drei Monate oder ein Jahr sind, können automatisch entfernt werden; angeheftete bleiben. Der Verlauf lässt sich auch beim Beenden von MultiRam leeren.
 - **Ausnahmen.** Ignorieren Sie bestimmte Apps, Datentypen oder Text, der einem Muster entspricht. ⌥-Klick auf das Symbol in der Menüleiste pausiert die Aufzeichnung, ⌥⇧-Klick überspringt nur die nächste Kopie.
-- **Funktioniert in Passwortfeldern.** Dort blockiert macOS Kurzbefehle nur mit Option, deshalb öffnet Control + Option + V den Verlauf. Ein Hinweis unter dem Symbol in der Menüleiste nennt die App, die die sichere Eingabe eingeschaltet hat.
+- **Funktioniert in Passwortfeldern.** Dort blockiert macOS Kurzbefehle nur mit der Wahltaste, deshalb öffnet Control + Wahltaste + V den Verlauf. Ein Hinweis unter dem Symbol in der Menüleiste nennt die App, die die sichere Eingabe eingeschaltet hat.
 - **Öffnet sich, wo Sie möchten:** am Zeiger, am Symbol in der Menüleiste, in der Mitte des Fensters oder des Bildschirms oder dort, wo Sie es zuletzt gelassen haben. Das Fenster bleibt immer auf dem Bildschirm.
 - **Nach Ihren Wünschen.** Sortierung nach letzter oder erster Kopie oder nach Anzahl der Kopien; angeheftete Einträge oben oder unten; die letzte Kopie neben dem Symbol in der Menüleiste; App-Symbole; Tabulatoren, Zeilenumbrüche und Leerzeichen als Symbole; Start bei der Anmeldung.
 - **Updates.** Einmal am Tag fragt MultiRam bei GitHub nach der neuesten Version und bietet deren Downloadseite an. Ihr Verlauf verlässt Ihren Mac nie.
@@ -87,7 +91,7 @@ MultiRam und diese Seite sind vollständig in neun Sprachen übersetzt:
 | [Português (Brasil)](README.pt-BR.md) | Portugiesisch (Brasilien) | [Guia](docs/pt-BR/HELP.md) |
 | [简体中文](README.zh-Hans.md) | Chinesisch (vereinfacht) | [使用指南](docs/zh-Hans/HELP.md) |
 | [繁體中文](README.zh-Hant.md) | Chinesisch (traditionell) | [使用指南](docs/zh-Hant/HELP.md) |
-| [Русский](README.ru.md) | Russisch | [Справка](docs/ru/HELP.md) |
+| [Русский](README.md#по-русски) | Russisch | [Справка](docs/ru/HELP.md) |
 | [Українська](README.uk.md) | Ukrainisch | [Довідка](docs/uk/HELP.md) |
 
 MultiRam folgt der Sprache von macOS oder der, die Sie unter **Einstellungen ▸ Allgemein ▸ Sprache** wählen. Verwendet Ihr Mac eine Sprache, die hier nicht aufgeführt ist, erscheint MultiRam auf Englisch.
@@ -117,17 +121,17 @@ macOS merkt sich diese Entscheidung. Updates sind auf dieselbe Weise signiert un
 
 Hier die Kurzfassung; die **[Anleitung](docs/de/HELP.md)** zeigt jeden Schritt mit Bildern und erklärt alle Einstellungen und Antworten auf häufige Fragen.
 
-- **Öffnen:** Option + V, in Passwortfeldern Control + Option + V, oder das MultiRam-Symbol in der Menüleiste ▸ Verlauf anzeigen. Halten Sie Option gedrückt und drücken Sie erneut V, um in der Liste nach unten zu gehen; lassen Sie Option los, um den Eintrag einzusetzen.
-- **Einsetzen:** Klicken Sie auf einen Eintrag oder drücken Sie Return. ⌥ kopiert nur, ohne einzusetzen, ⇧⌘ setzt ohne Formatierung ein.
+- **Öffnen:** Wahltaste + V, in Passwortfeldern Control + Wahltaste + V, oder das MultiRam-Symbol in der Menüleiste ▸ Verlauf anzeigen. Halten Sie die Wahltaste gedrückt und drücken Sie erneut V, um in der Liste nach unten zu gehen; lassen Sie die Wahltaste los, um den Eintrag einzusetzen.
+- **Einsetzen:** Klicken Sie auf einen Eintrag oder drücken Sie den Zeilenschalter. ⌥ kopiert nur, ohne einzusetzen, ⇧⌘ setzt ohne Formatierung ein.
 - **Finden:** Einfach lostippen. Die Filter über der Liste beschränken sie auf Text, Bilder oder Dateien.
 - **Ansehen:** Leertaste (bei leerem Suchfeld) oder ⌘Y, oder der Pfeil am rechten Rand einer Zeile. ↑/↓ bewegen die Vorschau durch die Liste.
-- **Notiz:** Öffnen Sie die Vorschau und tippen Sie unten in das Feld **Notiz…**. Return oder Esc beendet sie.
+- **Notiz:** Öffnen Sie die Vorschau und tippen Sie unten in das Feld **Notiz …**. Zeilenschalter oder Esc beendet sie.
 - **Anheften:** die Stecknadel-Taste in einer Zeile oder ⌥P. Einen Eintrag löschen Sie mit ⌥⌫. ⌘ + Buchstabe eines angehefteten Eintrags setzt ihn ein.
-- **Mehrere auf einmal:** Shift-Klick auf einen Eintrag, dann Shift-Klick auf einen anderen wählt alles dazwischen aus; oder ⌘-Klick, oder Shift+↑/↓. Dann Return.
+- **Mehrere auf einmal:** Umschalt-Klick auf einen Eintrag, dann Umschalt-Klick auf einen anderen wählt alles dazwischen aus; oder ⌘-Klick, oder Umschalt+↑/↓. Dann der Zeilenschalter.
 - **Text aus einem Bild:** die Text-Taste neben der Stecknadel in der Zeile eines Bildes. Ein Häkchen bedeutet, dass der Text in der Zwischenablage ist; eine Sanduhr, dass die Erkennungsmodelle noch geladen werden.
 - **Aufzeichnung pausieren:** ⌥-Klick auf das Symbol in der Menüleiste; ⌥⇧-Klick überspringt nur die nächste Kopie.
 - **Hilfe:** das Symbol in der Menüleiste ▸ Hilfe (⌘?) oder Einstellungen ▸ Hilfe.
-- **Einstellungen:** ⌘, im Verlaufsfenster oder das Symbol in der Menüleiste ▸ Einstellungen. Die Bereiche links: Allgemein, Tastenkurzbefehle, Verlaufsfenster, Menüleiste, Speicher, Angeheftet, Ignorieren, Datenschutz, Hilfe und Über.
+- **Einstellungen:** ⌘, im Verlaufsfenster oder das Symbol in der Menüleiste ▸ Einstellungen. Die Bereiche links: Allgemein, Tastaturkurzbefehle, Verlaufsfenster, Menüleiste, Speicher, Angeheftet, Ignorieren, Datenschutz, Hilfe und Über.
 
 | | |
 |:---:|:---:|

@@ -7,7 +7,7 @@
 [![License: freeware](https://img.shields.io/badge/license-freeware-green)](LICENSE)
 [![Languages: 9](https://img.shields.io/badge/languages-9-informational)](#langues-disponibles)
 
-[English](README.md) · [Русский](README.ru.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
+[English](README.md) · [Русский](README.md#по-русски) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Українська](README.uk.md)
 
 Un gestionnaire d’historique du presse-papiers pour macOS. MultiRam garde les textes, les images et les fichiers que vous copiez, retrouve n’importe lequel en une seconde et le colle là où vous travaillez.
 
@@ -32,7 +32,11 @@ Appuyez sur **Option + V** et l’historique s’ouvre juste à côté du curseu
 
 Vous découvrez MultiRam ? Le **[guide d’utilisation](docs/fr/HELP.md)** explique tout pas à pas, avec des images.
 
-## Nouveautés de la version 1.9.6
+## Nouveautés de la version 1.9.7
+
+- **Traductions relues.** Les huit traductions ont été relues d’après le texte anglais : coquilles, contresens et termes mélangés sont corrigés, et les noms suivent ceux de macOS dans chaque langue.
+
+Dans la version 1.9.6 :
 
 - **La flèche ▸ sur chaque ligne.** Chaque élément de l’historique a désormais la flèche qui ouvre le panneau latéral : même un court élément d’une seule ligne peut recevoir une note en un clic.
 
@@ -87,7 +91,7 @@ MultiRam et cette page sont entièrement traduits en neuf langues :
 | [Português (Brasil)](README.pt-BR.md) | Portugais (Brésil) | [Guia](docs/pt-BR/HELP.md) |
 | [简体中文](README.zh-Hans.md) | Chinois (simplifié) | [使用指南](docs/zh-Hans/HELP.md) |
 | [繁體中文](README.zh-Hant.md) | Chinois (traditionnel) | [使用指南](docs/zh-Hant/HELP.md) |
-| [Русский](README.ru.md) | Russe | [Справка](docs/ru/HELP.md) |
+| [Русский](README.md#по-русски) | Russe | [Справка](docs/ru/HELP.md) |
 | [Українська](README.uk.md) | Ukrainien | [Довідка](docs/uk/HELP.md) |
 
 Il suit la langue de macOS, ou celle que vous choisissez dans **Réglages ▸ Général ▸ Langue**. Si votre Mac utilise une langue absente de cette liste, MultiRam s’affiche en anglais.

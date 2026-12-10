@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · **Português** · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-O MultiRam History lembra do que você copia no Mac: textos, links, código, imagens e arquivos. Depois, você abre o histórico com um atalho, encontra o que precisa e cola onde está trabalhando. Este guia trata da versão 1.9.6. ← [Voltar à página principal](../../README.pt-BR.md)
+O MultiRam History lembra do que você copia no Mac: textos, links, código, imagens e arquivos. Depois, você abre o histórico com um atalho, encontra o que precisa e cola onde está trabalhando. Este guia trata da versão 1.9.7. ← [Voltar à página principal](../../README.pt-BR.md)
 
 ## Sumário
 
@@ -184,7 +184,7 @@ O MultiRam consegue ler o texto de uma imagem: uma captura de tela de um erro, a
 
 1. Encontre a imagem no histórico (o filtro **Imagens** ajuda).
 2. Clique no **botão de texto**, à esquerda do botão de fixar, na linha dela.
-3. Quando aparecer uma **marca de seleção**, o texto já está na área de transferência e no histórico, como um novo item. Cole-o onde quiser com ⌘V.
+3. Quando aparecer uma **marca de seleção**, o texto já está na Área de Transferência e no histórico, como um novo item. Cole-o onde quiser com ⌘V.
 
 <img src="../../images/en/ocr.jpg" alt="O texto reconhecido é copiado e aparece como um novo item no topo" width="700">
 
@@ -213,9 +213,9 @@ Fixe o que você cola com frequência: um endereço, uma assinatura, uma respost
 
 - **Fixar ou desafixar:** clique no botão de **fixar** na linha ou selecione o item e pressione **⌥P**.
 - **Colar um item fixado na hora:** cada item fixado ganha uma letra; na janela do histórico, pressione **⌘ + essa letra**.
-- **Mudar o título, a letra ou o texto:** Ajustes ▸ Fixar. Clique duas vezes em uma célula, digite o novo valor e pressione Return. Só texto simples pode ser editado; em imagens e arquivos, o conteúdo fica como está.
+- **Mudar o título, a letra ou o texto:** Ajustes ▸ Itens fixados. Clique duas vezes em uma célula, digite o novo valor e pressione Return. Só texto simples pode ser editado; em imagens e arquivos, o conteúdo fica como está.
 
-<img src="../../images/en/settings-pins.jpg" alt="Ajustes ▸ Fixar: a tecla, o título e o conteúdo de cada item fixado" width="800">
+<img src="../../images/en/settings-pins.jpg" alt="Ajustes ▸ Itens fixados: a tecla, o título e o conteúdo de cada item fixado" width="800">
 
 A posição dos itens fixados e a cor do tom deles são definidas em Ajustes ▸ Janela do Histórico.
 
@@ -244,7 +244,7 @@ O Shift-clique não cola nem fecha a janela. Imagens e arquivos na seleção sã
 - **Apagar um item:** selecione-o e pressione **⌥⌫** (Option + Delete).
 - **Limpar o histórico:** clique no botão da **lixeira** ao lado do campo de busca e confirme. Os itens fixados ficam. Mantenha **⇧** pressionada ao clicar para limpar tudo, inclusive os itens fixados.
 - **Limpar automaticamente:** Ajustes ▸ Armazenamento ▸ **Manter itens**: Para sempre, 1 dia, 1 semana, 1 mês, 3 meses ou 1 ano. Os itens não fixados mais antigos são apagados ao abrir o app, a cada hora e quando você muda esse ajuste.
-- **Limpar ao sair:** Ajustes ▸ Privacidade ▸ **Limpar histórico ao sair**. **Limpar também a área de transferência do sistema** esvazia também a área de transferência atual quando o histórico é limpo.
+- **Limpar ao encerrar:** Ajustes ▸ Privacidade ▸ **Limpar histórico ao encerrar**. **Limpar também a Área de Transferência do sistema** esvazia também a Área de Transferência atual quando o histórico é limpo.
 
 Não dá para desfazer a exclusão.
 
@@ -255,7 +255,7 @@ Não dá para desfazer a exclusão.
 **Exceções** (Ajustes ▸ Ignorar), para o que nunca deve ser gravado:
 
 - **Aplicativos:** as cópias feitas nos apps da lista são ignoradas. Ou ative **Ignorar todos os aplicativos exceto os listados**.
-- **Tipos de cópia:** alguns apps, entre eles os gerenciadores de senhas, marcam as cópias deles com tipos especiais. Alguns já vêm na lista; você pode adicionar os seus ou clicar em **Reiniciar**.
+- **Tipos de cópia:** alguns apps, entre eles os gerenciadores de senhas, marcam as cópias deles com tipos especiais. Alguns já vêm na lista; você pode adicionar os seus ou clicar em **Redefinir**.
 - **Expressões regulares:** textos que correspondem a um padrão não são gravados, por exemplo números de cartão.
 
 **Escolha o que guardar** em Ajustes ▸ Armazenamento ▸ **Salvar**: Arquivos, Imagens, Texto.
@@ -269,7 +269,7 @@ Clique no ícone do MultiRam na barra de menus para abrir o menu dele:
 - **Mostrar Histórico**: abre a janela do histórico;
 - **Ajustes…** (⌘,);
 - **Ajuda** (⌘?): abre Ajustes ▸ Ajuda;
-- **Sobre**, **Sair**.
+- **Sobre**, **Encerrar**.
 
 <img src="../../images/en/menu.jpg" alt="O menu do ícone do MultiRam na barra de menus" width="500">
 
@@ -297,7 +297,7 @@ Abra os Ajustes com **⌘,** na janela do histórico ou pelo ícone da barra de 
 
 - **Abrir:** abre o histórico; ⌥V por padrão.
 - **Alternativo:** um segundo atalho que funciona também em campos de senha; ⌃⌥V por padrão.
-- **Fixar:** ⌥P. **Excluir:** ⌥⌫.
+- **Fixar:** ⌥P. **Apagar:** ⌥⌫.
 
 Clique em um campo e pressione a nova combinação. Um atalho só com ⌥ mostra um aviso, porque não vai funcionar em campos de senha.
 
@@ -305,12 +305,12 @@ Clique em um campo e pressione a nova combinação. Um atalho só com ⌥ mostra
 
 <img src="../../images/en/settings.jpg" alt="Ajustes ▸ Janela do Histórico" width="800">
 
-- **Popup em:** Cursor, Ícone do menu, Centro da janela, Centro da tela ou Última posição (com **Redefinir posição**), e em qual tela.
+- **Pop-up em:** Cursor, Ícone do menu, Centro da janela, Centro da tela ou Última posição (com **Redefinir posição**), e em qual tela.
 - **Fixar em:** Topo ou Final.
 - **Altura da imagem:** a altura das miniaturas das imagens na lista.
 - **Destacar resultados:** Negrito, Cor, Itálico ou Sublinhado.
-- **Mostrar campo de busca:** Sempre ou só Durante a pesquisa. **Mostrar título antes do campo de pesquisa.**
-- **Mostrar ícones de aplicações:** o ícone do app de onde cada item foi copiado.
+- **Mostrar campo de busca:** Sempre ou só Durante a busca. **Mostrar título antes do campo de busca.**
+- **Mostrar ícones de aplicativos:** o ícone do app de onde cada item foi copiado.
 - **Mostrar símbolos especiais:** quebras de linha, tabulações e espaços no início e no fim aparecem como ⏎, ⇥ e ·.
 - **Destacar itens fixados:** o tom das linhas fixadas; o botão de seta volta à cor do logotipo.
 
@@ -318,7 +318,7 @@ Clique em um campo e pressione a nova combinação. Um atalho só com ⌥ mostra
 
 <img src="../../images/en/settings-menu-bar.jpg" alt="Ajustes ▸ Barra de Menus" width="800">
 
-- **Mostrar ícone de menu:** a aparência do ícone ou nenhum ícone. Com o ícone escondido, abra o histórico pelo atalho e os Ajustes com ⌘, dentro dele.
+- **Mostrar ícone do menu:** a aparência do ícone ou nenhum ícone. Com o ícone escondido, abra o histórico pelo atalho e os Ajustes com ⌘, dentro dele.
 - **Mostrar cópia recente ao lado do ícone do menu.**
 
 ### Armazenamento
@@ -330,7 +330,7 @@ Clique em um campo e pressione a nova combinação. Um atalho só com ⌥ mostra
 - **Ordenar por:** data da última cópia, data da primeira cópia ou número de cópias.
 - **Manter itens:** Para sempre ou de 1 dia a 1 ano; os itens não fixados mais antigos são apagados automaticamente.
 
-### Fixar
+### Itens fixados
 
 Uma tabela com os itens fixados: **Tecla** (a letra para ⌘ + letra), **Título** e **Conteúdo**. Clique duas vezes em uma célula para editá-la ([Itens fixados](#10-itens-fixados)).
 
@@ -345,7 +345,7 @@ Três abas: **Aplicativos**, **Tipos de cópia**, **Expressões regulares** ([de
 <img src="../../images/en/settings-privacy.jpg" alt="Ajustes ▸ Privacidade" width="800">
 
 - **Desativar:** pausa a gravação. Os comandos abaixo fazem o mesmo a partir de um script: `defaults write local.multiram.MultiRam ignoreEvents true` pausa, `false` retoma; `ignoreOnlyNextEvent true` ignora uma cópia.
-- **Limpar histórico ao sair** e **Limpar também a área de transferência do sistema.**
+- **Limpar histórico ao encerrar** e **Limpar também a Área de Transferência do sistema.**
 
 ### Ajuda
 
@@ -427,7 +427,7 @@ Não. A nota é só para você; o item é colado exatamente como foi copiado.
 Ajustes ▸ Geral ▸ Idioma e depois **Reiniciar agora**.
 
 **Como remover o MultiRam?**
-Encerre-o (ícone da barra de menus ▸ Sair) e mova o MultiRam de Aplicativos para o Lixo. Para remover também o histórico, apague a pasta `~/Library/Containers/local.multiram.MultiRam`.
+Encerre-o (ícone da barra de menus ▸ Encerrar) e mova o MultiRam de Aplicativos para o Lixo. Para remover também o histórico, apague a pasta `~/Library/Containers/local.multiram.MultiRam`.
 
 **Encontrei um bug ou tenho uma ideia.**
 Escreva para **[pixmap1981@gmail.com](mailto:pixmap1981@gmail.com?subject=MultiRam%20History)** ou abra uma [issue](https://github.com/Toys-D/MultiRam/issues).
