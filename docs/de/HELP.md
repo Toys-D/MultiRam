@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · **Deutsch** · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, Bilder und Dateien. Später öffnen Sie den Verlauf mit einem Kurzbefehl, finden, was Sie brauchen, und setzen es dort ein, wo Sie gerade arbeiten. Diese Anleitung beschreibt Version 1.9.8. ← [Zurück zur Hauptseite](../../README.de.md)
+MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, Bilder und Dateien. Später öffnen Sie den Verlauf mit einem Kurzbefehl, finden, was Sie brauchen, und setzen es dort ein, wo Sie gerade arbeiten. Diese Anleitung beschreibt Version 1.9.9. ← [Zurück zur Hauptseite](../../README.de.md)
 
 ## Inhalt
 

@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · **简体中文** · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History 会记住你在 Mac 上复制的内容：文本、链接、代码、图片和文件。之后只需按一个快捷键打开历史记录，找到需要的内容，再粘贴到你正在工作的地方。本指南适用于 1.9.8 版。← [返回主页](../../README.zh-Hans.md)
+MultiRam History 会记住你在 Mac 上复制的内容：文本、链接、代码、图片和文件。之后只需按一个快捷键打开历史记录，找到需要的内容，再粘贴到你正在工作的地方。本指南适用于 1.9.9 版。← [返回主页](../../README.zh-Hans.md)
 
 ## 目录
 

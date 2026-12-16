@@ -34,6 +34,8 @@ New here? The **[user guide](docs/en/HELP.md)** walks through everything step by
 
 ## New in 1.9.8
 
+1.9.9 changes nothing you can see: it is the first version that 1.9.8 installs from the app.
+
 - **Updates install from the app.** The new **Updates** section in Settings shows the installed version and when MultiRam last checked for a new one. When a new version is out, **Update** downloads it, checks it and puts it in place, and MultiRam restarts in the new version. History, notes, settings and the paste permission stay.
 - **Automatic installation.** With **Install updates automatically** on (it is by default), MultiRam installs a new version by itself after the daily check, but only while the history window is closed, so it never restarts while you are using it.
 - **Checked before it is installed.** MultiRam downloads the release archive and its SHA-256 checksum from GitHub and compares them. A small built-in helper then installs the new app only if it is signed with the same certificate, has the same identifier and a higher build number, and replaces only the MultiRam.app it belongs to.
@@ -201,6 +203,8 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 Впервые с MultiRam? В **[подробной справке](docs/ru/HELP.md)** всё описано по шагам и с картинками.
 
 ### Новое в 1.9.8
+
+В 1.9.9 видимых изменений нет: это первая версия, которую 1.9.8 ставит сама, из программы.
 
 - **Обновления ставятся из программы.** В настройках появился раздел **«Обновления»**: в нём видна установленная версия и когда MultiRam последний раз проверял, нет ли новой. Когда выходит новая версия, **«Обновить»** скачивает её, проверяет и ставит на место старой, и MultiRam перезапускается уже новой версией. История, заметки, настройки и разрешение на вставку сохраняются.
 - **Автоматическая установка.** Если включено **«Устанавливать обновления автоматически»** (так по умолчанию), MultiRam сам ставит новую версию после ежедневной проверки, но только пока окно истории закрыто, поэтому он никогда не перезапускается у вас на глазах.

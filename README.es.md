@@ -34,6 +34,8 @@ Pulsa **Opción + V** y el historial se abre justo junto al cursor. Escribe para
 
 ## Novedades de la 1.9.8
 
+La 1.9.9 no cambia nada visible: es la primera versión que la 1.9.8 instala desde la app.
+
 - **Las actualizaciones se instalan desde la app.** La nueva sección **Actualizaciones** de Ajustes muestra la versión instalada y cuándo comprobó MultiRam por última vez si hay una nueva. Cuando sale una versión nueva, **Actualizar** la descarga, la comprueba y la pone en su sitio, y MultiRam se reinicia ya con la nueva versión. El historial, las notas, los ajustes y el permiso para pegar se conservan.
 - **Instalación automática.** Con **Instalar actualizaciones automáticamente** activado (lo está por defecto), MultiRam instala él solo la nueva versión después de la comprobación diaria, pero solo mientras la ventana del historial está cerrada, así que nunca se reinicia mientras lo estás usando.
 - **Se comprueba antes de instalarse.** MultiRam descarga de GitHub el archivo de la versión y su suma de comprobación SHA-256, y las compara. Después, un pequeño asistente integrado instala la nueva app solo si está firmada con el mismo certificado, tiene el mismo identificador y un número de compilación mayor, y sustituye únicamente el MultiRam.app del que forma parte.

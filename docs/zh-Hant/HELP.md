@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · **繁體中文** · [Українська](../uk/HELP.md)
 
-MultiRam History 會記住你在 Mac 上拷貝的內容：文字、連結、程式碼、圖片和檔案。之後只要按一個快速鍵打開歷史記錄，找到需要的內容，就能貼到你正在工作的地方。本指南適用於 1.9.8 版。← [返回主頁面](../../README.zh-Hant.md)
+MultiRam History 會記住你在 Mac 上拷貝的內容：文字、連結、程式碼、圖片和檔案。之後只要按一個快速鍵打開歷史記錄，找到需要的內容，就能貼到你正在工作的地方。本指南適用於 1.9.9 版。← [返回主頁面](../../README.zh-Hant.md)
 
 ## 目錄
 

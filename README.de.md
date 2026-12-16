@@ -34,6 +34,8 @@ Neu hier? Die **[Anleitung](docs/de/HELP.md)** erklärt alles Schritt für Schri
 
 ## Neu in 1.9.8
 
+1.9.9 ändert nichts Sichtbares: Es ist die erste Version, die 1.9.8 aus der App heraus installiert.
+
 - **Updates direkt aus der App.** Der neue Bereich **Updates** in den Einstellungen zeigt die installierte Version und wann MultiRam zuletzt nach einer neuen gesucht hat. Ist eine neue Version erschienen, lädt **Aktualisieren** sie, prüft sie und setzt sie an die Stelle der alten; danach startet MultiRam in der neuen Version neu. Verlauf, Notizen, Einstellungen und die Berechtigung zum Einsetzen bleiben erhalten.
 - **Automatische Installation.** Ist **Updates automatisch installieren** eingeschaltet (das ist die Voreinstellung), installiert MultiRam eine neue Version nach der täglichen Prüfung selbst, aber nur, während das Verlaufsfenster geschlossen ist. So startet es nie neu, während Sie damit arbeiten.
 - **Vor der Installation geprüft.** MultiRam lädt das Archiv der Version und seine SHA-256-Prüfsumme von GitHub und gleicht beide ab. Ein kleines eingebautes Hilfsprogramm installiert die neue App dann nur, wenn sie mit demselben Zertifikat signiert ist, dieselbe Kennung und eine höhere Build-Nummer hat, und ersetzt nur die MultiRam.app, zu der es gehört.
