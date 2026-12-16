@@ -32,7 +32,14 @@ Appuyez sur **Option + V** et l’historique s’ouvre juste à côté du curseu
 
 Vous découvrez MultiRam ? Le **[guide d’utilisation](docs/fr/HELP.md)** explique tout pas à pas, avec des images.
 
-## Nouveautés de la version 1.9.7
+## Nouveautés de la version 1.9.8
+
+- **Les mises à jour s’installent depuis l’app.** La nouvelle section **Mises à jour** des réglages indique la version installée et quand MultiRam a cherché une nouvelle version pour la dernière fois. Quand une nouvelle version sort, **Mettre à jour** la télécharge, la vérifie et la met en place, puis MultiRam redémarre dans la nouvelle version. L’historique, les notes, les réglages et l’autorisation de coller sont conservés.
+- **Installation automatique.** Avec **Installer les mises à jour automatiquement** activé (c’est le cas par défaut), MultiRam installe seul une nouvelle version après la vérification quotidienne, mais seulement pendant que la fenêtre d’historique est fermée : il ne redémarre donc jamais pendant que vous l’utilisez.
+- **Vérifiée avant d’être installée.** MultiRam télécharge depuis GitHub l’archive de la version et sa somme de contrôle SHA-256, puis les compare. Un petit utilitaire intégré n’installe ensuite la nouvelle app que si elle est signée avec le même certificat, porte le même identifiant et un numéro de build plus élevé ; il ne remplace que le MultiRam.app auquel il appartient.
+- **La 1.9.8 est la dernière version à installer à la main.** Les versions 1.9.7 et antérieures ne savent pas se mettre à jour : téléchargez une dernière fois [MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg). À partir de la 1.9.8, les nouvelles versions arrivent par l’app.
+
+Dans la version 1.9.7 :
 
 - **Traductions relues.** Les huit traductions ont été relues d’après le texte anglais : coquilles, contresens et termes mélangés sont corrigés, et les noms suivent ceux de macOS dans chaque langue.
 
@@ -74,8 +81,8 @@ Toutes les versions et leurs changements : [Releases](https://github.com/Toys-D
 - **Fonctionne dans les champs de mot de passe.** macOS y bloque les raccourcis avec Option seule, alors Contrôle + Option + V ouvre l’historique. Une indication sous l’icône de la barre des menus nomme l’app qui a activé la saisie sécurisée.
 - **S’ouvre où vous voulez :** au pointeur, à l’icône de la barre des menus, au centre de la fenêtre ou de l’écran, ou là où vous l’avez laissé. La fenêtre ne sort jamais de l’écran.
 - **À votre façon.** Tri par dernière copie, première copie ou nombre de copies ; éléments épinglés en haut ou en bas ; la dernière copie à côté de l’icône de la barre des menus ; icônes des apps ; tabulations, retours à la ligne et espaces affichés par des symboles ; ouverture à la connexion.
-- **Mises à jour.** Une fois par jour, MultiRam demande à GitHub la dernière version publiée et vous propose sa page de téléchargement. Votre historique ne quitte jamais votre Mac.
-- **Aide dans l’app.** Réglages ▸ Aide explique, en huit thèmes courts, comment ouvrir l’historique, coller, chercher et voir les éléments, récupérer le texte d’une image, épingler, coller plusieurs éléments à la fois et mettre l’enregistrement en pause.
+- **Se met à jour tout seul.** Une fois par jour, MultiRam demande à GitHub la dernière version publiée. **Mettre à jour** dans Réglages ▸ Mises à jour l’installe et redémarre MultiRam, ou MultiRam s’en charge seul pendant que la fenêtre d’historique est fermée. Votre historique ne quitte jamais votre Mac.
+- **Aide dans l’app.** Réglages ▸ Aide explique, en neuf thèmes courts, comment ouvrir l’historique, coller, chercher et voir les éléments, récupérer le texte d’une image, épingler, coller plusieurs éléments à la fois, mettre l’enregistrement en pause et mettre à jour MultiRam.
 - **Dans votre langue :** anglais, espagnol, français, allemand, portugais, chinois (simplifié et traditionnel), russe et ukrainien.
 
 ## Langues disponibles
@@ -117,6 +124,12 @@ macOS retient ce choix. Les mises à jour sont signées de la même façon : el
 
 **Ou dans Terminal**, sur n’importe quelle version : `xattr -dr com.apple.quarantine "/Applications/MultiRam.app"` retire la marque « téléchargé depuis Internet », et MultiRam s’ouvre sans avertissement.
 
+### Mise à jour
+
+Ouvrez **Réglages ▸ Mises à jour** et cliquez sur **Mettre à jour**, ou laissez **Installer les mises à jour automatiquement** activé : MultiRam se met alors à jour tout seul pendant que la fenêtre d’historique est fermée. Si une mise à jour ne peut pas être installée, la section en indique la raison et propose **Ouvrir la page de la version** : téléchargez-y MultiRam.dmg et faites glisser MultiRam dans Applications, en remplaçant l’ancien.
+
+Les versions 1.9.7 et antérieures ne savent pas se mettre à jour elles-mêmes : installez une fois la 1.9.8 depuis le DMG, et les mises à jour arriveront ensuite par l’app.
+
 ## Utilisation
 
 Voici l’essentiel ; le **[guide d’utilisation](docs/fr/HELP.md)** détaille chaque étape avec des images, tous les réglages et les réponses aux questions fréquentes.
@@ -131,12 +144,12 @@ Voici l’essentiel ; le **[guide d’utilisation](docs/fr/HELP.md)** détaille
 - **Texte d’une image :** le bouton de texte à côté de l’épingle, sur la ligne de l’image. Une coche indique que le texte est dans le presse-papiers ; un sablier, que les modèles de reconnaissance sont encore en cours de chargement.
 - **Mettre l’enregistrement en pause :** ⌥-clic sur l’icône de la barre des menus ; ⌥⇧-clic ignore seulement la copie suivante.
 - **Aide :** l’icône de la barre des menus ▸ Aide (⌘?), ou Réglages ▸ Aide.
-- **Réglages :** ⌘, dans la fenêtre d’historique, ou l’icône de la barre des menus ▸ Réglages. Sections à gauche : Général, Raccourcis, Fenêtre d’historique, Barre des menus, Stockage, Épingles, Ignorer, Confidentialité, Aide et À propos.
+- **Réglages :** ⌘, dans la fenêtre d’historique, ou l’icône de la barre des menus ▸ Réglages. Sections à gauche : Général, Raccourcis, Fenêtre d’historique, Barre des menus, Stockage, Épingles, Ignorer, Confidentialité, Mises à jour, Aide et À propos.
 
 | | |
 |:---:|:---:|
 | <img src="images/en/settings.jpg" alt="Les réglages, avec une barre latérale et une recherche : la section Fenêtre d’historique"> | <img src="images/en/help.jpg" alt="La section Aide des réglages : de courts thèmes sur l’utilisation de MultiRam"> |
-| **Réglages :** une barre latérale avec recherche, changements immédiats | **Aide** dans l’app, en huit thèmes |
+| **Réglages :** une barre latérale avec recherche, changements immédiats | **Aide** dans l’app, en neuf thèmes |
 
 <img src="images/en/about.jpg" alt="La section À propos des réglages : développeur, contacts et soutien">
 

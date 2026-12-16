@@ -32,7 +32,14 @@ Pulsa **Opción + V** y el historial se abre justo junto al cursor. Escribe para
 
 ¿Es la primera vez? La **[guía del usuario](docs/es/HELP.md)** lo explica todo paso a paso, con imágenes.
 
-## Novedades de la 1.9.7
+## Novedades de la 1.9.8
+
+- **Las actualizaciones se instalan desde la app.** La nueva sección **Actualizaciones** de Ajustes muestra la versión instalada y cuándo comprobó MultiRam por última vez si hay una nueva. Cuando sale una versión nueva, **Actualizar** la descarga, la comprueba y la pone en su sitio, y MultiRam se reinicia ya con la nueva versión. El historial, las notas, los ajustes y el permiso para pegar se conservan.
+- **Instalación automática.** Con **Instalar actualizaciones automáticamente** activado (lo está por defecto), MultiRam instala él solo la nueva versión después de la comprobación diaria, pero solo mientras la ventana del historial está cerrada, así que nunca se reinicia mientras lo estás usando.
+- **Se comprueba antes de instalarse.** MultiRam descarga de GitHub el archivo de la versión y su suma de comprobación SHA-256, y las compara. Después, un pequeño asistente integrado instala la nueva app solo si está firmada con el mismo certificado, tiene el mismo identificador y un número de compilación mayor, y sustituye únicamente el MultiRam.app del que forma parte.
+- **La 1.9.8 es la última que se instala a mano.** Las versiones 1.9.7 y anteriores no pueden actualizarse solas, así que descarga [MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg) una vez más. A partir de la 1.9.8, las versiones nuevas llegan desde la app.
+
+En la 1.9.7:
 
 - **Traducciones revisadas.** Las ocho traducciones se revisaron frente al texto en inglés: se corrigieron erratas, significados erróneos y términos mezclados, y los nombres siguen los de macOS en cada idioma.
 
@@ -74,8 +81,8 @@ Todas las versiones y los cambios: [Releases](https://github.com/Toys-D/MultiRam
 - **Funciona en los campos de contraseña.** Allí macOS bloquea los atajos que solo usan Opción, así que el historial se abre con Control + Opción + V. Un aviso bajo el icono de la barra de menús indica qué app activó la entrada segura.
 - **Se abre donde quieras:** junto al cursor, junto al icono de la barra de menús, en el centro de la ventana o de la pantalla, o donde lo dejaste. La ventana siempre se queda dentro de la pantalla.
 - **A tu manera.** Orden por última copia, primera copia o número de copias; elementos anclados arriba o abajo; la última copia junto al icono de la barra de menús; iconos de las apps; tabulaciones, saltos de línea y espacios como símbolos; abrir al iniciar sesión.
-- **Actualizaciones.** Una vez al día, MultiRam consulta en GitHub cuál es la última versión y te ofrece su página de descarga. Tu historial nunca sale de tu Mac.
-- **Ayuda dentro de la app.** Ajustes ▸ Ayuda explica, en ocho temas breves, cómo abrir el historial, pegar, buscar y ver elementos, sacar el texto de una imagen, anclar elementos, pegar varios a la vez y pausar el registro.
+- **Se actualiza solo.** Una vez al día, MultiRam consulta en GitHub cuál es la última versión. **Actualizar** en Ajustes ▸ Actualizaciones la instala y reinicia MultiRam, o MultiRam lo hace él solo mientras la ventana del historial está cerrada. Tu historial nunca sale de tu Mac.
+- **Ayuda dentro de la app.** Ajustes ▸ Ayuda explica, en nueve temas breves, cómo abrir el historial, pegar, buscar y ver elementos, sacar el texto de una imagen, anclar elementos, pegar varios a la vez, pausar el registro y actualizar MultiRam.
 - **En tu idioma:** inglés, español, francés, alemán, portugués, chino (simplificado y tradicional), ruso y ucraniano.
 
 ## Idiomas disponibles
@@ -117,6 +124,12 @@ macOS recuerda la elección. Las actualizaciones se firman de la misma manera, a
 
 **O en Terminal**, en cualquier versión: `xattr -dr com.apple.quarantine "/Applications/MultiRam.app"` quita la marca de «descargado de internet» y MultiRam se abre sin el aviso.
 
+### Actualizar
+
+Abre **Ajustes ▸ Actualizaciones** y pulsa **Actualizar**, o deja activado **Instalar actualizaciones automáticamente** y MultiRam se actualizará solo mientras la ventana del historial está cerrada. Si una actualización no se puede instalar, la sección explica por qué y ofrece **Abrir la página de la versión**: descarga allí MultiRam.dmg y arrastra MultiRam a Aplicaciones, sustituyendo el antiguo.
+
+Las versiones 1.9.7 y anteriores no pueden actualizarse solas: instala la 1.9.8 desde el DMG una vez y, a partir de entonces, las actualizaciones llegarán desde la app.
+
 ## Cómo se usa
 
 Aquí va la versión corta; la **[guía del usuario](docs/es/HELP.md)** tiene cada paso con imágenes, todos los ajustes y respuestas a las preguntas frecuentes.
@@ -131,12 +144,12 @@ Aquí va la versión corta; la **[guía del usuario](docs/es/HELP.md)** tiene ca
 - **Texto de una imagen:** el botón de texto junto al de anclar, en la fila de la imagen. Una marca de verificación indica que el texto ya está en el portapapeles; un reloj de arena, que los modelos de reconocimiento aún se están cargando.
 - **Pausar el registro:** ⌥-clic en el icono de la barra de menús; ⌥⇧-clic omite solo la siguiente copia.
 - **Ayuda:** el icono de la barra de menús ▸ Ayuda (⌘?), o Ajustes ▸ Ayuda.
-- **Ajustes:** ⌘, en la ventana del historial, o el icono de la barra de menús ▸ Ajustes. Secciones a la izquierda: General, Atajos, Ventana del historial, Barra de menús, Almacenamiento, Anclas, Exclusiones, Privacidad, Ayuda y Acerca de.
+- **Ajustes:** ⌘, en la ventana del historial, o el icono de la barra de menús ▸ Ajustes. Secciones a la izquierda: General, Atajos, Ventana del historial, Barra de menús, Almacenamiento, Anclas, Exclusiones, Privacidad, Actualizaciones, Ayuda y Acerca de.
 
 | | |
 |:---:|:---:|
 | <img src="images/en/settings.jpg" alt="Ajustes con barra lateral y búsqueda: la sección Ventana del historial"> | <img src="images/en/help.jpg" alt="La sección Ayuda en Ajustes: temas breves sobre cómo usar MultiRam"> |
-| **Ajustes:** barra lateral con búsqueda, los cambios se aplican al instante | **Ayuda** dentro de la app, en ocho temas |
+| **Ajustes:** barra lateral con búsqueda, los cambios se aplican al instante | **Ayuda** dentro de la app, en nueve temas |
 
 <img src="images/en/about.jpg" alt="La sección Acerca de en Ajustes: desarrollador, contacto y apoyo">
 

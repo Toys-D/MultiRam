@@ -2,7 +2,7 @@
 
 **English** · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History remembers what you copy on your Mac: text, links, code, pictures and files. Later you open the history with one shortcut, find what you need and paste it where you are working. This guide covers version 1.9.7. ← [Back to the main page](../../README.md)
+MultiRam History remembers what you copy on your Mac: text, links, code, pictures and files. Later you open the history with one shortcut, find what you need and paste it where you are working. This guide covers version 1.9.8. ← [Back to the main page](../../README.md)
 
 ## Contents
 
@@ -53,7 +53,7 @@ MultiRam pastes by pressing ⌘V for you in the app you were working in. macOS a
 3. Turn on the switch next to **MultiRam**. If it is not in the list, press **+**, choose **MultiRam** in Applications and turn it on.
 4. MultiRam restarts by itself and starts pasting. If the card says **Restart needed**, press **Restart**.
 
-<img src="../../images/en/settings-general.jpg" alt="Settings ▸ General: Paste into apps, Launch at login, Language, updates, behavior and search mode" width="800">
+<img src="../../images/en/settings-general.jpg" alt="Settings ▸ General: Paste into apps, Launch at login, Language, behavior and search mode" width="800">
 
 **After an update the switch is on, but pasting still doesn't work?** Select MultiRam in the list, remove it with **−**, add it again with **+** and turn it on. This is rarely needed: updates are signed the same way and keep the permission.
 
@@ -286,7 +286,6 @@ Open Settings with **⌘,** in the history window, or the menu bar icon ▸ **Se
 - **Paste into apps:** whether MultiRam may paste, with a button to allow it ([details](#2-allow-multiram-to-paste)).
 - **Launch at login.**
 - **Language:** Same as macOS, or one of nine languages. The new language applies after a restart; press **Restart Now**.
-- **Check for updates automatically** and **Check now** ([Updates](#16-updates)).
 - **Behavior:** **Paste automatically** and **Paste without formatting**. The note below them shows which modifier key copies, pastes or pastes without formatting.
 - **Search:** Exact, Fuzzy, Regular expressions or Mixed ([Search](#5-search)).
 - **Notifications and sounds:** opens the macOS settings for MultiRam's notifications.
@@ -347,9 +346,19 @@ Three tabs: **Applications**, **Pasteboard types**, **Regular expressions** ([de
 - **Turn off:** pause recording. The commands below it do the same from a script: `defaults write local.multiram.MultiRam ignoreEvents true` pauses, `false` resumes; `ignoreOnlyNextEvent true` skips one copy.
 - **Clear history on quit** and **Clear the system clipboard too.**
 
+### Updates
+
+- The installed version and build, and **Last checked** with the time of the last check. **Check now** asks GitHub right away.
+- When a new version is out: **MultiRam … is available**, with **What’s New** (the release page) and **Update**. While it works, the section shows **Downloading… %**, **Checking the download…** and **Installing…**; then MultiRam restarts in the new version.
+- If it fails: **The update was not installed**, the reason, and **Open Release Page**. If the new version is in place but MultiRam could not restart: **Restart MultiRam**.
+- **Check for updates automatically:** once a day.
+- **Install updates automatically** (on by default): after the daily check MultiRam installs a new version by itself, only while the history window is closed.
+
+More in [Updates](#16-updates).
+
 ### Help
 
-Eight short topics on the main tasks; the menu bar icon ▸ Help (⌘?) opens this section.
+Nine short topics on the main tasks; the menu bar icon ▸ Help (⌘?) opens this section.
 
 <img src="../../images/en/help.jpg" alt="Settings ▸ Help" width="800">
 
@@ -361,11 +370,17 @@ The version, the developer, the license, links to the repository and the release
 
 ## 16. Updates
 
-Once a day MultiRam asks GitHub for the number of the latest release. If there is a newer version, a window offers **Download** (opens the release page), **Later** and **Skip This Version**. Only the version number is requested; your history never leaves your Mac.
+Once a day MultiRam asks GitHub for the number of the latest release. Only the version number is requested; your history never leaves your Mac. To check right now, open Settings ▸ Updates and press **Check now**. To stop the daily check, turn off **Check for updates automatically**.
 
-To check right now: Settings ▸ General ▸ **Check now**. To stop the daily check, turn off **Check for updates automatically**.
+**Install an update.** Open Settings ▸ Updates and press **Update**. When the daily check finds a new version, a window also offers **Update**, **Later** and **Skip This Version**; **Update** opens Settings ▸ Updates, where you see the progress. MultiRam downloads the new version, checks it, puts it in place of the old one and restarts. History, notes, settings and the paste permission are kept.
 
-To install an update, download the new DMG and drag MultiRam into Applications, replacing the old one. The history, settings and the paste permission are kept.
+**Automatically.** With **Install updates automatically** on (it is by default), MultiRam does all this by itself after the daily check. It waits until the history window is closed, so it never restarts while you are using it. A failure that would only happen again (MultiRam can't write to its folder, the new version has a different signature, the build is the same) is remembered for that version, so MultiRam doesn't download it again every day.
+
+**How MultiRam checks an update.** It downloads `MultiRam-<version>.app.zip` and `SHA256SUMS.txt` from the GitHub release and compares the SHA-256 checksum. Then a small helper built into MultiRam, `MultiRamUpdater`, installs the new app only if it is signed with the same certificate, has the same identifier and a higher build number. It replaces only the MultiRam.app it is part of.
+
+**By hand.** If an update can't be installed, Settings ▸ Updates says why and offers **Open Release Page**. Download MultiRam.dmg there, open it and drag MultiRam into Applications, replacing the old one.
+
+**From 1.9.7 or older.** These versions can't update themselves: install 1.9.8 from the DMG once. From then on, updates come from the app.
 
 ## 17. Keyboard shortcuts
 

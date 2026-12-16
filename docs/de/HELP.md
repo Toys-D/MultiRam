@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · **Deutsch** · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, Bilder und Dateien. Später öffnen Sie den Verlauf mit einem Kurzbefehl, finden, was Sie brauchen, und setzen es dort ein, wo Sie gerade arbeiten. Diese Anleitung beschreibt Version 1.9.7. ← [Zurück zur Hauptseite](../../README.de.md)
+MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, Bilder und Dateien. Später öffnen Sie den Verlauf mit einem Kurzbefehl, finden, was Sie brauchen, und setzen es dort ein, wo Sie gerade arbeiten. Diese Anleitung beschreibt Version 1.9.8. ← [Zurück zur Hauptseite](../../README.de.md)
 
 ## Inhalt
 
@@ -53,7 +53,7 @@ MultiRam setzt ein, indem es für Sie ⌘V in der App drückt, in der Sie gearbe
 3. Schalten Sie den Schalter neben **MultiRam** ein. Steht MultiRam nicht in der Liste, klicken Sie auf **+**, wählen Sie **MultiRam** im Ordner „Programme“ aus und schalten Sie es ein.
 4. MultiRam startet von selbst neu und beginnt einzusetzen. Zeigt die Karte **Neustart nötig**, klicken Sie auf **Neu starten**.
 
-<img src="../../images/en/settings-general.jpg" alt="Einstellungen ▸ Allgemein: In Apps einsetzen, Beim Anmelden starten, Sprache, Updates, Verhalten und Suchmodus" width="800">
+<img src="../../images/en/settings-general.jpg" alt="Einstellungen ▸ Allgemein: In Apps einsetzen, Beim Anmelden starten, Sprache, Verhalten und Suchmodus" width="800">
 
 **Nach einem Update ist der Schalter an, aber das Einsetzen funktioniert nicht?** Wählen Sie MultiRam in der Liste aus, entfernen Sie es mit **−**, fügen Sie es mit **+** wieder hinzu und schalten Sie es ein. Das ist selten nötig: Updates sind auf dieselbe Weise signiert und behalten die Berechtigung.
 
@@ -286,7 +286,6 @@ Klicken Sie auf das MultiRam-Symbol in der Menüleiste, um sein Menü zu öffnen
 - **In Apps einsetzen:** ob MultiRam einsetzen darf, mit einer Taste, um es zu erlauben ([Details](#2-multiram-das-einsetzen-erlauben)).
 - **Beim Anmelden starten.**
 - **Sprache:** Wie macOS oder eine von neun Sprachen. Die neue Sprache gilt nach einem Neustart; klicken Sie auf **Jetzt neu starten**.
-- **Automatisch nach Updates suchen** und **Jetzt prüfen** ([Updates](#16-updates)).
 - **Verhalten:** **Automatisch einsetzen** und **Ohne Formatierung einsetzen**. Der Hinweis darunter zeigt, welche Sondertaste kopiert, einsetzt oder ohne Formatierung einsetzt.
 - **Suche:** Exakt, Unscharf, Reguläre Ausdrücke oder Gemischt ([Suchen](#5-suchen)).
 - **Mitteilungen und Töne:** öffnet die macOS-Einstellungen für die Mitteilungen von MultiRam.
@@ -347,9 +346,19 @@ Drei Tabs: **Anwendungen**, **Pasteboard-Typen**, **Reguläre Ausdrücke** ([Det
 - **Deaktivieren:** pausiert die Aufzeichnung. Die Befehle darunter tun dasselbe aus einem Skript: `defaults write local.multiram.MultiRam ignoreEvents true` pausiert, `false` setzt fort; `ignoreOnlyNextEvent true` überspringt eine Kopie.
 - **Verlauf beim Beenden leeren** und **Auch die Systemzwischenablage leeren.**
 
+### Updates
+
+- Die installierte Version mit Build-Nummer und **Zuletzt geprüft** mit dem Zeitpunkt der letzten Prüfung. **Jetzt prüfen** fragt sofort bei GitHub nach.
+- Ist eine neue Version erschienen: **MultiRam … ist verfügbar**, dazu **Neuerungen** (die Versionsseite) und **Aktualisieren**. Während der Arbeit zeigt der Bereich **Wird geladen … %**, **Download wird geprüft …** und **Wird installiert …**; danach startet MultiRam in der neuen Version neu.
+- Schlägt es fehl: **Das Update wurde nicht installiert**, der Grund und **Versionsseite öffnen**. Ist die neue Version installiert, aber MultiRam konnte nicht neu starten: **MultiRam neu starten**.
+- **Automatisch nach Updates suchen:** einmal am Tag.
+- **Updates automatisch installieren** (standardmäßig an): Nach der täglichen Prüfung installiert MultiRam eine neue Version selbst, aber nur, während das Verlaufsfenster geschlossen ist.
+
+Mehr unter [Updates](#16-updates).
+
 ### Hilfe
 
-Acht kurze Themen zu den wichtigsten Aufgaben; das Symbol in der Menüleiste ▸ Hilfe (⌘?) öffnet diesen Bereich.
+Neun kurze Themen zu den wichtigsten Aufgaben; das Symbol in der Menüleiste ▸ Hilfe (⌘?) öffnet diesen Bereich.
 
 <img src="../../images/en/help.jpg" alt="Einstellungen ▸ Hilfe" width="800">
 
@@ -361,11 +370,17 @@ Version, Entwickler, Lizenz, Links zum Repository und zu den Versionen, Kontakt 
 
 ## 16. Updates
 
-Einmal am Tag fragt MultiRam bei GitHub nach der Nummer der neuesten Version. Gibt es eine neuere, bietet ein Fenster **Laden** (öffnet die Versionsseite), **Später** und **Diese Version überspringen** an. Abgefragt wird nur die Versionsnummer; Ihr Verlauf verlässt Ihren Mac nie.
+Einmal am Tag fragt MultiRam bei GitHub nach der Nummer der neuesten Version. Abgefragt wird nur die Versionsnummer; Ihr Verlauf verlässt Ihren Mac nie. Um sofort zu prüfen, öffnen Sie Einstellungen ▸ Updates und klicken Sie auf **Jetzt prüfen**. Um die tägliche Prüfung abzustellen, schalten Sie **Automatisch nach Updates suchen** aus.
 
-Um sofort zu prüfen: Einstellungen ▸ Allgemein ▸ **Jetzt prüfen**. Um die tägliche Prüfung abzustellen, schalten Sie **Automatisch nach Updates suchen** aus.
+**Ein Update installieren.** Öffnen Sie Einstellungen ▸ Updates und klicken Sie auf **Aktualisieren**. Findet die tägliche Prüfung eine neue Version, bietet zusätzlich ein Fenster **Aktualisieren**, **Später** und **Diese Version überspringen** an; **Aktualisieren** öffnet Einstellungen ▸ Updates, wo Sie den Fortschritt sehen. MultiRam lädt die neue Version, prüft sie, setzt sie an die Stelle der alten und startet neu. Verlauf, Notizen, Einstellungen und die Berechtigung zum Einsetzen bleiben erhalten.
 
-Um ein Update zu installieren, laden Sie das neue DMG herunter und ziehen Sie MultiRam in den Ordner „Programme“, wobei Sie die alte Version ersetzen. Verlauf, Einstellungen und die Berechtigung zum Einsetzen bleiben erhalten.
+**Automatisch.** Ist **Updates automatisch installieren** eingeschaltet (das ist die Voreinstellung), erledigt MultiRam das alles nach der täglichen Prüfung selbst. Es wartet, bis das Verlaufsfenster geschlossen ist, und startet daher nie neu, während Sie damit arbeiten. Ein Fehler, der sich nur wiederholen würde (MultiRam kann nicht in seinen Ordner schreiben, die neue Version hat eine andere Signatur, der Build ist derselbe), wird für diese Version gemerkt, damit MultiRam sie nicht jeden Tag erneut lädt.
+
+**Wie MultiRam ein Update prüft.** Es lädt `MultiRam-<version>.app.zip` und `SHA256SUMS.txt` aus der Version auf GitHub und vergleicht die SHA-256-Prüfsumme. Dann installiert ein kleines, in MultiRam eingebautes Hilfsprogramm, `MultiRamUpdater`, die neue App nur, wenn sie mit demselben Zertifikat signiert ist, dieselbe Kennung und eine höhere Build-Nummer hat. Es ersetzt nur die MultiRam.app, zu der es gehört.
+
+**Von Hand.** Lässt sich ein Update nicht installieren, nennt Einstellungen ▸ Updates den Grund und bietet **Versionsseite öffnen** an. Laden Sie dort MultiRam.dmg herunter, öffnen Sie es und ziehen Sie MultiRam in den Ordner „Programme“, wobei Sie die alte Version ersetzen.
+
+**Von 1.9.7 oder älter.** Diese Versionen können sich nicht selbst aktualisieren: Installieren Sie 1.9.8 einmal aus dem DMG. Danach kommen Updates aus der App.
 
 ## 17. Tastaturkurzbefehle
 

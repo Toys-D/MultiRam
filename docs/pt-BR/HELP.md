@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · **Português** · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-O MultiRam History lembra do que você copia no Mac: textos, links, código, imagens e arquivos. Depois, você abre o histórico com um atalho, encontra o que precisa e cola onde está trabalhando. Este guia trata da versão 1.9.7. ← [Voltar à página principal](../../README.pt-BR.md)
+O MultiRam History lembra do que você copia no Mac: textos, links, código, imagens e arquivos. Depois, você abre o histórico com um atalho, encontra o que precisa e cola onde está trabalhando. Este guia trata da versão 1.9.8. ← [Voltar à página principal](../../README.pt-BR.md)
 
 ## Sumário
 
@@ -53,7 +53,7 @@ O MultiRam cola pressionando ⌘V por você no app em que você estava trabalhan
 3. Ative a chave ao lado do **MultiRam**. Se ele não estiver na lista, clique em **+**, escolha o **MultiRam** em Aplicativos e ative-o.
 4. O MultiRam reinicia sozinho e começa a colar. Se o cartão mostrar **Reinício necessário**, clique em **Reiniciar**.
 
-<img src="../../images/en/settings-general.jpg" alt="Ajustes ▸ Geral: Colar nos aplicativos, Iniciar no login, Idioma, atualizações, comportamento e modo de busca" width="800">
+<img src="../../images/en/settings-general.jpg" alt="Ajustes ▸ Geral: Colar nos aplicativos, Iniciar no login, Idioma, comportamento e modo de busca" width="800">
 
 **Depois de uma atualização a chave está ativada, mas o app não cola?** Selecione o MultiRam na lista, remova-o com **−**, adicione-o de novo com **+** e ative-o. Isso raramente é necessário: as atualizações são assinadas da mesma forma e mantêm a permissão.
 
@@ -286,7 +286,6 @@ Abra os Ajustes com **⌘,** na janela do histórico ou pelo ícone da barra de 
 - **Colar nos aplicativos:** se o MultiRam pode colar, com um botão para permitir ([detalhes](#2-permita-que-o-multiram-cole)).
 - **Iniciar no login.**
 - **Idioma:** Igual ao macOS ou um dos nove idiomas. O novo idioma vale depois de reiniciar o app; clique em **Reiniciar agora**.
-- **Verificar atualizações automaticamente** e **Verificar agora** ([Atualizações](#16-atualizações)).
 - **Comportamento:** **Colar automaticamente** e **Colar sem formatação**. A nota abaixo deles mostra qual tecla modificadora copia, cola ou cola sem formatação.
 - **Busca:** Exata, Aproximada, Expressões regulares ou Mista ([Busca](#5-busca)).
 - **Notificações e sons:** abre os ajustes do macOS para as notificações do MultiRam.
@@ -347,9 +346,19 @@ Três abas: **Aplicativos**, **Tipos de cópia**, **Expressões regulares** ([de
 - **Desativar:** pausa a gravação. Os comandos abaixo fazem o mesmo a partir de um script: `defaults write local.multiram.MultiRam ignoreEvents true` pausa, `false` retoma; `ignoreOnlyNextEvent true` ignora uma cópia.
 - **Limpar histórico ao encerrar** e **Limpar também a Área de Transferência do sistema.**
 
+### Atualizações
+
+- A versão e o build instalados e **Última verificação** com a hora da última verificação. **Verificar agora** consulta o GitHub na hora.
+- Quando sai uma nova versão: **MultiRam … disponível**, com **Novidades** (a página da versão) e **Atualizar**. Durante o processo, a seção mostra **Baixando… %**, **Verificando o download…** e **Instalando…**; depois, o MultiRam reinicia na nova versão.
+- Se algo falhar: **A atualização não foi instalada**, o motivo e **Abrir a página da versão**. Se a nova versão já estiver no lugar, mas o MultiRam não tiver conseguido reiniciar: **Reiniciar o MultiRam**.
+- **Verificar atualizações automaticamente:** uma vez por dia.
+- **Instalar atualizações automaticamente** (ativado por padrão): depois da verificação diária, o MultiRam instala a nova versão sozinho, só enquanto a janela do histórico está fechada.
+
+Mais em [Atualizações](#16-atualizações).
+
 ### Ajuda
 
-Oito temas curtos sobre as tarefas principais; o ícone da barra de menus ▸ Ajuda (⌘?) abre esta seção.
+Nove temas curtos sobre as tarefas principais; o ícone da barra de menus ▸ Ajuda (⌘?) abre esta seção.
 
 <img src="../../images/en/help.jpg" alt="Ajustes ▸ Ajuda" width="800">
 
@@ -361,11 +370,17 @@ A versão, o desenvolvedor, a licença, links para o repositório e para as vers
 
 ## 16. Atualizações
 
-Uma vez por dia, o MultiRam consulta o GitHub para saber o número da versão mais recente. Se houver uma versão mais nova, uma janela oferece **Baixar** (abre a página da versão), **Mais Tarde** e **Ignorar Esta Versão**. Só o número da versão é consultado; seu histórico nunca sai do seu Mac.
+Uma vez por dia, o MultiRam consulta o GitHub para saber o número da versão mais recente. Só o número da versão é consultado; seu histórico nunca sai do seu Mac. Para verificar agora mesmo, abra Ajustes ▸ Atualizações e clique em **Verificar agora**. Para parar a verificação diária, desative **Verificar atualizações automaticamente**.
 
-Para verificar agora mesmo: Ajustes ▸ Geral ▸ **Verificar agora**. Para parar a verificação diária, desative **Verificar atualizações automaticamente**.
+**Instalar uma atualização.** Abra Ajustes ▸ Atualizações e clique em **Atualizar**. Quando a verificação diária encontra uma nova versão, uma janela também oferece **Atualizar**, **Mais Tarde** e **Ignorar Esta Versão**; **Atualizar** abre Ajustes ▸ Atualizações, onde você acompanha o progresso. O MultiRam baixa a nova versão, verifica-a, coloca-a no lugar da antiga e reinicia. O histórico, as notas, os ajustes e a permissão para colar são mantidos.
 
-Para instalar uma atualização, baixe o novo DMG e arraste o MultiRam para Aplicativos, substituindo o antigo. O histórico, os ajustes e a permissão para colar são mantidos.
+**Automaticamente.** Com **Instalar atualizações automaticamente** ativado (vem ativado por padrão), o MultiRam faz tudo isso sozinho depois da verificação diária. Ele espera até a janela do histórico ser fechada, então nunca reinicia enquanto você o está usando. Uma falha que só se repetiria (o MultiRam não consegue gravar na própria pasta, a nova versão tem outra assinatura, o build é o mesmo) fica registrada para aquela versão, e o MultiRam não a baixa de novo todo dia.
+
+**Como o MultiRam verifica uma atualização.** Ele baixa `MultiRam-<versão>.app.zip` e `SHA256SUMS.txt` da versão no GitHub e compara a soma de verificação SHA-256. Depois, um pequeno auxiliar embutido no MultiRam, o `MultiRamUpdater`, só instala o novo app se ele estiver assinado com o mesmo certificado, tiver o mesmo identificador e um número de build maior. Ele substitui apenas o MultiRam.app do qual faz parte.
+
+**À mão.** Se não for possível instalar uma atualização, Ajustes ▸ Atualizações explica o motivo e oferece **Abrir a página da versão**. Baixe o MultiRam.dmg lá, abra-o e arraste o MultiRam para Aplicativos, substituindo o antigo.
+
+**Vindo da 1.9.7 ou de uma versão anterior.** Essas versões não conseguem se atualizar sozinhas: instale a 1.9.8 pelo DMG uma vez. Daí em diante, as atualizações chegam pelo próprio app.
 
 ## 17. Atalhos de teclado
 

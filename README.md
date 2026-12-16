@@ -32,7 +32,14 @@ Press **Option + V** and the history opens right at the cursor. Type to search, 
 
 New here? The **[user guide](docs/en/HELP.md)** walks through everything step by step, with pictures.
 
-## New in 1.9.7
+## New in 1.9.8
+
+- **Updates install from the app.** The new **Updates** section in Settings shows the installed version and when MultiRam last checked for a new one. When a new version is out, **Update** downloads it, checks it and puts it in place, and MultiRam restarts in the new version. History, notes, settings and the paste permission stay.
+- **Automatic installation.** With **Install updates automatically** on (it is by default), MultiRam installs a new version by itself after the daily check, but only while the history window is closed, so it never restarts while you are using it.
+- **Checked before it is installed.** MultiRam downloads the release archive and its SHA-256 checksum from GitHub and compares them. A small built-in helper then installs the new app only if it is signed with the same certificate, has the same identifier and a higher build number, and replaces only the MultiRam.app it belongs to.
+- **1.9.8 is the last version to install by hand.** Versions 1.9.7 and older can't update themselves, so download [MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg) once more. From 1.9.8 on, new versions come from the app.
+
+In 1.9.7:
 
 - **Proofread translations.** All eight translations were checked against the English text: typos, wrong meanings and mixed terms are fixed, and the names follow macOS in each language.
 
@@ -74,8 +81,8 @@ All versions and changes: [Releases](https://github.com/Toys-D/MultiRam/releases
 - **Works in password fields.** There macOS blocks shortcuts with only Option, so Control + Option + V opens the history instead. A hint under the menu bar icon names the app that turned on secure input.
 - **Opens where you want:** at the cursor, at the menu bar icon, in the center of the window or the screen, or where you left it. The window always stays on the screen.
 - **Set it up your way.** Sort by last copy, first copy or number of copies; pinned items on top or at the bottom; the latest copy next to the menu bar icon; app icons; tabs, line breaks and spaces shown as symbols; launch at login.
-- **Updates.** Once a day MultiRam asks GitHub for the latest release and offers its download page. Your history never leaves your Mac.
-- **Help inside the app.** Settings ▸ Help explains, in eight short topics, how to open the history, paste, find and look at items, take text from an image, use pins, paste several items at once and pause recording.
+- **Updates itself.** Once a day MultiRam asks GitHub for the latest release. **Update** in Settings ▸ Updates installs it and restarts MultiRam, or MultiRam does it by itself while the history window is closed. Your history never leaves your Mac.
+- **Help inside the app.** Settings ▸ Help explains, in nine short topics, how to open the history, paste, find and look at items, take text from an image, use pins, paste several items at once, pause recording and update MultiRam.
 - **In your language:** English, Spanish, French, German, Portuguese, Chinese (Simplified and Traditional), Russian and Ukrainian.
 
 ## Supported languages
@@ -117,6 +124,12 @@ macOS remembers the choice. Updates are signed the same way, so they keep both t
 
 **Or in Terminal**, on any version: `xattr -dr com.apple.quarantine "/Applications/MultiRam.app"` removes the "downloaded from the internet" mark, and MultiRam opens without the warning.
 
+### Update
+
+Open **Settings ▸ Updates** and press **Update**, or leave **Install updates automatically** on and MultiRam updates itself while the history window is closed. If an update can't be installed, the section says why and offers **Open Release Page**: download MultiRam.dmg there and drag MultiRam into Applications, replacing the old one.
+
+Versions 1.9.7 and older can't update themselves: install 1.9.8 from the DMG once, and from then on updates come from the app.
+
 ## How to use
 
 The short version is below; the **[user guide](docs/en/HELP.md)** has every step with pictures, all the settings and answers to common questions.
@@ -131,12 +144,12 @@ The short version is below; the **[user guide](docs/en/HELP.md)** has every step
 - **Text from an image:** the text button next to the pin in a picture's row. A checkmark means the text is on the clipboard; an hourglass means the recognition models are still loading.
 - **Pause recording:** ⌥-click the menu bar icon; ⌥⇧-click skips only the next copy.
 - **Help:** the menu bar icon ▸ Help (⌘?), or Settings ▸ Help.
-- **Settings:** ⌘, in the history window or the menu bar icon ▸ Settings. Sections on the left: General, Shortcuts, History Window, Menu Bar, Storage, Pins, Ignore, Privacy, Help and About.
+- **Settings:** ⌘, in the history window or the menu bar icon ▸ Settings. Sections on the left: General, Shortcuts, History Window, Menu Bar, Storage, Pins, Ignore, Privacy, Updates, Help and About.
 
 | | |
 |:---:|:---:|
 | <img src="images/en/settings.jpg" alt="Settings with a sidebar and search: the History Window section"> | <img src="images/en/help.jpg" alt="The Help section in Settings: short topics on how to use MultiRam"> |
-| **Settings:** a sidebar with search, changes apply at once | **Help** inside the app, in eight topics |
+| **Settings:** a sidebar with search, changes apply at once | **Help** inside the app, in nine topics |
 
 <img src="images/en/about.jpg" alt="The About section in Settings: developer, contacts and support">
 
@@ -187,7 +200,14 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 
 Впервые с MultiRam? В **[подробной справке](docs/ru/HELP.md)** всё описано по шагам и с картинками.
 
-### Новое в 1.9.7
+### Новое в 1.9.8
+
+- **Обновления ставятся из программы.** В настройках появился раздел **«Обновления»**: в нём видна установленная версия и когда MultiRam последний раз проверял, нет ли новой. Когда выходит новая версия, **«Обновить»** скачивает её, проверяет и ставит на место старой, и MultiRam перезапускается уже новой версией. История, заметки, настройки и разрешение на вставку сохраняются.
+- **Автоматическая установка.** Если включено **«Устанавливать обновления автоматически»** (так по умолчанию), MultiRam сам ставит новую версию после ежедневной проверки, но только пока окно истории закрыто, поэтому он никогда не перезапускается у вас на глазах.
+- **Проверка перед установкой.** MultiRam скачивает с GitHub архив выпуска и его контрольную сумму SHA-256 и сверяет их. Затем маленький встроенный помощник ставит новую программу, только если она подписана тем же сертификатом, у неё тот же идентификатор и номер сборки больше, и заменяет только ту MultiRam.app, частью которой является.
+- **1.9.8 ставится вручную в последний раз.** Версии 1.9.7 и старше сами обновляться не умеют, поэтому скачайте [MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg) ещё раз. Начиная с 1.9.8 новые версии ставятся из программы.
+
+В версии 1.9.7:
 
 - **Вычитаны переводы.** Все восемь переводов сверены с английским текстом: исправлены опечатки, неверный смысл и разнобой в терминах, названия совпадают с macOS на каждом языке.
 
@@ -229,8 +249,8 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 - **Работает в полях паролей.** Там macOS блокирует сочетания только с Option, поэтому историю открывает Control + Option + V. Подсказка под значком в строке меню называет программу, включившую защищённый ввод.
 - **Открывается, где удобно:** у курсора, у значка в строке меню, в центре окна или экрана или там, где вы её оставили. Окно всегда остаётся в пределах экрана.
 - **Настраивается под вас.** Сортировка по последнему или первому копированию или по числу копирований; закреплённые сверху или снизу; последняя запись рядом со значком в строке меню; значки программ; табуляции, переносы строк и пробелы символами; запуск при входе в систему.
-- **Обновления.** Раз в сутки MultiRam спрашивает у GitHub номер последнего выпуска и предлагает страницу загрузки. История никогда не покидает Mac.
-- **Справка внутри программы.** «Настройки ▸ Справка» в восьми коротких темах объясняет, как открыть историю, вставлять, искать и просматривать записи, брать текст с картинки, закреплять записи, вставлять несколько записей сразу и ставить запись на паузу.
+- **Обновляется сам.** Раз в сутки MultiRam спрашивает у GitHub номер последнего выпуска. **«Обновить»** в «Настройки ▸ Обновления» ставит новую версию и перезапускает MultiRam, или он делает это сам, пока окно истории закрыто. История никогда не покидает Mac.
+- **Справка внутри программы.** «Настройки ▸ Справка» в девяти коротких темах объясняет, как открыть историю, вставлять, искать и просматривать записи, брать текст с картинки, закреплять записи, вставлять несколько записей сразу, ставить запись на паузу и обновлять MultiRam.
 - **На вашем языке:** английский, испанский, французский, немецкий, португальский, китайский (упрощённый и традиционный), русский и украинский.
 
 ### Поддерживаемые языки
@@ -272,6 +292,12 @@ macOS запомнит выбор. Обновления подписаны та�
 
 **Или в Терминале**, на любой версии: `xattr -dr com.apple.quarantine "/Applications/MultiRam.app"` — команда убирает пометку «загружено из интернета», и MultiRam открывается без предупреждения.
 
+#### Обновление
+
+Откройте **«Настройки ▸ Обновления»** и нажмите **«Обновить»** — или оставьте включённым **«Устанавливать обновления автоматически»**, и MultiRam обновится сам, пока окно истории закрыто. Если обновление не удалось установить, раздел скажет почему и предложит **«Открыть страницу релиза»**: скачайте там MultiRam.dmg и перетащите MultiRam в «Программы» с заменой.
+
+Версии 1.9.7 и старше сами обновляться не умеют: один раз поставьте 1.9.8 из DMG, а дальше обновления будут приходить из программы.
+
 ### Как пользоваться
 
 Ниже — коротко; в **[подробной справке](docs/ru/HELP.md)** каждый шаг с картинками, все настройки и ответы на частые вопросы.
@@ -286,12 +312,12 @@ macOS запомнит выбор. Обновления подписаны та�
 - **Текст с картинки:** кнопка рядом с булавкой у картинки. Галочка значит, что текст уже в буфере обмена; песочные часы — что модели распознавания ещё загружаются.
 - **Пауза записи:** ⌥-щелчок по значку в строке меню; ⌥⇧-щелчок пропускает только следующее копирование.
 - **Справка:** значок в строке меню ▸ «Справка» (⌘?) или «Настройки ▸ Справка».
-- **Настройки:** ⌘, в окне истории или значок в строке меню ▸ «Настройки…». Разделы слева: «Основные», «Клавиши», «Окно истории», «Строка меню», «Хранение», «Прикреплённые», «Исключения», «Конфиденциальность», «Справка» и «О программе».
+- **Настройки:** ⌘, в окне истории или значок в строке меню ▸ «Настройки…». Разделы слева: «Основные», «Клавиши», «Окно истории», «Строка меню», «Хранение», «Прикреплённые», «Исключения», «Конфиденциальность», «Обновления», «Справка» и «О программе».
 
 | | |
 |:---:|:---:|
 | <img src="images/ru/settings.jpg" alt="Настройки с боковой панелью и поиском: раздел «Окно истории»"> | <img src="images/ru/help.jpg" alt="Раздел «Справка» в настройках: короткие темы о том, как пользоваться MultiRam"> |
-| **Настройки:** боковая панель с поиском, изменения действуют сразу | **Справка** внутри программы, восемь тем |
+| **Настройки:** боковая панель с поиском, изменения действуют сразу | **Справка** внутри программы, девять тем |
 
 <img src="images/ru/about.jpg" alt="Раздел «О программе» в настройках: разработчик, контакты и поддержка">
 

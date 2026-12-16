@@ -32,7 +32,14 @@ Pressione **Option + V** e o histórico abre bem ao lado do cursor. Digite para 
 
 Primeira vez por aqui? O **[guia do usuário](docs/pt-BR/HELP.md)** explica tudo passo a passo, com imagens.
 
-## Novidades da versão 1.9.7
+## Novidades da versão 1.9.8
+
+- **As atualizações são instaladas pelo próprio app.** A nova seção **Atualizações** dos Ajustes mostra a versão instalada e quando o MultiRam verificou pela última vez se havia uma nova. Quando sai uma nova versão, **Atualizar** baixa a versão, verifica-a e a coloca no lugar da antiga, e o MultiRam reinicia já na versão nova. O histórico, as notas, os ajustes e a permissão para colar são mantidos.
+- **Instalação automática.** Com **Instalar atualizações automaticamente** ativado (vem ativado por padrão), o MultiRam instala a nova versão sozinho depois da verificação diária, mas só enquanto a janela do histórico está fechada, então ele nunca reinicia enquanto você o está usando.
+- **Verificada antes de ser instalada.** O MultiRam baixa do GitHub o arquivo da versão e a soma de verificação SHA-256 dele e compara os dois. Depois, um pequeno auxiliar embutido só instala o novo app se ele estiver assinado com o mesmo certificado, tiver o mesmo identificador e um número de build maior, e substitui apenas o MultiRam.app do qual faz parte.
+- **A 1.9.8 é a última versão a ser instalada à mão.** As versões 1.9.7 e anteriores não conseguem se atualizar sozinhas, então baixe o [MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg) mais uma vez. A partir da 1.9.8, as novas versões chegam pelo próprio app.
+
+Na versão 1.9.7:
 
 - **Traduções revisadas.** As oito traduções foram revisadas com base no texto em inglês: erros de digitação, sentidos errados e termos misturados foram corrigidos, e os nomes seguem os do macOS em cada idioma.
 
@@ -74,8 +81,8 @@ Todas as versões e mudanças: [Releases](https://github.com/Toys-D/MultiRam/rel
 - **Funciona em campos de senha.** Neles o macOS bloqueia atalhos só com Option, então o histórico abre com Control + Option + V. Um aviso abaixo do ícone da barra de menus diz qual app ativou a entrada segura.
 - **Abre onde você quiser:** junto ao cursor, junto ao ícone da barra de menus, no centro da janela ou da tela, ou onde você o deixou. A janela nunca sai da tela.
 - **Do seu jeito.** Ordem por última cópia, primeira cópia ou número de cópias; itens fixados no topo ou embaixo; a última cópia ao lado do ícone da barra de menus; ícones dos apps; tabulações, quebras de linha e espaços como símbolos; abrir ao iniciar sessão.
-- **Atualizações.** Uma vez por dia, o MultiRam consulta o GitHub para saber qual é a versão mais recente e oferece a página de download. Seu histórico nunca sai do seu Mac.
-- **Ajuda dentro do app.** Ajustes ▸ Ajuda explica, em oito temas curtos, como abrir o histórico, colar, buscar e ver itens, tirar o texto de uma imagem, fixar itens, colar vários de uma vez e pausar a gravação.
+- **Atualiza-se sozinho.** Uma vez por dia, o MultiRam consulta o GitHub para saber qual é a versão mais recente. **Atualizar** em Ajustes ▸ Atualizações instala a versão e reinicia o MultiRam, ou o próprio MultiRam faz isso sozinho enquanto a janela do histórico está fechada. Seu histórico nunca sai do seu Mac.
+- **Ajuda dentro do app.** Ajustes ▸ Ajuda explica, em nove temas curtos, como abrir o histórico, colar, buscar e ver itens, tirar o texto de uma imagem, fixar itens, colar vários de uma vez, pausar a gravação e atualizar o MultiRam.
 - **No seu idioma:** inglês, espanhol, francês, alemão, português, chinês (simplificado e tradicional), russo e ucraniano.
 
 ## Idiomas disponíveis
@@ -117,6 +124,12 @@ O macOS lembra da escolha. As atualizações são assinadas da mesma forma, ent�
 
 **Ou no Terminal**, em qualquer versão: `xattr -dr com.apple.quarantine "/Applications/MultiRam.app"` remove a marca de “baixado da internet”, e o MultiRam abre sem o aviso.
 
+### Atualização
+
+Abra **Ajustes ▸ Atualizações** e clique em **Atualizar**, ou deixe **Instalar atualizações automaticamente** ativado e o MultiRam se atualiza sozinho enquanto a janela do histórico está fechada. Se não for possível instalar uma atualização, a seção explica o motivo e oferece **Abrir a página da versão**: baixe o MultiRam.dmg lá e arraste o MultiRam para Aplicativos, substituindo o antigo.
+
+As versões 1.9.7 e anteriores não conseguem se atualizar sozinhas: instale a 1.9.8 pelo DMG uma vez e, daí em diante, as atualizações chegam pelo próprio app.
+
 ## Como usar
 
 Abaixo está a versão curta; o **[guia do usuário](docs/pt-BR/HELP.md)** traz cada passo com imagens, todos os ajustes e respostas para as dúvidas mais comuns.
@@ -131,12 +144,12 @@ Abaixo está a versão curta; o **[guia do usuário](docs/pt-BR/HELP.md)** traz 
 - **Texto de uma imagem:** o botão de texto ao lado do de fixar, na linha da imagem. Uma marca de seleção indica que o texto já está na Área de Transferência; uma ampulheta, que os modelos de reconhecimento ainda estão carregando.
 - **Pausar a gravação:** ⌥-clique no ícone da barra de menus; ⌥⇧-clique ignora só a próxima cópia.
 - **Ajuda:** o ícone da barra de menus ▸ Ajuda (⌘?), ou Ajustes ▸ Ajuda.
-- **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Itens fixados, Ignorar, Privacidade, Ajuda e Sobre.
+- **Ajustes:** ⌘, na janela do histórico ou o ícone na barra de menus ▸ Ajustes. Seções à esquerda: Geral, Atalhos, Janela do Histórico, Barra de Menus, Armazenamento, Itens fixados, Ignorar, Privacidade, Atualizações, Ajuda e Sobre.
 
 | | |
 |:---:|:---:|
 | <img src="images/en/settings.jpg" alt="Ajustes com barra lateral e busca: a seção Janela do Histórico"> | <img src="images/en/help.jpg" alt="A seção Ajuda nos Ajustes: temas curtos sobre como usar o MultiRam"> |
-| **Ajustes:** barra lateral com busca, mudanças na hora | **Ajuda** dentro do app, em oito temas |
+| **Ajustes:** barra lateral com busca, mudanças na hora | **Ajuda** dentro do app, em nove temas |
 
 <img src="images/en/about.jpg" alt="A seção Sobre nos Ajustes: desenvolvedor, contato e apoio">
 

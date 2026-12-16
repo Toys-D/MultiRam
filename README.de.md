@@ -32,7 +32,14 @@ Drücken Sie **Wahltaste + V**, und der Verlauf öffnet sich direkt am Cursor. T
 
 Neu hier? Die **[Anleitung](docs/de/HELP.md)** erklärt alles Schritt für Schritt, mit Bildern.
 
-## Neu in 1.9.7
+## Neu in 1.9.8
+
+- **Updates direkt aus der App.** Der neue Bereich **Updates** in den Einstellungen zeigt die installierte Version und wann MultiRam zuletzt nach einer neuen gesucht hat. Ist eine neue Version erschienen, lädt **Aktualisieren** sie, prüft sie und setzt sie an die Stelle der alten; danach startet MultiRam in der neuen Version neu. Verlauf, Notizen, Einstellungen und die Berechtigung zum Einsetzen bleiben erhalten.
+- **Automatische Installation.** Ist **Updates automatisch installieren** eingeschaltet (das ist die Voreinstellung), installiert MultiRam eine neue Version nach der täglichen Prüfung selbst, aber nur, während das Verlaufsfenster geschlossen ist. So startet es nie neu, während Sie damit arbeiten.
+- **Vor der Installation geprüft.** MultiRam lädt das Archiv der Version und seine SHA-256-Prüfsumme von GitHub und gleicht beide ab. Ein kleines eingebautes Hilfsprogramm installiert die neue App dann nur, wenn sie mit demselben Zertifikat signiert ist, dieselbe Kennung und eine höhere Build-Nummer hat, und ersetzt nur die MultiRam.app, zu der es gehört.
+- **1.9.8 ist die letzte Version, die Sie von Hand installieren.** Versionen 1.9.7 und älter können sich nicht selbst aktualisieren, laden Sie also [MultiRam.dmg](https://github.com/Toys-D/MultiRam/releases/latest/download/MultiRam.dmg) noch einmal herunter. Ab 1.9.8 kommen neue Versionen aus der App.
+
+In 1.9.7:
 
 - **Übersetzungen überarbeitet.** Alle acht Übersetzungen wurden mit dem englischen Text abgeglichen: Tippfehler, falsche Bedeutungen und uneinheitliche Begriffe sind korrigiert, und die Namen folgen macOS in jeder Sprache.
 
@@ -74,8 +81,8 @@ Alle Versionen und Änderungen: [Releases](https://github.com/Toys-D/MultiRam/re
 - **Funktioniert in Passwortfeldern.** Dort blockiert macOS Kurzbefehle nur mit der Wahltaste, deshalb öffnet Control + Wahltaste + V den Verlauf. Ein Hinweis unter dem Symbol in der Menüleiste nennt die App, die die sichere Eingabe eingeschaltet hat.
 - **Öffnet sich, wo Sie möchten:** am Zeiger, am Symbol in der Menüleiste, in der Mitte des Fensters oder des Bildschirms oder dort, wo Sie es zuletzt gelassen haben. Das Fenster bleibt immer auf dem Bildschirm.
 - **Nach Ihren Wünschen.** Sortierung nach letzter oder erster Kopie oder nach Anzahl der Kopien; angeheftete Einträge oben oder unten; die letzte Kopie neben dem Symbol in der Menüleiste; App-Symbole; Tabulatoren, Zeilenumbrüche und Leerzeichen als Symbole; Start bei der Anmeldung.
-- **Updates.** Einmal am Tag fragt MultiRam bei GitHub nach der neuesten Version und bietet deren Downloadseite an. Ihr Verlauf verlässt Ihren Mac nie.
-- **Hilfe in der App.** Einstellungen ▸ Hilfe erklärt in acht kurzen Themen, wie Sie den Verlauf öffnen, Einträge einsetzen, suchen und ansehen, Text aus einem Bild übernehmen, Einträge anheften, mehrere Einträge auf einmal einsetzen und die Aufzeichnung pausieren.
+- **Aktualisiert sich selbst.** Einmal am Tag fragt MultiRam bei GitHub nach der neuesten Version. **Aktualisieren** unter Einstellungen ▸ Updates installiert sie und startet MultiRam neu, oder MultiRam erledigt das selbst, während das Verlaufsfenster geschlossen ist. Ihr Verlauf verlässt Ihren Mac nie.
+- **Hilfe in der App.** Einstellungen ▸ Hilfe erklärt in neun kurzen Themen, wie Sie den Verlauf öffnen, Einträge einsetzen, suchen und ansehen, Text aus einem Bild übernehmen, Einträge anheften, mehrere Einträge auf einmal einsetzen, die Aufzeichnung pausieren und MultiRam aktualisieren.
 - **In Ihrer Sprache:** Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch (vereinfacht und traditionell), Russisch und Ukrainisch.
 
 ## Unterstützte Sprachen
@@ -117,6 +124,12 @@ macOS merkt sich diese Entscheidung. Updates sind auf dieselbe Weise signiert un
 
 **Oder im Terminal**, unter jeder Version: `xattr -dr com.apple.quarantine "/Applications/MultiRam.app"` entfernt die Markierung „aus dem Internet geladen“, und MultiRam öffnet sich ohne Warnung.
 
+### Aktualisieren
+
+Öffnen Sie **Einstellungen ▸ Updates** und klicken Sie auf **Aktualisieren**, oder lassen Sie **Updates automatisch installieren** eingeschaltet, dann aktualisiert sich MultiRam selbst, während das Verlaufsfenster geschlossen ist. Lässt sich ein Update nicht installieren, nennt der Bereich den Grund und bietet **Versionsseite öffnen** an: Laden Sie dort MultiRam.dmg herunter und ziehen Sie MultiRam in den Ordner „Programme“, wobei Sie die alte Version ersetzen.
+
+Versionen 1.9.7 und älter können sich nicht selbst aktualisieren: Installieren Sie 1.9.8 einmal aus dem DMG, danach kommen Updates aus der App.
+
 ## Bedienung
 
 Hier die Kurzfassung; die **[Anleitung](docs/de/HELP.md)** zeigt jeden Schritt mit Bildern und erklärt alle Einstellungen und Antworten auf häufige Fragen.
@@ -131,12 +144,12 @@ Hier die Kurzfassung; die **[Anleitung](docs/de/HELP.md)** zeigt jeden Schritt m
 - **Text aus einem Bild:** die Text-Taste neben der Stecknadel in der Zeile eines Bildes. Ein Häkchen bedeutet, dass der Text in der Zwischenablage ist; eine Sanduhr, dass die Erkennungsmodelle noch geladen werden.
 - **Aufzeichnung pausieren:** ⌥-Klick auf das Symbol in der Menüleiste; ⌥⇧-Klick überspringt nur die nächste Kopie.
 - **Hilfe:** das Symbol in der Menüleiste ▸ Hilfe (⌘?) oder Einstellungen ▸ Hilfe.
-- **Einstellungen:** ⌘, im Verlaufsfenster oder das Symbol in der Menüleiste ▸ Einstellungen. Die Bereiche links: Allgemein, Tastaturkurzbefehle, Verlaufsfenster, Menüleiste, Speicher, Angeheftet, Ignorieren, Datenschutz, Hilfe und Über.
+- **Einstellungen:** ⌘, im Verlaufsfenster oder das Symbol in der Menüleiste ▸ Einstellungen. Die Bereiche links: Allgemein, Tastaturkurzbefehle, Verlaufsfenster, Menüleiste, Speicher, Angeheftet, Ignorieren, Datenschutz, Updates, Hilfe und Über.
 
 | | |
 |:---:|:---:|
 | <img src="images/en/settings.jpg" alt="Einstellungen mit Seitenleiste und Suche: der Bereich „Verlaufsfenster“"> | <img src="images/en/help.jpg" alt="Der Bereich „Hilfe“ in den Einstellungen: kurze Themen zur Bedienung von MultiRam"> |
-| **Einstellungen:** Seitenleiste mit Suche, Änderungen wirken sofort | **Hilfe** in der App, in acht Themen |
+| **Einstellungen:** Seitenleiste mit Suche, Änderungen wirken sofort | **Hilfe** in der App, in neun Themen |
 
 <img src="images/en/about.jpg" alt="Der Bereich „Über“ in den Einstellungen: Entwickler, Kontakt und Unterstützung">
 
