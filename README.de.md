@@ -32,7 +32,12 @@ Drücken Sie **Wahltaste + V**, und der Verlauf öffnet sich direkt am Cursor. T
 
 Neu hier? Die **[Anleitung](docs/de/HELP.md)** erklärt alles Schritt für Schritt, mit Bildern.
 
-## Neu in 1.9.11
+## Neu in 1.9.12
+
+- **MultiRam braucht weniger Arbeitsspeicher.** Bei einem Verlauf mit 56 Einträgen: etwa 40 MB statt 90 MB. Freigegebener Speicher geht an macOS zurück, die Modelle für die Texterkennung werden erst geladen, wenn Sie auf die Text-Taste klicken, und das geschlossene Einstellungsfenster wird entladen.
+- **Arbeitsspeicher sparen.** Ein neuer Schalter unter **Einstellungen ▸ Speicher** lässt Bilder und Texte nur auf der Festplatte und liest sie bei Bedarf. Am meisten hilft das bei einem Verlauf mit Hunderten von Einträgen. Standardmäßig ausgeschaltet.
+
+In 1.9.11:
 
 - **Aktualisieren über die Menüleiste.** Klicken Sie auf das MultiRam-Symbol in der Menüleiste und wählen Sie **Nach Updates suchen …**. Gibt es eine neue Version, bietet ein Fenster **Aktualisieren** an; wenn nicht, erfahren Sie, dass Sie die neueste Version haben.
 - **Kein langes Warten mehr bei der Texterkennung.** macOS löscht manchmal das vorbereitete Modell für die Texterkennung. MultiRam bewahrt jetzt eine Reservekopie auf (etwa 200 KB) und stellt sie sofort wieder her, statt eine halbe Minute lang eine Sanduhr zu zeigen.

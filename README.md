@@ -32,7 +32,12 @@ Press **Option + V** and the history opens right at the cursor. Type to search, 
 
 New here? The **[user guide](docs/en/HELP.md)** walks through everything step by step, with pictures.
 
-## New in 1.9.11
+## New in 1.9.12
+
+- **MultiRam takes less memory.** With a history of 56 items: about 40 MB instead of 90 MB. Freed memory goes back to macOS, the text recognition models load only when you press the text button, and the closed settings window is unloaded.
+- **Save memory.** A new switch in **Settings ▸ Storage** keeps pictures and texts only on the disk and reads them when needed. It helps most with a history of hundreds of items. Off by default.
+
+In 1.9.11:
 
 - **Update from the menu bar.** Click the MultiRam icon in the menu bar and choose **Check for Updates…**. If a new version is out, a window offers **Update**; if not, it says that you have the latest version.
 - **No more long wait in text recognition.** macOS sometimes deletes the prepared text recognition model. MultiRam now keeps a spare copy (about 200 KB) and puts it back at once, instead of showing an hourglass for half a minute.
@@ -211,7 +216,12 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 
 Впервые с MultiRam? В **[подробной справке](docs/ru/HELP.md)** всё описано по шагам и с картинками.
 
-### Новое в 1.9.11
+### Новое в 1.9.12
+
+- **MultiRam занимает меньше памяти.** На истории из 56 записей — около 40 МБ вместо 90 МБ. Освобождённая память возвращается macOS, модели распознавания загружаются, только когда вы нажимаете кнопку текста, а закрытое окно настроек выгружается.
+- **«Экономить оперативную память».** Новый переключатель в **«Настройки ▸ Хранение»**: картинки и тексты хранятся только на диске и читаются, когда нужны. Заметнее всего помогает, если в истории сотни записей. По умолчанию выключен.
+
+В версии 1.9.11:
 
 - **Обновление из строки меню.** Щёлкните значок MultiRam в строке меню и выберите **«Обновить…»**. Если есть новая версия, появится окно с кнопкой **«Обновить»**; если нет — сообщение, что у вас последняя версия.
 - **Распознавание текста больше не заставляет долго ждать.** macOS иногда удаляет подготовленную модель распознавания. Теперь MultiRam хранит запасную копию (около 200 КБ) и сразу возвращает её, а не показывает полминуты песочные часы.

@@ -2,7 +2,7 @@
 
 **English** · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History remembers what you copy on your Mac: text, links, code, pictures and files. Later you open the history with one shortcut, find what you need and paste it where you are working. This guide covers version 1.9.11. ← [Back to the main page](../../README.md)
+MultiRam History remembers what you copy on your Mac: text, links, code, pictures and files. Later you open the history with one shortcut, find what you need and paste it where you are working. This guide covers version 1.9.12. ← [Back to the main page](../../README.md)
 
 ## Contents
 
@@ -197,7 +197,7 @@ What the button shows:
 | a text icon with a small cross | no text found in the picture |
 | an **hourglass** | macOS is still loading the recognition models: see below |
 
-**The hourglass.** For up to a minute after MultiRam starts, macOS prepares its text recognition models (this happens again after each update of MultiRam). If you press the button during that time, it shows an hourglass with the hint *Loading text recognition models…* and waits; when the models are ready, it goes on to recognize the text by itself. After that, recognition takes a fraction of a second. If macOS clears the models from its cache, MultiRam puts them back from its own copy, without a wait.
+**The hourglass.** After an update of MultiRam or macOS, macOS prepares its text recognition models once; this takes up to a minute after MultiRam starts. If you press the button during that time, it shows an hourglass with the hint *Loading text recognition models…* and waits; when the models are ready, it goes on to recognize the text by itself. After that, recognition takes a fraction of a second. If macOS clears the models from its cache, MultiRam puts them back from its own copy, without a wait.
 
 Good to know:
 
@@ -329,6 +329,7 @@ Click a field and press the new combination. A shortcut with only ⌥ triggers a
 - **Size:** how many items to keep, and how much space the history takes now.
 - **Sort by:** time of last copy, time of first copy or number of copies.
 - **Keep items:** forever or 1 day … 1 year; older unpinned items are deleted automatically.
+- **Save memory:** pictures and texts stay on the disk and are read when needed, so MultiRam takes less memory. Most useful with a history of hundreds of items. Off by default.
 
 ### Pins
 
@@ -431,7 +432,7 @@ Only on your Mac, inside MultiRam's own container. The only network request is t
 Most password managers mark their copies, and MultiRam skips them (Settings ▸ Ignore ▸ Pasteboard types). You can also add the app to Settings ▸ Ignore ▸ Applications, or ⌥⇧-click the icon before copying to skip one copy.
 
 **The text button shows an hourglass.**
-macOS is preparing the recognition models; this happens after MultiRam starts and takes up to a minute. Recognition continues by itself.
+macOS is preparing the recognition models; this happens once after an update of MultiRam or macOS and takes up to a minute. Recognition continues by itself.
 
 **Recognized text has mistakes.**
 Make the picture larger or clearer if you can. Random combinations of letters (passwords, keys) in a monospaced font are the hardest; check them.

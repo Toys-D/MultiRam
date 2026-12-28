@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · **Français** · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History retient ce que vous copiez sur votre Mac : texte, liens, code, images et fichiers. Ensuite, vous ouvrez l’historique avec un seul raccourci, trouvez ce qu’il vous faut et le collez là où vous travaillez. Ce guide porte sur la version 1.9.11. ← [Retour à la page principale](../../README.fr.md)
+MultiRam History retient ce que vous copiez sur votre Mac : texte, liens, code, images et fichiers. Ensuite, vous ouvrez l’historique avec un seul raccourci, trouvez ce qu’il vous faut et le collez là où vous travaillez. Ce guide porte sur la version 1.9.12. ← [Retour à la page principale](../../README.fr.md)
 
 ## Sommaire
 
@@ -197,7 +197,7 @@ Ce qu’affiche le bouton :
 | une icône de texte avec une petite croix | aucun texte trouvé dans l’image |
 | un **sablier** | macOS charge encore les modèles de reconnaissance : voir ci-dessous |
 
-**Le sablier.** Jusqu’à une minute après le démarrage de MultiRam, macOS prépare ses modèles de reconnaissance de texte (cela se reproduit après chaque mise à jour de MultiRam). Si vous cliquez sur le bouton pendant ce temps, il affiche un sablier avec l’indication *Chargement des modèles de reconnaissance…* et attend ; quand les modèles sont prêts, il lance la reconnaissance tout seul. Ensuite, la reconnaissance ne prend qu’une fraction de seconde. Si macOS supprime les modèles de son cache, MultiRam les remet en place depuis sa propre copie, sans attente.
+**Le sablier.** Après une mise à jour de MultiRam ou de macOS, le système prépare une fois ses modèles de reconnaissance de texte ; cela prend jusqu’à une minute après le démarrage de MultiRam. Si vous cliquez sur le bouton pendant ce temps, il affiche un sablier avec l’indication *Chargement des modèles de reconnaissance…* et attend ; quand les modèles sont prêts, il lance la reconnaissance tout seul. Ensuite, la reconnaissance ne prend qu’une fraction de seconde. Si macOS supprime les modèles de son cache, MultiRam les remet en place depuis sa propre copie, sans attente.
 
 Bon à savoir :
 
@@ -329,6 +329,7 @@ Cliquez sur un champ et appuyez sur la nouvelle combinaison. Un raccourci avec �
 - **Taille :** le nombre d’éléments à conserver, et la place qu’occupe actuellement l’historique.
 - **Trier par :** Date de dernière copie, Date de première copie ou Nombre de copies.
 - **Conserver les éléments :** Toujours, ou de 1 jour à 1 an ; les éléments non épinglés plus anciens sont supprimés automatiquement.
+- **Économiser la mémoire :** les images et les textes restent sur le disque et sont lus au besoin, si bien que MultiRam occupe moins de mémoire. Surtout utile avec des centaines d’éléments. Désactivé par défaut.
 
 ### Épingles
 
@@ -431,7 +432,7 @@ Uniquement sur votre Mac, dans le conteneur propre à MultiRam. La seule requêt
 La plupart des gestionnaires de mots de passe marquent leurs copies, et MultiRam les ignore (Réglages ▸ Ignorer ▸ Types). Vous pouvez aussi ajouter l’app dans Réglages ▸ Ignorer ▸ Applications, ou faire ⌥⇧-clic sur l’icône avant de copier pour ignorer une copie.
 
 **Le bouton de texte affiche un sablier.**
-macOS prépare les modèles de reconnaissance ; cela arrive après le démarrage de MultiRam et prend jusqu’à une minute. La reconnaissance reprend toute seule.
+macOS prépare les modèles de reconnaissance ; cela arrive une fois après une mise à jour de MultiRam ou de macOS et prend jusqu’à une minute. La reconnaissance reprend toute seule.
 
 **Le texte reconnu contient des erreurs.**
 Si possible, prenez une image plus grande ou plus nette. Les combinaisons de lettres aléatoires (mots de passe, clés) dans une police à chasse fixe sont les plus difficiles : vérifiez-les.

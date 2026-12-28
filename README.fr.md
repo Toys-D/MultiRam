@@ -32,7 +32,12 @@ Appuyez sur **Option + V** et l’historique s’ouvre juste à côté du curseu
 
 Vous découvrez MultiRam ? Le **[guide d’utilisation](docs/fr/HELP.md)** explique tout pas à pas, avec des images.
 
-## Nouveautés de la version 1.9.11
+## Nouveautés de la version 1.9.12
+
+- **MultiRam occupe moins de mémoire.** Avec un historique de 56 éléments : environ 40 Mo au lieu de 90 Mo. La mémoire libérée est rendue à macOS, les modèles de reconnaissance de texte ne se chargent que lorsque vous cliquez sur le bouton de texte, et la fenêtre des réglages est déchargée à sa fermeture.
+- **Économiser la mémoire.** Une nouvelle option dans **Réglages ▸ Stockage** garde les images et les textes uniquement sur le disque et les lit au besoin. Elle aide surtout avec un historique de centaines d’éléments. Désactivée par défaut.
+
+Dans la version 1.9.11 :
 
 - **Mise à jour depuis la barre des menus.** Cliquez sur l’icône MultiRam dans la barre des menus et choisissez **Rechercher les mises à jour…**. S’il existe une nouvelle version, une fenêtre propose **Mettre à jour** ; sinon, elle indique que vous avez la dernière version.
 - **Fini la longue attente pour la reconnaissance de texte.** macOS supprime parfois le modèle de reconnaissance déjà préparé. MultiRam en garde désormais une copie de secours (environ 200 Ko) et la remet aussitôt en place, au lieu d’afficher un sablier pendant une demi-minute.
