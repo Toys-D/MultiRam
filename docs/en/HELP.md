@@ -2,7 +2,7 @@
 
 **English** · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History remembers what you copy on your Mac: text, links, code, pictures and files. Later you open the history with one shortcut, find what you need and paste it where you are working. This guide covers version 1.9.10. ← [Back to the main page](../../README.md)
+MultiRam History remembers what you copy on your Mac: text, links, code, pictures and files. Later you open the history with one shortcut, find what you need and paste it where you are working. This guide covers version 1.9.11. ← [Back to the main page](../../README.md)
 
 ## Contents
 
@@ -197,7 +197,7 @@ What the button shows:
 | a text icon with a small cross | no text found in the picture |
 | an **hourglass** | macOS is still loading the recognition models: see below |
 
-**The hourglass.** For up to a minute after MultiRam starts, macOS prepares its text recognition models (this happens again after each update of MultiRam). If you press the button during that time, it shows an hourglass with the hint *Loading text recognition models…* and waits; when the models are ready, it goes on to recognize the text by itself. After that, recognition takes a fraction of a second. The same happens if macOS clears the models from its cache while MultiRam is running: the next press loads them again.
+**The hourglass.** For up to a minute after MultiRam starts, macOS prepares its text recognition models (this happens again after each update of MultiRam). If you press the button during that time, it shows an hourglass with the hint *Loading text recognition models…* and waits; when the models are ready, it goes on to recognize the text by itself. After that, recognition takes a fraction of a second. If macOS clears the models from its cache, MultiRam puts them back from its own copy, without a wait.
 
 Good to know:
 
@@ -269,6 +269,7 @@ Click the MultiRam icon in the menu bar for its menu:
 - **Show History**: opens the history window;
 - **Settings…** (⌘,);
 - **Help** (⌘?): opens Settings ▸ Help;
+- **Check for Updates…**: asks GitHub for a new version. If there is one, a window offers **Update**; if not, it says that you have the latest version;
 - **About**, **Quit**.
 
 <img src="../../images/en/menu.jpg" alt="The menu of the MultiRam icon in the menu bar" width="500">
@@ -370,7 +371,7 @@ The version, the developer, the license, links to the repository and the release
 
 ## 16. Updates
 
-Once a day MultiRam asks GitHub for the number of the latest release. Only the version number is requested; your history never leaves your Mac. To check right now, open Settings ▸ Updates and press **Check now**. To stop the daily check, turn off **Check for updates automatically**.
+Once a day MultiRam asks GitHub for the number of the latest release. Only the version number is requested; your history never leaves your Mac. To check right now, click the MultiRam icon in the menu bar and choose **Check for Updates…**, or open Settings ▸ Updates and press **Check now**. To stop the daily check, turn off **Check for updates automatically**.
 
 **Install an update.** Open Settings ▸ Updates and press **Update**. When the daily check finds a new version, a window also offers **Update**, **Later** and **Skip This Version**; **Update** opens Settings ▸ Updates, where you see the progress. MultiRam downloads the new version, checks it, puts it in place of the old one and restarts. History, notes, settings and the paste permission are kept.
 
@@ -430,7 +431,7 @@ Only on your Mac, inside MultiRam's own container. The only network request is t
 Most password managers mark their copies, and MultiRam skips them (Settings ▸ Ignore ▸ Pasteboard types). You can also add the app to Settings ▸ Ignore ▸ Applications, or ⌥⇧-click the icon before copying to skip one copy.
 
 **The text button shows an hourglass.**
-macOS is loading the recognition models; this happens after MultiRam starts, and again if macOS has cleared them from its cache, and takes up to a minute. Recognition continues by itself.
+macOS is preparing the recognition models; this happens after MultiRam starts and takes up to a minute. Recognition continues by itself.
 
 **Recognized text has mistakes.**
 Make the picture larger or clearer if you can. Random combinations of letters (passwords, keys) in a monospaced font are the hardest; check them.

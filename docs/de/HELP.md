@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · **Deutsch** · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, Bilder und Dateien. Später öffnen Sie den Verlauf mit einem Kurzbefehl, finden, was Sie brauchen, und setzen es dort ein, wo Sie gerade arbeiten. Diese Anleitung beschreibt Version 1.9.10. ← [Zurück zur Hauptseite](../../README.de.md)
+MultiRam History merkt sich, was Sie auf Ihrem Mac kopieren: Text, Links, Code, Bilder und Dateien. Später öffnen Sie den Verlauf mit einem Kurzbefehl, finden, was Sie brauchen, und setzen es dort ein, wo Sie gerade arbeiten. Diese Anleitung beschreibt Version 1.9.11. ← [Zurück zur Hauptseite](../../README.de.md)
 
 ## Inhalt
 
@@ -197,7 +197,7 @@ Was die Taste zeigt:
 | ein Textsymbol mit kleinem Kreuz | im Bild wurde kein Text gefunden |
 | eine **Sanduhr** | macOS lädt noch die Erkennungsmodelle: siehe unten |
 
-**Die Sanduhr.** Bis zu einer Minute nach dem Start von MultiRam bereitet macOS seine Modelle für die Texterkennung vor (das passiert auch nach jedem Update von MultiRam erneut). Klicken Sie in dieser Zeit auf die Taste, zeigt sie eine Sanduhr mit dem Hinweis *Modelle für die Texterkennung werden geladen …* und wartet; sobald die Modelle bereit sind, erkennt sie den Text von selbst. Danach dauert die Erkennung nur einen Sekundenbruchteil. Dasselbe geschieht, wenn macOS die Modelle aus dem Cache löscht, während MultiRam läuft: Der nächste Klick lädt sie erneut.
+**Die Sanduhr.** Bis zu einer Minute nach dem Start von MultiRam bereitet macOS seine Modelle für die Texterkennung vor (das passiert auch nach jedem Update von MultiRam erneut). Klicken Sie in dieser Zeit auf die Taste, zeigt sie eine Sanduhr mit dem Hinweis *Modelle für die Texterkennung werden geladen …* und wartet; sobald die Modelle bereit sind, erkennt sie den Text von selbst. Danach dauert die Erkennung nur einen Sekundenbruchteil. Löscht macOS die Modelle aus dem Cache, stellt MultiRam sie ohne Wartezeit aus der eigenen Kopie wieder her.
 
 Gut zu wissen:
 
@@ -269,6 +269,7 @@ Klicken Sie auf das MultiRam-Symbol in der Menüleiste, um sein Menü zu öffnen
 - **Verlauf anzeigen**: öffnet das Verlaufsfenster;
 - **Einstellungen …** (⌘,);
 - **Hilfe** (⌘?): öffnet Einstellungen ▸ Hilfe;
+- **Nach Updates suchen …**: fragt bei GitHub nach einer neuen Version. Gibt es eine, bietet ein Fenster **Aktualisieren** an; wenn nicht, erfahren Sie, dass Sie die neueste Version haben;
 - **Über**, **Beenden**.
 
 <img src="../../images/en/menu.jpg" alt="Das Menü des MultiRam-Symbols in der Menüleiste" width="500">
@@ -370,7 +371,7 @@ Version, Entwickler, Lizenz, Links zum Repository und zu den Versionen, Kontakt 
 
 ## 16. Updates
 
-Einmal am Tag fragt MultiRam bei GitHub nach der Nummer der neuesten Version. Abgefragt wird nur die Versionsnummer; Ihr Verlauf verlässt Ihren Mac nie. Um sofort zu prüfen, öffnen Sie Einstellungen ▸ Updates und klicken Sie auf **Jetzt prüfen**. Um die tägliche Prüfung abzustellen, schalten Sie **Automatisch nach Updates suchen** aus.
+Einmal am Tag fragt MultiRam bei GitHub nach der Nummer der neuesten Version. Abgefragt wird nur die Versionsnummer; Ihr Verlauf verlässt Ihren Mac nie. Um sofort zu prüfen, klicken Sie auf das MultiRam-Symbol in der Menüleiste und wählen Sie **Nach Updates suchen …**, oder öffnen Sie Einstellungen ▸ Updates und klicken Sie auf **Jetzt prüfen**. Um die tägliche Prüfung abzustellen, schalten Sie **Automatisch nach Updates suchen** aus.
 
 **Ein Update installieren.** Öffnen Sie Einstellungen ▸ Updates und klicken Sie auf **Aktualisieren**. Findet die tägliche Prüfung eine neue Version, bietet zusätzlich ein Fenster **Aktualisieren**, **Später** und **Diese Version überspringen** an; **Aktualisieren** öffnet Einstellungen ▸ Updates, wo Sie den Fortschritt sehen. MultiRam lädt die neue Version, prüft sie, setzt sie an die Stelle der alten und startet neu. Verlauf, Notizen, Einstellungen und die Berechtigung zum Einsetzen bleiben erhalten.
 
@@ -430,7 +431,7 @@ Nur auf Ihrem Mac, im eigenen Container von MultiRam. Die einzige Netzwerkanfrag
 Die meisten Passwortmanager kennzeichnen ihre Kopien, und MultiRam überspringt sie (Einstellungen ▸ Ignorieren ▸ Pasteboard-Typen). Sie können die App auch unter Einstellungen ▸ Ignorieren ▸ Anwendungen hinzufügen oder vor dem Kopieren mit ⌥⇧ auf das Symbol klicken, um eine Kopie zu überspringen.
 
 **Die Text-Taste zeigt eine Sanduhr.**
-macOS lädt die Erkennungsmodelle; das passiert nach dem Start von MultiRam und wenn macOS sie aus dem Cache gelöscht hat, und dauert bis zu einer Minute. Die Erkennung läuft danach von selbst weiter.
+macOS bereitet die Erkennungsmodelle vor; das passiert nach dem Start von MultiRam und dauert bis zu einer Minute. Die Erkennung läuft danach von selbst weiter.
 
 **Der erkannte Text enthält Fehler.**
 Machen Sie das Bild nach Möglichkeit größer oder schärfer. Zufällige Buchstabenfolgen (Passwörter, Schlüssel) in einer Schrift mit fester Zeichenbreite sind am schwierigsten; prüfen Sie sie.

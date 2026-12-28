@@ -2,7 +2,7 @@
 
 [English](../en/HELP.md) · [Русский](../ru/HELP.md) · **Español** · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History recuerda lo que copias en tu Mac: texto, enlaces, código, imágenes y archivos. Después abres el historial con un atajo, encuentras lo que necesitas y lo pegas donde estás trabajando. Esta guía corresponde a la versión 1.9.10. ← [Volver a la página principal](../../README.es.md)
+MultiRam History recuerda lo que copias en tu Mac: texto, enlaces, código, imágenes y archivos. Después abres el historial con un atajo, encuentras lo que necesitas y lo pegas donde estás trabajando. Esta guía corresponde a la versión 1.9.11. ← [Volver a la página principal](../../README.es.md)
 
 ## Contenido
 
@@ -197,7 +197,7 @@ Lo que muestra el botón:
 | un icono de texto con una pequeña cruz | no se ha encontrado texto en la imagen |
 | un **reloj de arena** | macOS aún está cargando los modelos de reconocimiento: ver más abajo |
 
-**El reloj de arena.** Durante hasta un minuto después de que MultiRam se abra, macOS prepara sus modelos de reconocimiento de texto (vuelve a ocurrir tras cada actualización de MultiRam). Si pulsas el botón en ese tiempo, muestra un reloj de arena con el aviso *Cargando los modelos de reconocimiento…* y espera; cuando los modelos están listos, reconoce el texto él solo. A partir de entonces, el reconocimiento tarda una fracción de segundo. Lo mismo ocurre si macOS borra los modelos de la caché mientras MultiRam está abierto: la siguiente pulsación los vuelve a cargar.
+**El reloj de arena.** Durante hasta un minuto después de que MultiRam se abra, macOS prepara sus modelos de reconocimiento de texto (vuelve a ocurrir tras cada actualización de MultiRam). Si pulsas el botón en ese tiempo, muestra un reloj de arena con el aviso *Cargando los modelos de reconocimiento…* y espera; cuando los modelos están listos, reconoce el texto él solo. A partir de entonces, el reconocimiento tarda una fracción de segundo. Si macOS borra los modelos de la caché, MultiRam los restaura desde su propia copia, sin esperas.
 
 Conviene saber:
 
@@ -269,6 +269,7 @@ Haz clic en el icono de MultiRam de la barra de menús para ver su menú:
 - **Mostrar historial**: abre la ventana del historial;
 - **Ajustes…** (⌘,);
 - **Ayuda** (⌘?): abre Ajustes ▸ Ayuda;
+- **Buscar actualizaciones…**: pregunta a GitHub si hay una versión nueva. Si la hay, una ventana ofrece **Actualizar**; si no, te dice que tienes la última versión;
 - **Acerca de**, **Salir**.
 
 <img src="../../images/en/menu.jpg" alt="El menú del icono de MultiRam en la barra de menús" width="500">
@@ -370,7 +371,7 @@ La versión, el desarrollador, la licencia, los enlaces al repositorio y a las v
 
 ## 16. Actualizaciones
 
-Una vez al día, MultiRam consulta en GitHub el número de la última versión. Solo se consulta el número de versión; tu historial nunca sale de tu Mac. Para comprobarlo ahora mismo, abre Ajustes ▸ Actualizaciones y pulsa **Comprobar ahora**. Para dejar de comprobarlo cada día, desactiva **Buscar actualizaciones automáticamente**.
+Una vez al día, MultiRam consulta en GitHub el número de la última versión. Solo se consulta el número de versión; tu historial nunca sale de tu Mac. Para comprobarlo ahora mismo, haz clic en el icono de MultiRam de la barra de menús y elige **Buscar actualizaciones…**, o abre Ajustes ▸ Actualizaciones y pulsa **Comprobar ahora**. Para dejar de comprobarlo cada día, desactiva **Buscar actualizaciones automáticamente**.
 
 **Instalar una actualización.** Abre Ajustes ▸ Actualizaciones y pulsa **Actualizar**. Cuando la comprobación diaria encuentra una versión nueva, una ventana también ofrece **Actualizar**, **Más tarde** y **Omitir esta versión**; **Actualizar** abre Ajustes ▸ Actualizaciones, donde ves el progreso. MultiRam descarga la nueva versión, la comprueba, la pone en lugar de la anterior y se reinicia. El historial, las notas, los ajustes y el permiso para pegar se conservan.
 
@@ -430,7 +431,7 @@ Solo en tu Mac, dentro del contenedor propio de MultiRam. La única petición po
 La mayoría de los gestores de contraseñas marcan sus copias, y MultiRam las omite (Ajustes ▸ Exclusiones ▸ Tipos). También puedes añadir la app en Ajustes ▸ Exclusiones ▸ Aplicaciones, o hacer ⌥⇧-clic en el icono antes de copiar para omitir una copia.
 
 **El botón de texto muestra un reloj de arena.**
-macOS está cargando los modelos de reconocimiento; ocurre después de abrir MultiRam y cuando macOS los ha borrado de la caché, y tarda hasta un minuto. El reconocimiento continúa solo.
+macOS está preparando los modelos de reconocimiento; ocurre después de abrir MultiRam y tarda hasta un minuto. El reconocimiento continúa solo.
 
 **El texto reconocido tiene errores.**
 Si puedes, haz la imagen más grande o más nítida. Las combinaciones de letras al azar (contraseñas, claves) en un tipo de letra monoespaciado son las más difíciles; revísalas.

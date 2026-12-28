@@ -32,7 +32,12 @@ Press **Option + V** and the history opens right at the cursor. Type to search, 
 
 New here? The **[user guide](docs/en/HELP.md)** walks through everything step by step, with pictures.
 
-## New in 1.9.10
+## New in 1.9.11
+
+- **Update from the menu bar.** Click the MultiRam icon in the menu bar and choose **Check for Updates…**. If a new version is out, a window offers **Update**; if not, it says that you have the latest version.
+- **No more long wait in text recognition.** macOS sometimes deletes the prepared text recognition model. MultiRam now keeps a spare copy (about 200 KB) and puts it back at once, instead of showing an hourglass for half a minute.
+
+In 1.9.10:
 
 - **The text button recovers by itself.** While MultiRam runs, macOS sometimes deletes the prepared text recognition model from its cache. The button then answered “no text found” for every picture until MultiRam was restarted. Now MultiRam loads the model again and reads the text: the button shows an hourglass for up to a minute, and after that recognition is instant again.
 
@@ -206,7 +211,12 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 
 Впервые с MultiRam? В **[подробной справке](docs/ru/HELP.md)** всё описано по шагам и с картинками.
 
-### Новое в 1.9.10
+### Новое в 1.9.11
+
+- **Обновление из строки меню.** Щёлкните значок MultiRam в строке меню и выберите **«Обновить…»**. Если есть новая версия, появится окно с кнопкой **«Обновить»**; если нет — сообщение, что у вас последняя версия.
+- **Распознавание текста больше не заставляет долго ждать.** macOS иногда удаляет подготовленную модель распознавания. Теперь MultiRam хранит запасную копию (около 200 КБ) и сразу возвращает её, а не показывает полминуты песочные часы.
+
+В версии 1.9.10:
 
 - **Кнопка текста чинится сама.** Пока MultiRam работает, macOS иногда удаляет из кэша подготовленную модель распознавания. Раньше после этого кнопка на любой картинке отвечала «текст не найден», пока не перезапустишь MultiRam. Теперь MultiRam сам загружает модель заново и читает текст: до минуты на кнопке видны песочные часы, а дальше распознавание снова мгновенное.
 

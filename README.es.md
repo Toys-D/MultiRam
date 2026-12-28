@@ -32,7 +32,12 @@ Pulsa **Opción + V** y el historial se abre justo junto al cursor. Escribe para
 
 ¿Es la primera vez? La **[guía del usuario](docs/es/HELP.md)** lo explica todo paso a paso, con imágenes.
 
-## Novedades de la 1.9.10
+## Novedades de la 1.9.11
+
+- **Actualizar desde la barra de menús.** Haz clic en el icono de MultiRam de la barra de menús y elige **Buscar actualizaciones…**. Si hay una versión nueva, una ventana ofrece **Actualizar**; si no, te dice que tienes la última versión.
+- **Se acabó la larga espera al reconocer texto.** macOS a veces borra el modelo de reconocimiento de texto ya preparado. Ahora MultiRam guarda una copia de reserva (unos 200 KB) y la restaura al instante, en vez de mostrar un reloj de arena durante medio minuto.
+
+En la 1.9.10:
 
 - **El botón de texto se recupera solo.** Mientras MultiRam está abierto, macOS a veces borra de la caché el modelo de reconocimiento de texto ya preparado. Entonces el botón respondía que no había texto en ninguna imagen hasta reiniciar MultiRam. Ahora MultiRam vuelve a cargar el modelo y lee el texto: el botón muestra un reloj de arena durante un minuto como mucho y después el reconocimiento vuelve a ser instantáneo.
 
