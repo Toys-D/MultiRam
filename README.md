@@ -32,7 +32,11 @@ Press **Option + V** and the history opens right at the cursor. Type to search, 
 
 New here? The **[user guide](docs/en/HELP.md)** walks through everything step by step, with pictures.
 
-## New in 1.9.8
+## New in 1.9.10
+
+- **The text button recovers by itself.** While MultiRam runs, macOS sometimes deletes the prepared text recognition model from its cache. The button then answered “no text found” for every picture until MultiRam was restarted. Now MultiRam loads the model again and reads the text: the button shows an hourglass for up to a minute, and after that recognition is instant again.
+
+In 1.9.8 and 1.9.9:
 
 1.9.9 changes nothing you can see: it is the first version that 1.9.8 installs from the app.
 
@@ -202,7 +206,11 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 
 Впервые с MultiRam? В **[подробной справке](docs/ru/HELP.md)** всё описано по шагам и с картинками.
 
-### Новое в 1.9.8
+### Новое в 1.9.10
+
+- **Кнопка текста чинится сама.** Пока MultiRam работает, macOS иногда удаляет из кэша подготовленную модель распознавания. Раньше после этого кнопка на любой картинке отвечала «текст не найден», пока не перезапустишь MultiRam. Теперь MultiRam сам загружает модель заново и читает текст: до минуты на кнопке видны песочные часы, а дальше распознавание снова мгновенное.
+
+В версиях 1.9.8 и 1.9.9:
 
 В 1.9.9 видимых изменений нет: это первая версия, которую 1.9.8 ставит сама, из программы.
 

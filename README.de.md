@@ -32,7 +32,11 @@ Drücken Sie **Wahltaste + V**, und der Verlauf öffnet sich direkt am Cursor. T
 
 Neu hier? Die **[Anleitung](docs/de/HELP.md)** erklärt alles Schritt für Schritt, mit Bildern.
 
-## Neu in 1.9.8
+## Neu in 1.9.10
+
+- **Die Text-Taste erholt sich von selbst.** Während MultiRam läuft, löscht macOS manchmal das vorbereitete Modell für die Texterkennung aus dem Cache. Danach meldete die Taste bei jedem Bild, es sei kein Text gefunden worden, bis MultiRam neu gestartet wurde. Jetzt lädt MultiRam das Modell erneut und liest den Text: Die Taste zeigt bis zu einer Minute lang eine Sanduhr, danach geht die Erkennung wieder sofort.
+
+In 1.9.8 und 1.9.9:
 
 1.9.9 ändert nichts Sichtbares: Es ist die erste Version, die 1.9.8 aus der App heraus installiert.
 

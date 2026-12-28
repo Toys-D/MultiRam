@@ -2,7 +2,7 @@
 
 **English** · [Русский](../ru/HELP.md) · [Español](../es/HELP.md) · [Français](../fr/HELP.md) · [Deutsch](../de/HELP.md) · [Português](../pt-BR/HELP.md) · [简体中文](../zh-Hans/HELP.md) · [繁體中文](../zh-Hant/HELP.md) · [Українська](../uk/HELP.md)
 
-MultiRam History remembers what you copy on your Mac: text, links, code, pictures and files. Later you open the history with one shortcut, find what you need and paste it where you are working. This guide covers version 1.9.9. ← [Back to the main page](../../README.md)
+MultiRam History remembers what you copy on your Mac: text, links, code, pictures and files. Later you open the history with one shortcut, find what you need and paste it where you are working. This guide covers version 1.9.10. ← [Back to the main page](../../README.md)
 
 ## Contents
 
@@ -197,7 +197,7 @@ What the button shows:
 | a text icon with a small cross | no text found in the picture |
 | an **hourglass** | macOS is still loading the recognition models: see below |
 
-**The hourglass.** For up to a minute after MultiRam starts, macOS prepares its text recognition models (this happens again after each update of MultiRam). If you press the button during that time, it shows an hourglass with the hint *Loading text recognition models…* and waits; when the models are ready, it goes on to recognize the text by itself. After that, recognition takes a fraction of a second.
+**The hourglass.** For up to a minute after MultiRam starts, macOS prepares its text recognition models (this happens again after each update of MultiRam). If you press the button during that time, it shows an hourglass with the hint *Loading text recognition models…* and waits; when the models are ready, it goes on to recognize the text by itself. After that, recognition takes a fraction of a second. The same happens if macOS clears the models from its cache while MultiRam is running: the next press loads them again.
 
 Good to know:
 
@@ -430,7 +430,7 @@ Only on your Mac, inside MultiRam's own container. The only network request is t
 Most password managers mark their copies, and MultiRam skips them (Settings ▸ Ignore ▸ Pasteboard types). You can also add the app to Settings ▸ Ignore ▸ Applications, or ⌥⇧-click the icon before copying to skip one copy.
 
 **The text button shows an hourglass.**
-macOS is loading the recognition models; this happens once after MultiRam starts and takes up to a minute. Recognition continues by itself.
+macOS is loading the recognition models; this happens after MultiRam starts, and again if macOS has cleared them from its cache, and takes up to a minute. Recognition continues by itself.
 
 **Recognized text has mistakes.**
 Make the picture larger or clearer if you can. Random combinations of letters (passwords, keys) in a monospaced font are the hardest; check them.

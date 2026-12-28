@@ -32,7 +32,11 @@ Pressione **Option + V** e o histórico abre bem ao lado do cursor. Digite para 
 
 Primeira vez por aqui? O **[guia do usuário](docs/pt-BR/HELP.md)** explica tudo passo a passo, com imagens.
 
-## Novidades da versão 1.9.8
+## Novidades da versão 1.9.10
+
+- **O botão de texto se recupera sozinho.** Enquanto o MultiRam está aberto, o macOS às vezes apaga do cache o modelo de reconhecimento de texto já preparado. O botão então respondia que não havia texto em nenhuma imagem até o MultiRam ser reiniciado. Agora o MultiRam carrega o modelo de novo e lê o texto: o botão mostra uma ampulheta por até um minuto e, depois disso, o reconhecimento volta a ser instantâneo.
+
+Nas versões 1.9.8 e 1.9.9:
 
 A 1.9.9 não muda nada visível: é a primeira versão que a 1.9.8 instala pelo próprio app.
 
