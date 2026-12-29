@@ -350,6 +350,8 @@ Three tabs: **Applications**, **Pasteboard types**, **Regular expressions** ([de
 
 ### Updates
 
+<img src="../../images/en/settings-updates.jpg" alt="Settings ▸ Updates" width="800">
+
 - The installed version and build, and **Last checked** with the time of the last check. **Check now** asks GitHub right away.
 - When a new version is out: **MultiRam … is available**, with **What’s New** (the release page) and **Update**. While it works, the section shows **Downloading… %**, **Checking the download…** and **Installing…**; then MultiRam restarts in the new version.
 - If it fails: **The update was not installed**, the reason, and **Open Release Page**. If the new version is in place but MultiRam could not restart: **Restart MultiRam**.

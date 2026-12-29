@@ -350,6 +350,8 @@ Drei Tabs: **Anwendungen**, **Pasteboard-Typen**, **Reguläre Ausdrücke** ([Det
 
 ### Updates
 
+<img src="../../images/en/settings-updates.jpg" alt="Einstellungen ▸ Updates" width="800">
+
 - Die installierte Version mit Build-Nummer und **Zuletzt geprüft** mit dem Zeitpunkt der letzten Prüfung. **Jetzt prüfen** fragt sofort bei GitHub nach.
 - Ist eine neue Version erschienen: **MultiRam … ist verfügbar**, dazu **Neuerungen** (die Versionsseite) und **Aktualisieren**. Während der Arbeit zeigt der Bereich **Wird geladen … %**, **Download wird geprüft …** und **Wird installiert …**; danach startet MultiRam in der neuen Version neu.
 - Schlägt es fehl: **Das Update wurde nicht installiert**, der Grund und **Versionsseite öffnen**. Ist die neue Version installiert, aber MultiRam konnte nicht neu starten: **MultiRam neu starten**.

@@ -350,6 +350,8 @@ Três abas: **Aplicativos**, **Tipos de cópia**, **Expressões regulares** ([de
 
 ### Atualizações
 
+<img src="../../images/en/settings-updates.jpg" alt="Ajustes ▸ Atualizações" width="800">
+
 - A versão e o build instalados e **Última verificação** com a hora da última verificação. **Verificar agora** consulta o GitHub na hora.
 - Quando sai uma nova versão: **MultiRam … disponível**, com **Novidades** (a página da versão) e **Atualizar**. Durante o processo, a seção mostra **Baixando… %**, **Verificando o download…** e **Instalando…**; depois, o MultiRam reinicia na nova versão.
 - Se algo falhar: **A atualização não foi instalada**, o motivo e **Abrir a página da versão**. Se a nova versão já estiver no lugar, mas o MultiRam não tiver conseguido reiniciar: **Reiniciar o MultiRam**.

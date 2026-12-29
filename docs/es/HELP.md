@@ -350,6 +350,8 @@ Tres pestañas: **Aplicaciones**, **Tipos**, **Expresiones regulares** ([detalle
 
 ### Actualizaciones
 
+<img src="../../images/en/settings-updates.jpg" alt="Ajustes ▸ Actualizaciones" width="800">
+
 - La versión y la compilación instaladas, y **Última comprobación** con la hora de la última comprobación. **Comprobar ahora** consulta GitHub en el acto.
 - Cuando sale una versión nueva: **MultiRam … está disponible**, con **Novedades** (la página de la versión) y **Actualizar**. Mientras trabaja, la sección muestra **Descargando… %**, **Comprobando la descarga…** e **Instalando…**; después, MultiRam se reinicia con la nueva versión.
 - Si algo falla: **No se instaló la actualización**, el motivo y **Abrir la página de la versión**. Si la nueva versión ya está en su sitio pero MultiRam no pudo reiniciarse: **Reiniciar MultiRam**.

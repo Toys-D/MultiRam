@@ -350,6 +350,8 @@ Trois onglets : **Applications**, **Types**, **Expressions régulières** ([dé
 
 ### Mises à jour
 
+<img src="../../images/en/settings-updates.jpg" alt="Réglages ▸ Mises à jour" width="800">
+
 - La version et le build installés, et **Dernière vérification** avec l’heure de la dernière vérification. **Vérifier maintenant** interroge GitHub tout de suite.
 - Quand une nouvelle version sort : **MultiRam … est disponible**, avec **Nouveautés** (la page de la version) et **Mettre à jour**. Pendant l’opération, la section affiche **Téléchargement…** avec le pourcentage, puis **Vérification du téléchargement…** et **Installation…** ; MultiRam redémarre ensuite dans la nouvelle version.
 - En cas d’échec : **La mise à jour n’a pas été installée**, la raison, et **Ouvrir la page de la version**. Si la nouvelle version est en place mais que MultiRam n’a pas pu redémarrer : **Redémarrer MultiRam**.
