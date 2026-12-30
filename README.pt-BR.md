@@ -32,7 +32,11 @@ Pressione **Option + V** e o histórico abre bem ao lado do cursor. Digite para 
 
 Primeira vez por aqui? O **[guia do usuário](docs/pt-BR/HELP.md)** explica tudo passo a passo, com imagens.
 
-## Novidades da versão 1.9.12
+## Novidades da versão 1.9.13
+
+- **A janela de ajustes não é mais cortada à esquerda.** Em uma janela estreita, **Ajustes ▸ Ignorar** em russo empurrava a lista de seções para fora da janela. Agora todas as seções cabem.
+
+Na versão 1.9.12:
 
 - **O MultiRam ocupa menos memória.** Com um histórico de 56 itens: cerca de 40 MB em vez de 90 MB. A memória liberada volta para o macOS, os modelos de reconhecimento de texto só são carregados quando você clica no botão de texto, e a janela de ajustes é descarregada ao ser fechada.
 - **Economizar memória.** Uma nova opção em **Ajustes ▸ Armazenamento** deixa imagens e textos só no disco e os lê quando necessário. Ajuda mais com um histórico de centenas de itens. Desativada por padrão.

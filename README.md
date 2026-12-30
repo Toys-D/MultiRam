@@ -32,7 +32,11 @@ Press **Option + V** and the history opens right at the cursor. Type to search, 
 
 New here? The **[user guide](docs/en/HELP.md)** walks through everything step by step, with pictures.
 
-## New in 1.9.12
+## New in 1.9.13
+
+- **The settings window is no longer cut off on the left.** In a narrow window, **Settings ▸ Ignore** in Russian pushed the list of sections out of the window. Now every section fits.
+
+In 1.9.12:
 
 - **MultiRam takes less memory.** With a history of 56 items: about 40 MB instead of 90 MB. Freed memory goes back to macOS, the text recognition models load only when you press the text button, and the closed settings window is unloaded.
 - **Save memory.** A new switch in **Settings ▸ Storage** keeps pictures and texts only on the disk and reads them when needed. It helps most with a history of hundreds of items. Off by default.
@@ -216,7 +220,11 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 
 Впервые с MultiRam? В **[подробной справке](docs/ru/HELP.md)** всё описано по шагам и с картинками.
 
-### Новое в 1.9.12
+### Новое в 1.9.13
+
+- **Окно настроек больше не обрезается слева.** В узком окне раздел **«Настройки ▸ Исключения»** на русском выталкивал список разделов за край. Теперь помещаются все разделы.
+
+В версии 1.9.12:
 
 - **MultiRam занимает меньше памяти.** На истории из 56 записей — около 40 МБ вместо 90 МБ. Освобождённая память возвращается macOS, модели распознавания загружаются, только когда вы нажимаете кнопку текста, а закрытое окно настроек выгружается.
 - **«Экономить оперативную память».** Новый переключатель в **«Настройки ▸ Хранение»**: картинки и тексты хранятся только на диске и читаются, когда нужны. Заметнее всего помогает, если в истории сотни записей. По умолчанию выключен.

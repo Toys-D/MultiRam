@@ -32,7 +32,11 @@ Pulsa **Opción + V** y el historial se abre justo junto al cursor. Escribe para
 
 ¿Es la primera vez? La **[guía del usuario](docs/es/HELP.md)** lo explica todo paso a paso, con imágenes.
 
-## Novedades de la 1.9.12
+## Novedades de la 1.9.13
+
+- **La ventana de ajustes ya no se corta por la izquierda.** En una ventana estrecha, **Ajustes ▸ Exclusiones** en ruso empujaba la lista de secciones fuera de la ventana. Ahora caben todas las secciones.
+
+En la 1.9.12:
 
 - **MultiRam ocupa menos memoria.** Con un historial de 56 elementos: unos 40 MB en vez de 90 MB. La memoria liberada vuelve a macOS, los modelos de reconocimiento de texto se cargan solo cuando pulsas el botón de texto y la ventana de ajustes se descarga al cerrarla.
 - **Ahorrar memoria.** Un nuevo interruptor en **Ajustes ▸ Almacenamiento** deja las imágenes y los textos solo en el disco y los lee cuando hacen falta. Ayuda sobre todo con un historial de cientos de elementos. Está desactivado de forma predeterminada.

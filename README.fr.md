@@ -32,7 +32,11 @@ Appuyez sur **Option + V** et l’historique s’ouvre juste à côté du curseu
 
 Vous découvrez MultiRam ? Le **[guide d’utilisation](docs/fr/HELP.md)** explique tout pas à pas, avec des images.
 
-## Nouveautés de la version 1.9.12
+## Nouveautés de la version 1.9.13
+
+- **La fenêtre des réglages n’est plus coupée à gauche.** Dans une fenêtre étroite, **Réglages ▸ Ignorer** en russe poussait la liste des sections hors de la fenêtre. Désormais, toutes les sections tiennent.
+
+Dans la version 1.9.12 :
 
 - **MultiRam occupe moins de mémoire.** Avec un historique de 56 éléments : environ 40 Mo au lieu de 90 Mo. La mémoire libérée est rendue à macOS, les modèles de reconnaissance de texte ne se chargent que lorsque vous cliquez sur le bouton de texte, et la fenêtre des réglages est déchargée à sa fermeture.
 - **Économiser la mémoire.** Une nouvelle option dans **Réglages ▸ Stockage** garde les images et les textes uniquement sur le disque et les lit au besoin. Elle aide surtout avec un historique de centaines d’éléments. Désactivée par défaut.

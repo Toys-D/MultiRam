@@ -32,7 +32,11 @@ Drücken Sie **Wahltaste + V**, und der Verlauf öffnet sich direkt am Cursor. T
 
 Neu hier? Die **[Anleitung](docs/de/HELP.md)** erklärt alles Schritt für Schritt, mit Bildern.
 
-## Neu in 1.9.12
+## Neu in 1.9.13
+
+- **Das Einstellungsfenster wird links nicht mehr abgeschnitten.** In einem schmalen Fenster schob **Einstellungen ▸ Ignorieren** auf Russisch die Liste der Bereiche aus dem Fenster. Jetzt passen alle Bereiche hinein.
+
+In 1.9.12:
 
 - **MultiRam braucht weniger Arbeitsspeicher.** Bei einem Verlauf mit 56 Einträgen: etwa 40 MB statt 90 MB. Freigegebener Speicher geht an macOS zurück, die Modelle für die Texterkennung werden erst geladen, wenn Sie auf die Text-Taste klicken, und das geschlossene Einstellungsfenster wird entladen.
 - **Arbeitsspeicher sparen.** Ein neuer Schalter unter **Einstellungen ▸ Speicher** lässt Bilder und Texte nur auf der Festplatte und liest sie bei Bedarf. Am meisten hilft das bei einem Verlauf mit Hunderten von Einträgen. Standardmäßig ausgeschaltet.
