@@ -32,7 +32,12 @@ Pressione **Option + V** e o histórico abre bem ao lado do cursor. Digite para 
 
 Primeira vez por aqui? O **[guia do usuário](docs/pt-BR/HELP.md)** explica tudo passo a passo, com imagens.
 
-## Novidades da versão 1.9.13
+## Novidades da versão 1.9.14
+
+- **Chega de saltos de memória ao copiar.** Toda vez que você copiava um texto, abria o histórico ou digitava na busca, o MultiRam ocupava de 250 a 280 MB a mais por um ou dois segundos. Agora são de 2 a 20 MB (medido em um Mac com M1 e macOS 27). No macOS 26, essa parte funciona como antes.
+- **Uma cópia repetida não fica mais na memória.** Antes, tudo o que você copiava de novo ou colava do histórico ficava na memória até você encerrar o MultiRam. Uma imagem copiada de novo não é mais lida outra vez em busca de texto; uma imagem nova ainda ocupa cerca de 200 MB por um instante, enquanto o MultiRam lê o texto contido nela.
+
+Na versão 1.9.13:
 
 - **A janela de ajustes não é mais cortada à esquerda.** Em uma janela estreita, **Ajustes ▸ Ignorar** em russo empurrava a lista de seções para fora da janela. Agora todas as seções cabem.
 

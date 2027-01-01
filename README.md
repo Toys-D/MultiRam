@@ -32,7 +32,12 @@ Press **Option + V** and the history opens right at the cursor. Type to search, 
 
 New here? The **[user guide](docs/en/HELP.md)** walks through everything step by step, with pictures.
 
-## New in 1.9.13
+## New in 1.9.14
+
+- **No more memory jumps when you copy.** Each time you copied a text, opened the history or typed in the search, MultiRam took an extra 250–280 MB for a second or two. Now it takes 2–20 MB (measured on an M1 Mac with macOS 27). On macOS 26 this part works as before.
+- **A repeated copy no longer stays in memory.** Before, everything you copied again or pasted from the history stayed in memory until you quit MultiRam. A picture you copy again is no longer read for text a second time; a new picture still takes about 200 MB for a moment, while MultiRam reads the text in it.
+
+In 1.9.13:
 
 - **The settings window is no longer cut off on the left.** In a narrow window, **Settings ▸ Ignore** in Russian pushed the list of sections out of the window. Now every section fits.
 
@@ -220,7 +225,12 @@ MultiRam History is free: use it at home and at work and share the original DMG.
 
 Впервые с MultiRam? В **[подробной справке](docs/ru/HELP.md)** всё описано по шагам и с картинками.
 
-### Новое в 1.9.13
+### Новое в 1.9.14
+
+- **Больше нет скачков памяти при копировании.** Раньше каждый раз, когда вы копировали текст, открывали историю или набирали в поиске, MultiRam на секунду-две занимал лишние 250–280 МБ. Теперь — 2–20 МБ (замер на Mac с M1, macOS 27). На macOS 26 эта часть работает по-прежнему.
+- **Повторная копия больше не остаётся в памяти.** Раньше всё, что вы копировали повторно или вставляли из истории, оставалось в памяти до выхода из MultiRam. Картинка, скопированная повторно, больше не читается заново; новая картинка по-прежнему на мгновение занимает около 200 МБ, пока MultiRam читает с неё текст.
+
+В версии 1.9.13:
 
 - **Окно настроек больше не обрезается слева.** В узком окне раздел **«Настройки ▸ Исключения»** на русском выталкивал список разделов за край. Теперь помещаются все разделы.
 

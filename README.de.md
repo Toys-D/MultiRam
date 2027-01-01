@@ -32,7 +32,12 @@ Drücken Sie **Wahltaste + V**, und der Verlauf öffnet sich direkt am Cursor. T
 
 Neu hier? Die **[Anleitung](docs/de/HELP.md)** erklärt alles Schritt für Schritt, mit Bildern.
 
-## Neu in 1.9.13
+## Neu in 1.9.14
+
+- **Keine Speichersprünge mehr beim Kopieren.** Jedes Mal, wenn Sie einen Text kopierten, den Verlauf öffneten oder in der Suche tippten, belegte MultiRam für ein bis zwei Sekunden zusätzlich 250–280 MB. Jetzt sind es 2–20 MB (gemessen auf einem M1-Mac mit macOS 27). Unter macOS 26 arbeitet dieser Teil wie bisher.
+- **Eine wiederholte Kopie bleibt nicht mehr im Arbeitsspeicher.** Bisher blieb alles, was Sie erneut kopierten oder aus dem Verlauf einsetzten, im Arbeitsspeicher, bis Sie MultiRam beendeten. Ein Bild, das Sie erneut kopieren, wird nicht noch einmal nach Text durchsucht; ein neues Bild belegt weiterhin für einen Moment etwa 200 MB, während MultiRam den Text darin liest.
+
+In 1.9.13:
 
 - **Das Einstellungsfenster wird links nicht mehr abgeschnitten.** In einem schmalen Fenster schob **Einstellungen ▸ Ignorieren** auf Russisch die Liste der Bereiche aus dem Fenster. Jetzt passen alle Bereiche hinein.
 
